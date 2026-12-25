@@ -1,0 +1,24 @@
+---
+import '../styles/site.css';
+import { SITE, SUBJECTS, href } from '../lib/site';
+const { title, description = '管理資訊系統的重點、圖解、名詞、經典文獻與練習題，依 Laudon 課本 15 章編排', subject = '' } = Astro.props;
+---
+<!doctype html>
+<html lang="zh-Hant-TW" data-subject={subject}>
+<head>
+<meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>{title}</title><meta name="description" content={description} />
+<link rel="icon" href={href('/favicon.svg')} type="image/svg+xml" />
+</head>
+<body>
+<a class="skip" href="#main">跳到主要內容</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href={href('/')}>{SITE}</a>
+  <nav aria-label="主選單">
+    <a href={href('/exam/')}>綜合測驗</a><a href={href('/studies/')}>文獻</a><a href={href('/glossary/')}>名詞表</a><a href={href('/search/')}>搜尋</a><a href={href('/about/')}>說明</a>
+  </nav>
+</div><div class="wrap subjects"><nav aria-label="篇別">{SUBJECTS.map(s => <a href={href(`/${s.id}/`)} data-subject={s.id} aria-current={s.id===subject?'true':undefined}>{s.name}</a>)}</nav></div></header>
+<main id="main" class="wrap"><slot /></main>
+<footer class="wrap"><p>學習用整理，依 Laudon &amp; Laudon《Management Information Systems》第 16 版的章節編排，不能取代課本。考試與報告請回到原書與原文確認。</p><p><a href={href('/about/')}>資料來源與查證方式</a></p></footer>
+</body></html>
+<script>import { init } from '../client/app.js'; init();</script>

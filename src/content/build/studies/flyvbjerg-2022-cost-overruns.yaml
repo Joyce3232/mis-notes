@@ -1,0 +1,25 @@
+subject: build
+chapter: 14
+authors: Flyvbjerg 等 6 人
+year: 2022
+title: "The Empirical Reality of IT Project Cost Overruns: Discovering A Power-Law Distribution"
+venue: Journal of Management Information Systems, 39(3), 607–639
+doi: 10.1080/07421222.2022.2096544
+url: https://doi.org/10.1080/07421222.2022.2096544
+oneLine: 資訊科技專案的超支有極端的長尾，不能只看平均
+question: 資訊科技專案的成本超支，實際上呈現什麼分布？
+method: 收集並分析 5,392 個資訊科技專案。
+result: 超支呈冪律分布，代表極端超支發生的機率遠高於常態分布的預期。如果管理者假設接近常態，會嚴重低估大幅超支的風險。作者並提出可能的機制。
+limits: 樣本來自能取得資料的組織，並非隨機抽樣。
+evidence:
+  status: 尚待驗證
+  reason: 樣本大、結論清楚，但發表時間較近，獨立團隊的重複驗證還不多。引用超支數字時要看抽樣方式：另一篇回顧就認為，廣為流傳的「平均超支 189%」對 1990 年代的一般專案來說可能高估很多。
+  sources:
+    - label: Jørgensen 與 Moløkken-Østvold（2006）檢討 1994 年 CHAOS 報告
+      url: https://doi.org/10.1016/j.infsof.2005.07.002
+exam: 更新課本對超支比例的說明，也說明大型專案為什麼要分階段。
+terms:
+  - 成本超支
+  - 冪律分布
+  - 專案風險
+readScope: 摘要

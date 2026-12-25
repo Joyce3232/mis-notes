@@ -1,0 +1,25 @@
+subject: apps
+chapter: 12
+authors: DeSanctis 與 Gallupe
+year: 1987
+title: A Foundation for the Study of Group Decision Support Systems
+venue: Management Science, 33(5), 589–609
+doi: 10.1287/mnsc.33.5.589
+url: https://doi.org/10.1287/mnsc.33.5.589
+oneLine: 群體決策支援系統的研究基礎
+question: 怎樣用電腦幫助一群人解決非結構化的問題？
+method: 以資訊交換的觀點提出概念架構。
+result: GDSS 結合溝通、運算與決策支援技術。作者把系統分成三個層次，代表介入群體決策程度的不同，並指出任務、群體大小與是否面對面等影響因素。
+limits: 屬於概念架構，當時實證還少。
+evidence:
+  status: 有爭議
+  reason: 後來的統合分析發現效果因任務、工具、人數與是否有引導者而異。虛擬團隊的決策品質較低，但產生點子的數量沒有差別，因此不能一概說 GDSS 有效。
+  sources:
+    - label: Dennis 與 Wixom（2002）群體支援系統的統合分析
+      url: https://doi.org/10.1080/07421222.2002.11045696
+exam: 對應課本的 GDSS 一節。答題時要補充「什麼條件下有效」。
+terms:
+  - GDSS
+  - 群體決策
+  - 匿名
+readScope: 摘要

@@ -1,0 +1,25 @@
+subject: infra
+chapter: 7
+authors: Cerf 與 Kahn
+year: 1974
+title: A Protocol for Packet Network Intercommunication
+venue: IEEE Transactions on Communications, 22(5), 637–648
+doi: 10.1109/TCOM.1974.1092259
+url: https://doi.org/10.1109/TCOM.1974.1092259
+oneLine: 讓不同的封包網路能夠互相溝通的協定
+question: 不同的封包交換網路設計都不一樣，怎麼讓它們互通？
+method: 提出一套協定設計，並討論實作問題。
+result: 協定處理封包大小不同、傳輸失敗、排序、流量控制、端對端錯誤檢查，以及程序之間連線的建立與結束。這成為 TCP/IP 的基礎。
+limits: 屬於設計提案，後來 TCP 與 IP 才分成兩個協定，細節也多次修改。
+evidence:
+  status: 仍然適用
+  reason: 物聯網的綜述仍以網際網路協定作為底層，並討論如何調整到低功耗裝置。核心想法沿用至今。
+  sources:
+    - label: Al-Fuqaha 等人（2015）物聯網技術與協定綜述
+      url: https://doi.org/10.1109/COMST.2015.2444095
+exam: 對應課本的 TCP/IP 與封包交換，可以用來說明「共同標準」為什麼重要。
+terms:
+  - TCP/IP
+  - 封包交換
+  - 通訊協定
+readScope: 摘要

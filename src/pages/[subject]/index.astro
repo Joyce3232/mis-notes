@@ -1,0 +1,12 @@
+---
+import Base from '../../layouts/Base.astro';
+import { SITE, SUBJECTS, load, chapterHref, href } from '../../lib/site';
+export const getStaticPaths = () => SUBJECTS.map((s, i) => ({ params: { subject: s.id }, props: { s, next: SUBJECTS[i+1] } }));
+const { s, next } = Astro.props; const { chapters } = await load();
+const cs = chapters.filter(c => c.data.subject === s.id);
+---
+<Base title={`${s.name}｜${SITE}`} subject={s.id}>
+<h1>{s.n}　{s.name}</h1><p class="en" lang="en">{s.en}</p><p class="lead">{s.why}。</p>
+<ol class="toc">{cs.map(c => <li><a href={chapterHref(s.id, c.data.order)}><b>{c.data.order}</b><span><strong>{c.data.title}</strong><small lang="en">{c.data.titleEn}</small><em>{c.data.summary}</em></span></a></li>)}</ol>
+{next && <p>下一篇：<a href={href(`/${next.id}/`)}>{next.n}　{next.name}</a>。{next.why}。</p>}
+</Base>

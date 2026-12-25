@@ -1,0 +1,25 @@
+subject: apps
+chapter: 11
+authors: LeCun、Bengio 與 Hinton
+year: 2015
+title: Deep learning
+venue: Nature, 521(7553), 436–444
+doi: 10.1038/nature14539
+url: https://doi.org/10.1038/nature14539
+oneLine: 深度學習用多層結構，自動學出資料的表示方式
+question: 深度學習是什麼？為什麼效果比過去好？
+method: 三位主要研究者的回顧文章。
+result: 多層處理讓模型學到不同抽象程度的表示。訓練時用反向傳播調整內部參數。這類方法大幅改進語音辨識、影像辨識與物件偵測，也應用在藥物開發與基因體學。
+limits: 由倡導者撰寫，對限制著墨較少。之後出現的大型語言模型不在討論範圍。
+evidence:
+  status: 仍然適用
+  reason: 之後幾年，深度學習在更多領域得到突破，例如預測蛋白質立體結構。
+  sources:
+    - label: Jumper 等人（2021）AlphaFold 蛋白質結構預測
+      url: https://doi.org/10.1038/s41586-021-03819-2
+exam: 可以補充課本的神經網路一節。文章也指出，最常見的機器學習形式是監督式學習。
+terms:
+  - 深度學習
+  - 神經網路
+  - 反向傳播
+readScope: 摘要

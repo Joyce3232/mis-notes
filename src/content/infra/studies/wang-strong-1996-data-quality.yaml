@@ -1,0 +1,25 @@
+subject: infra
+chapter: 6
+authors: Wang 與 Strong
+year: 1996
+title: "Beyond Accuracy: What Data Quality Means to Data Consumers"
+venue: Journal of Management Information Systems, 12(4), 5–33
+doi: 10.1080/07421222.1996.11518099
+url: https://doi.org/10.1080/07421222.1996.11518099
+oneLine: 資料品質不只是正確，還要合用、看得懂、拿得到
+question: 對使用資料的人來說，什麼才算品質好的資料？
+method: 兩階段問卷，加上兩階段的分類研究，建立資料品質架構。
+result: 使用者心中的品質比資訊人員以為的更廣。架構分成四類：資料本身的品質、是否符合使用情境、呈現方式是否清楚，以及是否容易取得。
+limits: 問卷對象與時代有限，沒有涵蓋感測器與社群媒體資料。
+evidence:
+  status: 仍然適用
+  reason: 多面向的看法持續被使用。機器學習普及後，資料是否具代表性、有沒有偏差，也成為品質的重要部分。
+  sources:
+    - label: Mehrabi 等人（2021）機器學習偏差與公平綜述
+      url: https://doi.org/10.1145/3457607
+exam: 可以和第 12 章的資訊品質七個面向對照著讀。
+terms:
+  - 資料品質
+  - 資料治理
+  - 使用情境
+readScope: 摘要

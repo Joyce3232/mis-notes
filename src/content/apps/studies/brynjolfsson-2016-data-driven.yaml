@@ -1,0 +1,25 @@
+subject: apps
+chapter: 12
+authors: Brynjolfsson 與 McElheran
+year: 2016
+title: The Rapid Adoption of Data-Driven Decision-Making
+venue: American Economic Review, 106(5), 133–139
+doi: 10.1257/aer.p20161016
+url: https://doi.org/10.1257/aer.p20161016
+oneLine: 美國工廠採用資料驅動決策的比例，五年內接近三倍
+question: 資料驅動決策普及得多快？哪些工廠比較會採用？
+method: 使用美國普查局對製造業工廠的大型代表性調查。
+result: 2005 至 2010 年間，採用比例從 11% 增加到 30%。規模大、具備資訊科技與受過教育的員工等互補條件，以及已有相關學習經驗的工廠，比較可能採用。
+limits: 只涵蓋美國製造業，採用與否由工廠自行回報。
+evidence:
+  status: 仍然適用
+  reason: 後續研究用更多年份的資料發現，預測分析和較高的生產力有關，但效益主要出現在具備互補條件的工廠。
+  sources:
+    - label: Brynjolfsson、Jin 與 McElheran（2021）預測分析與互補條件
+      url: https://doi.org/10.1057/s11369-021-00224-5
+exam: 把第 12 章和第 1 章的互補資產連起來：工具一樣，條件不同，結果就不同。
+terms:
+  - 資料驅動決策
+  - 預測分析
+  - 互補條件
+readScope: 摘要

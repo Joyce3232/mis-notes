@@ -1,0 +1,25 @@
+subject: apps
+chapter: 9
+authors: Reinartz、Krafft 與 Hoyer
+year: 2004
+title: "The Customer Relationship Management Process: Its Measurement and Impact on Performance"
+venue: Journal of Marketing Research, 41(3), 293–305
+doi: 10.1509/jmkr.41.3.293.35991
+url: https://doi.org/10.1509/jmkr.41.3.293.35991
+oneLine: 完整做好建立、維持與結束關係的 CRM 流程，和績效有中度正向關係
+question: CRM 流程包含什麼？真的能提升績效嗎？
+method: 先定義並驗證 CRM 流程的測量方式，再用兩個橫斷面調查（四個產業、三個國家）檢查和績效的關係。
+result: CRM 流程可以分成建立、維持與結束關係三個主要階段。導入 CRM 流程，和主觀評估與客觀的公司績效都有中度的正向關係。
+limits: 橫斷面資料只能看出相關，無法確定是 CRM 帶來好績效，還是績效好的公司比較會做 CRM。
+evidence:
+  status: 有爭議
+  reason: 後續以美國銀行為樣本的研究發現，導入 CRM 後成本效率下降、利潤效率上升，也就是要花更多錢，但能賺得更多。效果好壞要看使用哪個指標。
+  sources:
+    - label: Krasnikov、Jayachandran 與 Kumar（2009）CRM 對成本與利潤效率的影響
+      url: https://doi.org/10.1509/jmkg.73.6.61
+exam: 用來支持「CRM 是流程與策略，不只是軟體」。
+terms:
+  - CRM
+  - 顧客關係
+  - 績效
+readScope: 摘要

@@ -1,0 +1,25 @@
+subject: org
+chapter: 4
+authors: Obermeyer 等 4 人
+year: 2019
+title: Dissecting racial bias in an algorithm used to manage the health of populations
+venue: Science, 366(6464), 447–453
+doi: 10.1126/science.aax2342
+url: https://doi.org/10.1126/science.aax2342
+oneLine: 用醫療花費代表健康需求，演算法低估了黑人病患的病情
+question: 醫療體系廣泛使用的風險預測演算法有沒有種族偏差？
+method: 分析一套實際使用中的商用演算法，比較相同風險分數下不同族群的健康狀況。
+result: 相同分數下，黑人病患病得比白人病患更重。修正這個差距後，獲得額外照護的黑人病患比例會從 17.7% 提高到 46.5%。偏差來自演算法預測的是醫療花費，而黑人病患的就醫機會較少，花費也較低。
+limits: 研究的是一套演算法與特定醫療體系，偏差大小不能直接套用到其他系統。
+evidence:
+  status: 仍然適用
+  reason: 後續綜述整理了機器學習中多種偏差來源與公平性定義，把這類「代理指標」問題列為重要類型。不同公平定義之間可能互相衝突。
+  sources:
+    - label: Mehrabi 等人（2021）機器學習偏差與公平綜述
+      url: https://doi.org/10.1145/3457607
+exam: 對應系統品質與課責。申論題可以用它說明「資料正確」仍可能產生不公平的結果。
+terms:
+  - 演算法偏差
+  - 代理指標
+  - 公平性
+readScope: 摘要

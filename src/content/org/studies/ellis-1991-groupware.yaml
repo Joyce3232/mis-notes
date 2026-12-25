@@ -1,0 +1,25 @@
+subject: org
+chapter: 2
+authors: Ellis、Gibbs 與 Rein
+year: 1991
+title: "Groupware: some issues and experiences"
+venue: Communications of the ACM, 34(1), 39–58
+doi: 10.1145/99977.99987
+url: https://doi.org/10.1145/99977.99987
+oneLine: 群組軟體把電腦的重點轉向支援人與人的互動
+question: 電腦怎樣支援一群人一起工作？設計時會遇到什麼問題？
+method: 整理群組軟體的類別與實例，並詳細說明一套群組編輯器 GROVE。
+result: 作者指出，群組軟體代表重點的轉移：從用電腦解決問題，轉為用電腦促進人的互動。文章整理了類別、實例與研究開發上的議題。
+limits: 討論的是 1990 年代初的軟體，介面與網路條件和今天差很多。
+evidence:
+  status: 仍然適用
+  reason: 依時間與空間分類協作工具的想法仍常被使用。後來的研究補充，工具能不能成功，還要看付出努力的人是否也得到好處。
+  sources:
+    - label: Grudin（1994）群組軟體開發者面對的八個挑戰
+      url: https://doi.org/10.1145/175222.175230
+exam: 對應時間／空間矩陣。考題常給情境，要你選出適合的工具類型。
+terms:
+  - 群組軟體
+  - 協作
+  - 時間空間矩陣
+readScope: 摘要

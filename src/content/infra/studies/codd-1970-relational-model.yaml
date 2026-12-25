@@ -1,0 +1,25 @@
+subject: infra
+chapter: 6
+authors: Codd
+year: 1970
+title: A relational model of data for large shared data banks
+venue: Communications of the ACM, 13(6), 377–387
+doi: 10.1145/362384.362685
+url: https://doi.org/10.1145/362384.362685
+oneLine: 使用者不必知道資料在機器裡怎麼存放
+question: 大型共享資料庫要怎麼設計，才不會讓使用者受內部儲存方式影響？
+method: 以數學的「關聯」概念提出資料模型。
+result: 作者主張，當資料的內部表示方式改變，甚至部分外部表示改變時，使用者與大多數程式都不應受到影響。他提出以關聯為基礎的模型來達成。
+limits: 屬於理論模型，當時還沒有成熟的產品可以比較效能。
+evidence:
+  status: 仍然適用
+  reason: 五十多年後，關聯模型與 SQL 仍是資料庫的主流，後來的競爭方案多半被吸收進來。
+  sources:
+    - label: Stonebraker 與 Pavlo（2024）資料模型發展回顧
+      url: https://doi.org/10.1145/3685980.3685984
+exam: 對應課本的「程式與資料相依」以及邏輯觀點和實體觀點的區分。
+terms:
+  - 關聯模型
+  - 資料獨立性
+  - 資料庫
+readScope: 摘要

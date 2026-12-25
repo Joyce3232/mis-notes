@@ -1,0 +1,25 @@
+subject: apps
+chapter: 10
+authors: Brynjolfsson、Hu 與 Smith
+year: 2003
+title: "Consumer Surplus in the Digital Economy: Estimating the Value of Increased Product Variety at Online Booksellers"
+venue: Management Science, 49(11), 1580–1596
+doi: 10.1287/mnsc.49.11.1580.20580
+url: https://doi.org/10.1287/mnsc.49.11.1580.20580
+oneLine: 網路帶給消費者的好處，很大部分來自選擇變多
+question: 商品種類增加，替消費者帶來多少價值？
+method: 建立估計架構，並用網路書店的銷售資料推估。
+result: 商品種類增加帶來的消費者利益，可能遠大於競爭壓低價格帶來的利益。網路商店能夠編目、推薦並提供大量商品，是主要原因。
+limits: 只研究書籍，並依賴銷售排名與銷量之間的估計關係。
+evidence:
+  status: 仍然適用
+  reason: 後續研究比較同一家零售商的網路與型錄通路，發現網路銷售較分散，和搜尋成本較低有關，支持長尾的說法。
+  sources:
+    - label: Brynjolfsson、Hu 與 Simester（2011）搜尋成本與長尾
+      url: https://doi.org/10.1287/mnsc.1110.1371
+exam: 對應課本的長尾行銷，也說明「價格低」之外的電子商務效益。
+terms:
+  - 長尾
+  - 消費者剩餘
+  - 商品多樣性
+readScope: 摘要

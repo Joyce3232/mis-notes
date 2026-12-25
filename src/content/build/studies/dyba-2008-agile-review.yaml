@@ -1,0 +1,25 @@
+subject: build
+chapter: 13
+authors: Dybå 與 Dingsøyr
+year: 2008
+title: "Empirical studies of agile software development: A systematic review"
+venue: Information and Software Technology, 50(9–10), 833–859
+doi: 10.1016/j.infsof.2008.01.006
+url: https://doi.org/10.1016/j.infsof.2008.01.006
+oneLine: 早期的敏捷研究證據有限，但看得到好處與限制
+question: 敏捷開發到底有沒有實證支持？
+method: 系統性回顧，篩選到 2005 年為止的實證研究。
+result: 作者從大量文獻中篩選出 36 項實證研究，整理敏捷的導入、人際因素、使用者感受與比較研究。結論是證據強度偏低，需要更多、更嚴謹的研究。
+limits: 當時多數研究只針對極限編程（XP），使用者也多為初學者或小團隊。
+evidence:
+  status: 有爭議
+  reason: 後來一項以大量專案為樣本的調查發現，敏捷程度越高，專案成功程度越高。不過資料靠自行回報，效果也受產業與團隊條件影響。
+  sources:
+    - label: Serrador 與 Pinto（2015）敏捷與專案成功的量化分析
+      url: https://doi.org/10.1016/j.ijproman.2015.01.006
+exam: 對應敏捷開發一節。引用時要說明「有幫助，但看情境」。
+terms:
+  - 敏捷開發
+  - 系統性回顧
+  - 證據強度
+readScope: 書目

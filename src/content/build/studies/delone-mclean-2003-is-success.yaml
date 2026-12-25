@@ -1,0 +1,25 @@
+subject: build
+chapter: 14
+authors: DeLone 與 McLean
+year: 2003
+title: "The DeLone and McLean Model of Information Systems Success: A Ten-Year Update"
+venue: Journal of Management Information Systems, 19(4), 9–30
+doi: 10.1080/07421222.2003.11045748
+url: https://doi.org/10.1080/07421222.2003.11045748
+oneLine: 衡量系統成功，要看品質、使用、滿意度與淨效益
+question: 怎樣才算一套成功的資訊系統？
+method: 檢視原始模型提出後十年的研究，修正並更新。
+result: 更新後的模型包含資訊品質、系統品質、服務品質、使用（或使用意圖）、使用者滿意度與淨效益，並說明各項之間的關係。作者也討論如何用於電子商務。
+limits: 屬於架構，各項的測量方式仍要依情境設計。
+evidence:
+  status: 仍然適用
+  reason: 回顧 180 篇文獻後，多數關係得到支持，但部分關係的證據不足或不一致，仍需更多研究。
+  sources:
+    - label: Petter、DeLone 與 McLean（2008）資訊系統成功的衡量
+      url: https://doi.org/10.1057/ejis.2008.15
+exam: 可以回答「準時完成就算成功嗎？」這類申論題。
+terms:
+  - 資訊系統成功模型
+  - 使用者滿意度
+  - 淨效益
+readScope: 摘要

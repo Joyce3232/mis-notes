@@ -1,0 +1,25 @@
+subject: org
+chapter: 4
+authors: Acquisti、Brandimarte 與 Loewenstein
+year: 2015
+title: Privacy and human behavior in the age of information
+venue: Science, 347(6221), 509–514
+doi: 10.1126/science.aaa1465
+url: https://doi.org/10.1126/science.aaa1465
+oneLine: 人們的隱私選擇不確定、看情境，也容易被影響
+question: 人們說重視隱私，實際行為卻常不一致，為什麼？
+method: 回顧經濟、心理與行為科學的實證研究。
+result: 作者歸納三個主題：人們不確定自己的行為會帶來什麼後果；對隱私的在意程度隨情境改變；這種在意可以被商業或政府利益操弄。
+limits: 屬於回顧，個別研究多為實驗情境或特定國家的樣本。
+evidence:
+  status: 仍然適用
+  reason: 專門回顧「隱私悖論」的研究指出，結果看似矛盾，部分原因是研究的情境與測量方法不同。
+  sources:
+    - label: Kokolakis（2017）隱私悖論研究回顧
+      url: https://doi.org/10.1016/j.cose.2015.07.002
+exam: 用來支持「按下同意不等於知情同意」的論點，也和 opt-in、opt-out 的預設值設計有關。
+terms:
+  - 隱私悖論
+  - 知情同意
+  - 預設值
+readScope: 摘要

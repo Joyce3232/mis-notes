@@ -1,0 +1,25 @@
+subject: apps
+chapter: 9
+authors: Lee、Padmanabhan 與 Whang
+year: 1997
+title: "Information Distortion in a Supply Chain: The Bullwhip Effect"
+venue: Management Science, 43(4), 546–558
+doi: 10.1287/mnsc.43.4.546
+url: https://doi.org/10.1287/mnsc.43.4.546
+oneLine: 訂單會扭曲需求資訊，越往上游波動越大
+question: 為什麼上游收到的訂單波動，會比實際銷售的波動大？
+method: 建立數學模型，分析理性的管理者在不同條件下的訂購行為。
+result: 訂單的變異可能大於銷售的變異，而且越往上游越嚴重。四個來源是需求訊號處理、配給賽局、批次訂購與價格變動。文章也討論減輕的方法。
+limits: 屬於理論模型，假設較簡化，現實中各成因會同時出現。
+evidence:
+  status: 仍然適用
+  reason: 後續大量研究延伸這個主題，回顧文章指出測量方法與成因的討論持續增加，核心現象普遍被接受。
+  sources:
+    - label: Wang 與 Disney（2016）長鞭效應研究回顧
+      url: https://doi.org/10.1016/j.ejor.2015.07.022
+exam: 直接對應課本的長鞭效應圖。記住四個成因，申論題常考。
+terms:
+  - 長鞭效應
+  - 供應鏈
+  - 資訊失真
+readScope: 摘要

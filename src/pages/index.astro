@@ -1,0 +1,19 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE, SUBJECTS, load, href, chapterHref } from '../lib/site';
+import { FIGURES } from '../figures/index.mjs';
+const { chapters, studies, quizzes } = await load(); const nq = quizzes.reduce((a, q) => a + q.data.mc.length, 0);
+const first = chapters[0]; const S = Object.fromEntries(SUBJECTS.map(s => [s.id, s]));
+---
+<Base title={SITE}>
+<section class="hero"><div><h1>管理資訊系統，<br/>15 章讀懂</h1>
+<p>重點、圖解、名詞與練習題，依 Laudon 課本的順序編排。每章附上課本頁碼，並標出 2020 年之後已經改變的內容。</p>
+<p><a class="button" id="resume" href={chapterHref(first.data.subject, first.data.order)}>從第 1 章開始</a></p>
+<p class="tally">{chapters.length} 章・{Object.keys(FIGURES).length} 張圖・{nq} 題選擇・{studies.length} 篇文獻</p></div>
+<nav class="stack" aria-label="全書架構">{['org','apps','infra','build'].map(k => <a href={href(`/${k}/`)} data-subject={k} class={`s-${k}`}><b>{S[k].n}　{S[k].name}</b><span>{S[k].ask}</span></a>)}</nav></section>
+{SUBJECTS.map(s => { const cs = chapters.filter(c => c.data.subject === s.id); return (
+<section class="track" data-subject={s.id}>
+  <div class="track-head"><h2><a href={href(`/${s.id}/`)}>{s.n}　{s.name}</a></h2><p>{s.why}。</p></div>
+  <ol class="chapters">{cs.map(c => <li><a href={chapterHref(s.id, c.data.order)} data-key={`${s.id}/${c.data.order}`}><b>{c.data.order}</b><span>{c.data.title}</span></a></li>)}</ol>
+</section>);})}
+</Base>

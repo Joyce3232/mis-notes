@@ -1,0 +1,25 @@
+subject: infra
+chapter: 5
+authors: Armbrust 等 11 人
+year: 2010
+title: A view of cloud computing
+venue: Communications of the ACM, 53(4), 50–58
+doi: 10.1145/1721654.1721672
+url: https://doi.org/10.1145/1721654.1721672
+oneLine: 雲端運算的優勢在彈性與按用量付費
+question: 雲端運算有什麼新意？發展的障礙是什麼？
+method: 學界團隊的觀點文章，整理定義、經濟分析與發展障礙。
+result: 文章從使用者角度強調三點：看起來用不完的資源、不必事先承諾投資，以及短期依用量付費。也列出服務可用性、資料鎖定、資料機密性等障礙。
+limits: 寫作時雲端市場才剛起步，價格與服務種類和今天不同。
+evidence:
+  status: 需要更新
+  reason: 彈性與按量付費仍是雲端的核心價值，但運算型態已經改變，效能提升越來越依靠專用硬體，成本結構也要重新評估。
+  sources:
+    - label: Leiserson 等人（2020）摩爾定律之後的效能來源
+      url: https://doi.org/10.1126/science.aam9744
+exam: 對應課本的雲端特徵與風險，可以補充「避免供應商鎖定」這一點。
+terms:
+  - 雲端運算
+  - 彈性
+  - 供應商鎖定
+readScope: 書目

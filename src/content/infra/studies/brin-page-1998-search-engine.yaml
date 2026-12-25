@@ -1,0 +1,25 @@
+subject: infra
+chapter: 7
+authors: Brin 與 Page
+year: 1998
+title: The anatomy of a large-scale hypertextual Web search engine
+venue: Computer Networks and ISDN Systems, 30(1–7), 107–117
+doi: 10.1016/S0169-7552(98)00110-X
+url: https://doi.org/10.1016/S0169-7552(98)00110-X
+oneLine: 用網頁之間的連結判斷重要性，Google 的起點
+question: 網頁數量快速增加時，怎麼做出規模夠大、結果又好的搜尋引擎？
+method: 說明一套原型系統的架構，並介紹 PageRank。
+result: 系統利用超文字的額外資訊，例如連結結構與連結文字，來改善搜尋結果。重要網頁所連結的網頁會得到較高分數。
+limits: 論文描述的是早期原型。作者當時也提醒，靠廣告賺錢的搜尋引擎可能產生偏向廣告主的誘因。
+evidence:
+  status: 需要更新
+  reason: Google 表示 PageRank 已經大幅演變，但仍是核心排名系統的一部分。現在的排名同時使用許多其他訊號。
+  sources:
+    - label: Google Search Central（2025）排名系統說明
+      url: https://developers.google.com/search/docs/appearance/ranking-systems-guide
+exam: 對應課本的搜尋引擎與 SEO。最後一點也可以連到第 10 章的廣告營收模式。
+terms:
+  - PageRank
+  - 搜尋引擎
+  - 連結分析
+readScope: 書目

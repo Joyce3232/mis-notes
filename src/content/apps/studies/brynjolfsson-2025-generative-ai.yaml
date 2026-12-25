@@ -1,0 +1,25 @@
+subject: apps
+chapter: 11
+authors: Brynjolfsson、Li 與 Raymond
+year: 2025
+title: Generative AI at Work
+venue: The Quarterly Journal of Economics, 140(2), 889–942
+doi: 10.1093/qje/qjae044
+url: https://doi.org/10.1093/qje/qjae044
+oneLine: 生成式 AI 助理讓客服生產力平均提高 15%，新人受益最多
+question: 在真實工作中使用生成式 AI，會怎樣影響生產力？
+method: 利用公司分批導入 AI 助理的時間差，分析 5,172 名客服人員的資料。
+result: 每小時解決的問題平均增加 15%。經驗少、技能較低的人速度與品質都進步；最有經驗、技能最高的人速度略為提高，品質略為下降。也有證據顯示 AI 協助了員工學習。
+limits: 只有一家公司與一種工作。長期影響、薪資與就業變化不在主要結論內。
+evidence:
+  status: 尚待驗證
+  reason: 寫作任務的隨機實驗得到方向相似的結果，差距也同樣縮小。不過任務種類有限，其他工作的效果仍待更多研究。
+  sources:
+    - label: Noy 與 Zhang（2023）生成式 AI 寫作實驗
+      url: https://doi.org/10.1126/science.adh2586
+exam: 補上課本缺少的生成式 AI，也能和知識管理連結：把高手的做法傳給其他人。
+terms:
+  - 生成式 AI
+  - 生產力
+  - 知識傳遞
+readScope: 摘要

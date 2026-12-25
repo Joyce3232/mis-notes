@@ -1,0 +1,13 @@
+---
+import Base from '../layouts/Base.astro'; import { SITE, load } from '../lib/site'; import { FIGURES } from '../figures/index.mjs';
+const { studies } = await load(); const figs = Object.values(FIGURES) as any[]; const n = (k: string) => studies.filter(s => s.data.readScope === k).length;
+---
+<Base title={`說明｜${SITE}`}><div class="prose"><h1>資料來源與查證方式</h1>
+<p>本站是學習用整理，由 AI 協助撰寫。準備考試或寫報告時，請回到課本與論文原文確認。</p>
+<h2>主要課本</h2><p>章節順序、名詞範圍與頁碼依據：<span lang="en">Kenneth C. Laudon &amp; Jane P. Laudon, <i>Management Information Systems: Managing the Digital Firm</i>, 16th ed., Pearson, 2020</span>。內文、例子、圖與題目都是重新撰寫和繪製，沒有收錄課本原文、個案或習題。課本著作權屬原作者與出版社。</p>
+<h2>課本之後的變化</h2><p>這本書的資料大多停在 2018 年前後。每章最後的「課本出版後的變化」列出已經改變的技術、法規或市場，並附上來源，查證日期為 2026 年 12 月。考試若以課本為準，請以課本說法作答。</p>
+<h2>文獻怎麼查證</h2><p>{studies.length} 篇文獻的作者、年份、標題與 DOI 都和 Crossref 書目對照過。其中 {n('摘要')} 篇依原文摘要整理，{n('書目')} 篇只核對了書目。</p>
+<dl class="terms"><div><dt>仍然適用</dt><dd>核心主張有後續研究或實務支持。</dd></div><div><dt>有爭議</dt><dd>後續研究對結論、解釋或適用範圍有不同看法。</dd></div><div><dt>需要更新</dt><dd>技術或市場已經改變，原結論要調整後才能套用。</dd></div><div><dt>尚待驗證</dt><dd>研究較新，獨立的後續驗證還不多。</dd></div></dl>
+<h2>圖示依據</h2><p>全站 {figs.length} 張圖都是自行繪製。標有「示意」的圖只表示大致關係，標有「假設數字」的圖用練習數字說明算法。</p>
+<table><thead><tr><th>圖</th><th>核對依據</th></tr></thead><tbody>{figs.map(f => <tr><td>{f.title}{f.kind && `（${f.kind}）`}</td><td>{f.url ? <a href={f.url}>{f.check}</a> : f.check}</td></tr>)}</tbody></table>
+</div></Base>

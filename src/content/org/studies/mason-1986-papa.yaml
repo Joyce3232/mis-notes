@@ -1,0 +1,25 @@
+subject: org
+chapter: 4
+authors: Mason
+year: 1986
+title: Four Ethical Issues of the Information Age
+venue: MIS Quarterly, 10(1), 5–12
+doi: 10.2307/248873
+url: https://doi.org/10.2307/248873
+oneLine: 資訊時代的四個倫理問題：隱私、正確性、財產權、取得權
+question: 資訊時代最重要的倫理問題是什麼？
+method: 論述性文章，用例子說明每個問題。
+result: 作者提出四個議題，英文首字母合稱 PAPA：隱私（privacy）、正確性（accuracy）、財產權（property）與取得權（accessibility）。摘要指出，威脅隱私的力量有兩個：資訊科技的監視與處理能力增強，以及資訊在決策中的價值提高。
+limits: 屬於規範性主張，沒有實證資料。當時還沒有社群媒體與機器學習。
+evidence:
+  status: 仍然適用
+  reason: 四個議題至今仍是討論資訊倫理的常用架構。後續隱私研究把它細分成更多層次，並指出研究偏重個人層次。
+  sources:
+    - label: Smith、Dinev 與 Xu（2011）資訊隱私研究的跨領域回顧
+      url: https://doi.org/10.2307/41409970
+exam: 可以和課本的五個道德面向對照：隱私對應資訊權利，正確性對應系統品質，財產權相同，取得權接近生活品質中的數位落差。
+terms:
+  - PAPA
+  - 隱私
+  - 資訊倫理
+readScope: 摘要

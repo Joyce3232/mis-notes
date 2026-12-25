@@ -1,0 +1,25 @@
+subject: build
+chapter: 15
+authors: Leidner 與 Kayworth
+year: 2006
+title: "Review: A Review of Culture in Information Systems Research: Toward a Theory of Information Technology Culture Conflict"
+venue: MIS Quarterly, 30(2), 357–399
+doi: 10.2307/25148735
+url: https://doi.org/10.2307/25148735
+oneLine: 文化會影響系統的開發、採用與使用，也會引發衝突
+question: 國家、組織與群體文化怎麼影響資訊科技？
+method: 回顧資訊系統領域的文化研究，並提出理論。
+result: 作者整理文化在資訊系統開發、採用與傳播、使用與成果、管理等方面的影響，並提出「資訊科技文化衝突」的理論，說明科技背後的價值和使用者的價值不一致時會發生什麼事。
+limits: 文化的定義與測量方法在各研究中差異很大，彙整有難度。
+evidence:
+  status: 仍然適用
+  reason: 另一篇回顧從整合、分化與零碎三種觀點看文化，認為單一觀點不足以說明文化和資訊系統的複雜關係。
+  sources:
+    - label: Kappos 與 Rivard（2008）文化、資訊系統與其開發使用過程
+      url: https://doi.org/10.2307/25148858
+exam: 用來說明全球系統的困難常在價值與習慣，不只在技術。
+terms:
+  - 文化
+  - 文化衝突
+  - 全球系統
+readScope: 摘要

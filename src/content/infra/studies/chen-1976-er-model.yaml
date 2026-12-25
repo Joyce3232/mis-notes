@@ -1,0 +1,25 @@
+subject: infra
+chapter: 6
+authors: Chen
+year: 1976
+title: The entity-relationship model—toward a unified view of data
+venue: ACM Transactions on Database Systems, 1(1), 9–36
+doi: 10.1145/320434.320440
+url: https://doi.org/10.1145/320434.320440
+oneLine: 用實體與關係描述真實世界的資料
+question: 設計資料庫時，怎麼把真實世界的意義表達清楚？
+method: 提出實體關係模型與一套圖示方法，並用例子示範設計過程。
+result: 模型納入真實世界的重要語意，圖示法成為設計資料庫的工具。作者也說明它可以作為統整不同資料模型的基礎。
+limits: 屬於方法提案。今天使用的符號（例如三叉線）是後來發展的變化形式。
+evidence:
+  status: 仍然適用
+  reason: 實體關係圖仍是資料庫設計課程與實務的基本工具。關聯式資料庫持續作為主流，也讓這套方法繼續有用。
+  sources:
+    - label: Stonebraker 與 Pavlo（2024）資料模型發展回顧
+      url: https://doi.org/10.1145/3685980.3685984
+exam: 對應課本的實體關係圖。考題常要求依情境畫出一對多關係。
+terms:
+  - 實體關係圖
+  - 資料庫設計
+  - 語意
+readScope: 摘要

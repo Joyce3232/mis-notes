@@ -1,0 +1,27 @@
+subject: build
+chapter: 13
+authors: Lacity、Khan 與 Willcocks
+year: 2009
+title: "A review of the IT outsourcing literature: Insights for practice"
+venue: The Journal of Strategic Information Systems, 18(3), 130–146
+doi: 10.1016/j.jsis.2009.06.002
+url: https://doi.org/10.1016/j.jsis.2009.06.002
+oneLine: 整理委外研究，提出可供實務使用的重點
+question: 學術研究對資訊科技委外提供了哪些實用的建議？
+method: 回顧大量資訊科技委外文獻，依實務主題整理。
+result: 回顧涵蓋為什麼委外、哪些工作適合委外、如何簽約與管理關係、風險、公司需要保留的能力，以及離岸委外等主題。
+limits: 文獻多來自大型企業，且寫作時雲端服務還不普及。
+evidence:
+  status: 仍然適用
+  reason: 作者後續更新回顧，累積更多實證。另有研究逐項拆解離岸專案的額外成本，發現規格說明、知識移轉、控制與協調都會提高費用。
+  sources:
+    - label: Lacity、Khan 與 Yan（2016）企業服務委外文獻更新
+      url: https://doi.org/10.1057/jit.2016.2
+    - label: Dibbern、Winkler 與 Heinzl（2008）離岸專案的額外成本
+      url: https://doi.org/10.2307/25148843
+exam: 對應委外與隱藏成本。申論題可以用它支持「薪資差距不等於節省金額」。
+terms:
+  - 委外
+  - 隱藏成本
+  - 離岸開發
+readScope: 書目

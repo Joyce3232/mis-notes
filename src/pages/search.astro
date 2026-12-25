@@ -1,0 +1,4 @@
+---
+import Base from '../layouts/Base.astro'; import { SITE, href } from '../lib/site';
+---
+<Base title={`搜尋｜${SITE}`}><h1>搜尋</h1><label class="find">輸入主題、學者或名詞<input id="q" type="search" autofocus data-src={href('/index.json')} placeholder="例如：五力、長鞭效應、Porter" /></label><p id="msg" role="status"></p><ul id="r" class="results"></ul></Base>

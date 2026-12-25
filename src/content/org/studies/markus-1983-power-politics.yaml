@@ -1,0 +1,25 @@
+subject: org
+chapter: 3
+authors: Markus
+year: 1983
+title: Power, politics, and MIS implementation
+venue: Communications of the ACM, 26(6), 430–444
+doi: 10.1145/358141.358148
+url: https://doi.org/10.1145/358141.358148
+oneLine: 員工抗拒系統，常和權力重新分配有關
+question: 人為什麼抗拒管理資訊系統？
+method: 比較三種理論，並用一個個案說明各理論的預測。
+result: 三種解釋分別是：人本身的因素、系統設計不良，以及系統特性與組織情境的互動。作者用個案資料說明第三種（互動理論）較有解釋力。
+limits: 主要依靠單一個案，結論適合用來理解機制，不能估計普遍程度。
+evidence:
+  status: 仍然適用
+  reason: 後續研究保留「互動」的想法，並擴充成多層次模型，說明個人的抗拒怎樣隨時間匯聚成群體的抗拒。
+  sources:
+    - label: Lapointe 與 Rivard（2005）抗拒的多層次模型
+      url: https://doi.org/10.2307/25148692
+exam: 對應課本的行為定義與組織政治，也和第 14 章的導入管理相關。
+terms:
+  - 抗拒
+  - 組織政治
+  - 互動理論
+readScope: 摘要

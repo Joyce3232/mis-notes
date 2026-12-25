@@ -1,0 +1,25 @@
+subject: infra
+chapter: 5
+authors: Moore
+year: 1965
+title: Cramming More Components Onto Integrated Circuits
+venue: Electronics, 38（8）；1998 年重印於 Proceedings of the IEEE, 86(1), 82–85
+doi: 10.1109/JPROC.1998.658762
+url: https://doi.org/10.1109/JPROC.1998.658762
+oneLine: 晶片上的元件數量會持續倍增
+question: 積體電路接下來十年會怎麼發展？
+method: 根據當時幾年的產業數據往後推估。
+result: 作者預測積體電路會帶來家用電腦、汽車自動控制與個人行動通訊等應用。文中估計，成本最低時每個晶片的元件數量約每年倍增，並推估到 1975 年。後來他把速度修正為約每兩年。
+limits: 屬於依短期資料所做的推估，並非物理定律。
+evidence:
+  status: 需要更新
+  reason: 倍增趨勢維持了幾十年，如今縮小電晶體越來越困難，效能提升開始更依靠軟體、演算法與專用硬體。
+  sources:
+    - label: Leiserson 等人（2020）摩爾定律之後的效能來源
+      url: https://doi.org/10.1126/science.aam9744
+exam: 課本提醒，流傳的「18 個月」版本並不是 Moore 的原話，這是常見的陷阱題。
+terms:
+  - 摩爾定律
+  - 積體電路
+  - 運算成本
+readScope: 摘要

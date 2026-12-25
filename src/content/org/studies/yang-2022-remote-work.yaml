@@ -1,0 +1,27 @@
+subject: org
+chapter: 2
+authors: Yang 等 11 人
+year: 2022
+title: The effects of remote work on collaboration among information workers
+venue: Nature Human Behaviour, 6(1), 43–54
+doi: 10.1038/s41562-021-01196-4
+url: https://doi.org/10.1038/s41562-021-01196-4
+oneLine: 全公司遠距後，協作網路變得更固定、更封閉
+question: 全公司改為遠距工作，會怎樣改變同事之間的協作？
+method: 分析 61,182 名美國微軟員工 2020 年上半年的電子郵件、行事曆、即時訊息、通話與工時，把疫情前已遠距的人當作比較基準。
+result: 協作網路變得較固定、較像各自獨立的小圈子，跨單位的連結減少。即時溝通減少，非同步溝通增加。
+limits: 只有一家公司，時間是疫情初期的六個月，也沒有直接衡量績效。
+evidence:
+  status: 有爭議
+  reason: 遠距對績效的影響還沒有一致結論：全遠距的研究看到生產力下降，混合制的隨機實驗則沒有看到績效差別，離職率還降低。
+  sources:
+    - label: Gibbs 等人（2023）在家工作與生產力
+      url: https://doi.org/10.1086/721803
+    - label: Bloom 等人（2024）混合辦公的隨機實驗
+      url: https://doi.org/10.1038/s41586-024-07500-2
+exam: 可以用來更新課本的協作一節，並練習區分「協作方式改變」與「績效改變」。
+terms:
+  - 遠距工作
+  - 非同步溝通
+  - 協作網路
+readScope: 摘要

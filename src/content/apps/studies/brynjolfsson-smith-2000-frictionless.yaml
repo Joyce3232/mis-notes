@@ -1,0 +1,25 @@
+subject: apps
+chapter: 10
+authors: Brynjolfsson 與 Smith
+year: 2000
+title: Frictionless Commerce? A Comparison of Internet and Conventional Retailers
+venue: Management Science, 46(4), 563–585
+doi: 10.1287/mnsc.46.4.563.12061
+url: https://doi.org/10.1287/mnsc.46.4.563.12061
+oneLine: 早期網路書店與唱片行比實體便宜，但價差沒有消失
+question: 網路市場真的接近「沒有摩擦」的市場嗎？
+method: 在 15 個月內收集 41 家網路與實體零售商超過 8,500 筆書籍與 CD 價格。
+result: 網路價格比實體低 9% 至 16%，實際幅度要看是否計入稅金、運費與購物成本。網路商家能做很小幅度的調價，反映菜單成本較低。不同網路商家之間的價差仍然可觀，書籍平均 33%、CD 平均 25%，作者認為和品牌、知名度與信任有關。
+limits: 只看 1990 年代末的書籍與 CD，這兩類商品規格完全相同。
+evidence:
+  status: 需要更新
+  reason: 後來一項跨 10 國、56 家同時經營網路與實體的零售商研究發現，約 72% 的情況下，兩邊價格相同。線上比較便宜的說法不能一概而論。
+  sources:
+    - label: Cavallo（2017）比較大型零售商的線上與線下價格
+      url: https://doi.org/10.1257/aer.20160542
+exam: 對應數位市場的搜尋成本與菜單成本。可以提醒自己：搜尋容易不等於價格一致。
+terms:
+  - 價格離散
+  - 搜尋成本
+  - 菜單成本
+readScope: 摘要

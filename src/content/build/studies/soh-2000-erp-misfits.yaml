@@ -1,0 +1,25 @@
+subject: build
+chapter: 15
+authors: Soh、Kien 與 Tay-Yap
+year: 2000
+title: "Enterprise resource planning: cultural fits and misfits"
+venue: Communications of the ACM, 43(4), 47–51
+doi: 10.1145/332051.332070
+url: https://doi.org/10.1145/332051.332070
+oneLine: ERP 內建的做法，不一定適合亞洲的組織
+question: 以西方做法設計的 ERP，用在亞洲會遇到什麼問題？
+method: 個案研究，以新加坡的公立醫院為對象。
+result: 作者把不相符的地方分成資料、功能（處理程序）與輸出三類，並說明這些落差來自國家、產業與組織的特性，例如姓名格式與付款方式不同。組織可以選擇改變自己、繞道處理或修改軟體。
+limits: 個案集中在一個國家的公共醫療，不能直接推論到其他產業。
+evidence:
+  status: 仍然適用
+  reason: 後續的長期質性研究發現更多種類的不適配，並區分缺少功能與軟體強加的做法兩種情形，支持「套裝軟體難以完全適配」的看法。
+  sources:
+    - label: Strong 與 Volkoff（2010）企業系統與組織的適配
+      url: https://doi.org/10.2307/25750703
+exam: 對應軟體在地化，也呼應第 9 章的客製化取捨。
+terms:
+  - ERP
+  - 不適配
+  - 在地化
+readScope: 書目

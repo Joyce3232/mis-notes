@@ -1,0 +1,25 @@
+subject: build
+chapter: 15
+authors: Karimi 與 Konsynski
+year: 1991
+title: Globalization and Information Management Strategies
+venue: Journal of Management Information Systems, 7(4), 7–26
+doi: 10.1080/07421222.1991.11517901
+url: https://doi.org/10.1080/07421222.1991.11517901
+oneLine: 全球策略和資訊科技架構要互相對齊
+question: 企業全球化後，資訊科技的管理策略應該怎麼配合？
+method: 概念分析，討論高階主管面對的選擇。
+result: 作者指出，協調已成為競爭優勢的關鍵，而許多全球企業缺少讓資訊科技架構和全球策略一起演進的清楚做法。文章討論控制方式、組織結構與對應的資訊科技管理策略。
+limits: 沒有量化檢驗，寫作時網際網路尚未商業化。
+evidence:
+  status: 需要更新
+  reason: 對齊的主張仍然有用，但後來的研究指出，國家、組織與群體層次的文化衝突，對系統開發、採用與使用的影響很大，只談結構並不夠。
+  sources:
+    - label: Leidner 與 Kayworth（2006）資訊系統與文化研究回顧
+      url: https://doi.org/10.2307/25148735
+exam: 和課本「策略、結構、系統配置互相對應」的表格同一脈絡。
+terms:
+  - 全球策略
+  - 對齊
+  - 協調
+readScope: 摘要

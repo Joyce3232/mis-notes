@@ -1,0 +1,25 @@
+subject: apps
+chapter: 10
+authors: Resnick 等 4 人
+year: 2006
+title: "The value of reputation on eBay: A controlled experiment"
+venue: Experimental Economics, 9(2), 79–101
+doi: 10.1007/s10683-006-4309-2
+url: https://doi.org/10.1007/s10683-006-4309-2
+oneLine: 好的賣家信譽，讓買家願意多付約 8%
+question: 網路拍賣的信譽評價真的值錢嗎？
+method: 隨機實地實驗：同一位賣家用高信譽帳號與新帳號，販售成對的古董明信片。
+result: 高信譽帳號的表現較好，買家願付價格的差距約為售價的 8.1%。附加實驗則發現，新賣家有一兩則負評並沒有明顯影響買家的意願。
+limits: 只有一位賣家與一種商品，屬於低單價的收藏品市場。
+evidence:
+  status: 仍然適用
+  reason: 後續回顧肯定信譽系統能促進陌生人之間的交易，也指出評價常常偏高，或因為擔心報復而失真。
+  sources:
+    - label: Tadelis（2016）網路平台的信譽與回饋系統
+      url: https://doi.org/10.1146/annurev-economics-080315-015325
+exam: 對應市場創造者與信任問題。可以說明平台怎麼降低資訊不對稱。
+terms:
+  - 信譽系統
+  - 信任
+  - 資訊不對稱
+readScope: 摘要

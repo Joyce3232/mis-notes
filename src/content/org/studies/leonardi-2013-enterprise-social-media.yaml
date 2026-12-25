@@ -1,0 +1,25 @@
+subject: org
+chapter: 2
+authors: Leonardi、Huysman 與 Steinfield
+year: 2013
+title: "Enterprise Social Media: Definition, History, and Prospects for the Study of Social Technologies in Organizations"
+venue: Journal of Computer-Mediated Communication, 19(1), 1–19
+doi: 10.1111/jcc4.12029
+url: https://doi.org/10.1111/jcc4.12029
+oneLine: 企業社群媒體的定義與研究方向
+question: 組織內使用的社群工具該怎麼定義？對溝通有什麼影響？
+method: 專刊導論，整理定義、歷史與當時的研究。
+result: 作者提出企業社群媒體的定義，回顧它進入職場的幾種途徑，並主張要研究它如何促進、也如何限制員工的溝通。
+limits: 屬於概念性整理，沒有直接測量對績效的影響。
+evidence:
+  status: 仍然適用
+  reason: 後續回顧累積了更多研究，並指出效果取決於使用方式，也包含負面影響。
+  sources:
+    - label: Leonardi 與 Vaast（2017）社群媒體在組織中的使用
+      url: https://doi.org/10.5465/annals.2015.0144
+exam: 對應社群商務一節。可以補充課本：工具同時帶來便利與限制。
+terms:
+  - 企業社群媒體
+  - 社群商務
+  - 組織溝通
+readScope: 摘要

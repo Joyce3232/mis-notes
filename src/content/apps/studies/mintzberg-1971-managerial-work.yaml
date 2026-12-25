@@ -1,0 +1,25 @@
+subject: apps
+chapter: 12
+authors: Mintzberg
+year: 1971
+title: "Managerial Work: Analysis from Observation"
+venue: Management Science, 18(2), B-97–B-110
+doi: 10.1287/mnsc.18.2.B97
+url: https://doi.org/10.1287/mnsc.18.2.B97
+oneLine: 直接觀察五位主管，歸納出管理者的十種角色
+question: 管理者實際上每天在做什麼？
+method: 觀察五位主管的工作，並參考其他研究。
+result: 管理者扮演十種角色，分成人際、資訊與決策三類。工作步調快、內容零碎，而且偏好即時的口頭溝通。
+limits: 只觀察五位高階主管，時間在 1960 年代末。
+evidence:
+  status: 有爭議
+  reason: 約 30 年後的對照研究發現不同的樣貌：工作量更大、更常以團體方式和部屬接觸，工作時間零碎的現象沒有當年那麼明顯。作者同時指出兩者仍有許多相似處，管理工作並沒有徹底改變。
+  sources:
+    - label: Tengblad（2006）和明茲伯格研究的比較
+      url: https://doi.org/10.1111/j.1467-6486.2006.00651.x
+exam: 課本的十種角色表直接引用這篇。考題常問某個行為屬於哪個角色。
+terms:
+  - 管理角色
+  - 觀察法
+  - 管理工作
+readScope: 摘要

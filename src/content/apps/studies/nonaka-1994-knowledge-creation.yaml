@@ -1,0 +1,25 @@
+subject: apps
+chapter: 11
+authors: Nonaka
+year: 1994
+title: A Dynamic Theory of Organizational Knowledge Creation
+venue: Organization Science, 5(1), 14–37
+doi: 10.1287/orsc.5.1.14
+url: https://doi.org/10.1287/orsc.5.1.14
+oneLine: 組織的知識，來自內隱與外顯知識之間的持續對話
+question: 組織怎樣創造新知識？
+method: 理論建構，並以企業例子說明。
+result: 知識透過內隱與外顯知識的互動產生，有四種轉換方式：社會化（內隱到內隱）、外化（內隱到外顯）、結合（外顯到外顯）、內化（外顯到內隱）。新知識由個人發展，組織則負責把它說清楚並放大。
+limits: 主要是概念架構，實證證據有限。
+evidence:
+  status: 有爭議
+  reason: 有學者批評，四種轉換缺少難以用更簡單方式解釋的證據，也忽略了本來就無法言說的內隱知識。它仍常用於教學，但不宜當成已證實的定律。
+  sources:
+    - label: Gourlay（2006）對 Nonaka 理論的批評
+      url: https://doi.org/10.1111/j.1467-6486.2006.00637.x
+exam: 課本區分內隱與外顯知識，這篇進一步說明兩者如何轉換。
+terms:
+  - 內隱知識
+  - 外顯知識
+  - 知識創造
+readScope: 摘要

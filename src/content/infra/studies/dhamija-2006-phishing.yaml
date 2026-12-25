@@ -1,0 +1,25 @@
+subject: infra
+chapter: 8
+authors: Dhamija、Tygar 與 Hearst
+year: 2006
+title: Why phishing works
+venue: Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI '06), 581–590
+doi: 10.1145/1124772.1124861
+url: https://doi.org/10.1145/1124772.1124861
+oneLine: 很多人不看瀏覽器的安全提示，釣魚因此有效
+question: 哪些釣魚手法能騙到人？為什麼？
+method: 先分析大量釣魚案例並提出假設，再請 22 位參與者判斷 20 個網站的真假。
+result: 23% 的參與者完全不看網址列、狀態列與安全標示等瀏覽器線索，因此有 40% 的時候判斷錯誤。有些視覺欺騙手法連最有經驗的使用者也會上當。
+limits: 樣本只有 22 人，瀏覽器介面也和今天不同，比例不能直接套用。
+evidence:
+  status: 仍然適用
+  reason: 後來的統合研究彙整多項釣魚實驗，平均約 21% 的人會上當，但不同情境差異很大。人的因素仍是主要弱點。
+  sources:
+    - label: Sommestad 與 Karlzén（2019）釣魚易感性統合研究
+      url: https://doi.org/10.1109/ecrime47957.2019.9037502
+exam: 對應社交工程與釣魚。申論題可以用它支持「只靠技術不夠」。
+terms:
+  - 網路釣魚
+  - 社交工程
+  - 使用者行為
+readScope: 摘要

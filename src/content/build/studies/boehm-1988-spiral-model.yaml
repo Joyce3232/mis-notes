@@ -1,0 +1,25 @@
+subject: build
+chapter: 13
+authors: Boehm
+year: 1988
+title: A spiral model of software development and enhancement
+venue: Computer, 21(5), 61–72
+doi: 10.1109/2.59
+url: https://doi.org/10.1109/2.59
+oneLine: 螺旋模型：每一輪先處理風險最高的部分
+question: 軟體開發流程怎樣才能兼顧規劃與彈性？
+method: 提出流程模型，並說明應用在一個軟體專案的情形。
+result: 螺旋模型以風險為核心，反覆進行「訂目標、評估方案與風險、開發與驗證、規劃下一輪」。它能依風險高低混合使用不同方法。
+limits: 作者承認模型當時還不夠細緻，也需要有能力辨識風險的人員。
+evidence:
+  status: 仍然適用
+  reason: 作者後來和同事提出用風險平衡敏捷與計畫導向方法，延續同樣的想法。以風險決定方法，至今仍是實務上的重要原則。
+  sources:
+    - label: Boehm 與 Turner（2003）用風險平衡敏捷與計畫導向方法
+      url: https://doi.org/10.1109/MC.2003.1204376
+exam: 補充課本的生命週期與雛型法，說明兩者可以依風險混合使用。
+terms:
+  - 螺旋模型
+  - 風險
+  - 軟體流程
+readScope: 摘要

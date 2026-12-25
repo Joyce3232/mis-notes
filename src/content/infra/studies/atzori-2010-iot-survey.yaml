@@ -1,0 +1,25 @@
+subject: infra
+chapter: 7
+authors: Atzori、Iera 與 Morabito
+year: 2010
+title: "The Internet of Things: A survey"
+venue: Computer Networks, 54(15), 2787–2805
+doi: 10.1016/j.comnet.2010.05.010
+url: https://doi.org/10.1016/j.comnet.2010.05.010
+oneLine: 物聯網早期最常被引用的綜述
+question: 物聯網是什麼？需要哪些技術？還有哪些問題？
+method: 綜述當時的概念、技術與應用。
+result: 文章整理了看待物聯網的不同角度，介紹 RFID 與感測網路等技術，並列出應用領域與尚未解決的問題，例如標準、定址、安全與隱私。
+limits: 寫作時雲端與行動裝置還沒像今天普及，市場狀況已經不同。
+evidence:
+  status: 需要更新
+  reason: 後來的綜述加入雲端、霧運算與新的通訊協定，並持續把安全與互通列為主要挑戰。
+  sources:
+    - label: Al-Fuqaha 等人（2015）物聯網技術與協定綜述
+      url: https://doi.org/10.1109/COMST.2015.2444095
+exam: 對應無線感測網路與物聯網一節，安全問題則可連到第 8 章。
+terms:
+  - 物聯網
+  - RFID
+  - 感測網路
+readScope: 書目

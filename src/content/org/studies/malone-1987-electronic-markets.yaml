@@ -1,0 +1,25 @@
+subject: org
+chapter: 3
+authors: Malone、Yates 與 Benjamin
+year: 1987
+title: Electronic markets and electronic hierarchies
+venue: Communications of the ACM, 30(6), 484–497
+doi: 10.1145/214762.214766
+url: https://doi.org/10.1145/214762.214766
+oneLine: 協調成本下降，經濟活動會更多透過市場進行
+question: 資訊科技會讓公司傾向自己做，還是向市場購買？
+method: 以交易成本的觀點做理論分析，並用產業例子說明。
+result: 作者主張，資訊科技降低協調成本，整體上會讓經濟活動按比例更多地使用市場協調，而較少使用層級（公司內部）協調。
+limits: 屬於理論預測，發表時網際網路商業應用尚未出現。
+evidence:
+  status: 有爭議
+  reason: 後來的學者修正這個預測。Clemons 等人認為公司確實會更多外包，但傾向和少數供應商長期合作，並不會完全走向公開市場。
+  sources:
+    - label: Clemons、Reddi 與 Row（1993）往中間移動假說
+      url: https://doi.org/10.1080/07421222.1993.11517998
+exam: 可以用來深化課本的交易成本理論，也有助於理解第 10 章的網路市集與私有產業網路。
+terms:
+  - 交易成本
+  - 電子市場
+  - 外包
+readScope: 摘要

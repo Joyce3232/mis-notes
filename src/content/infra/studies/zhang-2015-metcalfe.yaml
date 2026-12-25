@@ -1,0 +1,25 @@
+subject: infra
+chapter: 5
+authors: Zhang、Liu 與 Xu
+year: 2015
+title: Tencent and Facebook Data Validate Metcalfe's Law
+venue: Journal of Computer Science and Technology, 30(2), 246–251
+doi: 10.1007/s11390-015-1518-1
+url: https://doi.org/10.1007/s11390-015-1518-1
+oneLine: 騰訊與臉書的資料符合梅特卡夫定律
+question: 網路的價值真的和使用者數量的平方成正比嗎？
+method: 用騰訊與臉書的實際營運資料，比較幾種網路價值公式的配適程度。
+result: 標題即為主要結論：兩家公司的資料支持平方關係。
+limits: 只看兩家成功的公司，並用營收代表價值，不能說明失敗的網路平台。
+evidence:
+  status: 有爭議
+  reason: 也有學者認為平方關係高估了網路價值，主張用 n log n 這類成長較慢的公式。網路規模帶來價值沒有太大爭議，成長速度仍有爭論。
+  sources:
+    - label: Briscoe、Odlyzko 與 Tilly（2006）主張梅特卡夫定律有誤
+      url: https://doi.org/10.1109/MSPEC.2006.1653003
+exam: 提醒你把梅特卡夫定律當成經驗法則。課本用「指數」形容，嚴格說應是平方。
+terms:
+  - 梅特卡夫定律
+  - 網路效應
+  - 平台價值
+readScope: 書目

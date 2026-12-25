@@ -1,0 +1,25 @@
+subject: org
+chapter: 1
+authors: Brynjolfsson 與 Hitt
+year: 2000
+title: "Beyond Computation: Information Technology, Organizational Transformation and Business Performance"
+venue: Journal of Economic Perspectives, 14(4), 23–48
+doi: 10.1257/jep.14.4.23
+url: https://doi.org/10.1257/jep.14.4.23
+oneLine: 資訊科技的價值，很大一部分來自組織改變
+question: 要怎麼理解電腦的經濟價值？
+method: 整理個案研究與公司層級的計量證據。
+result: 兩個主要結論：組織上的「投資」對資訊科技投資的價值影響很大；資訊科技的效益常是無形的，而且特別難衡量。
+limits: 屬於整理性文章，資料多來自美國大型企業。組織投資與績效的相關，不必然代表因果。
+evidence:
+  status: 仍然適用
+  reason: 後續研究把無形投資放進生產力衡量，得到的說法與本文一致：導入初期生產力被低估，之後才顯現。
+  sources:
+    - label: Brynjolfsson、Rock 與 Syverson（2021）生產力 J 曲線
+      url: https://doi.org/10.1257/mac.20180386
+exam: 這是「互補資產」與「組織資本」最常被引用的證據，可以用來支持申論題的論點。
+terms:
+  - 互補資產
+  - 無形投資
+  - 組織資本
+readScope: 摘要

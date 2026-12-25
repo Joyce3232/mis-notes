@@ -1,0 +1,25 @@
+subject: infra
+chapter: 8
+authors: Diffie 與 Hellman
+year: 1976
+title: New directions in cryptography
+venue: IEEE Transactions on Information Theory, 22(6), 644–654
+doi: 10.1109/TIT.1976.1055638
+url: https://doi.org/10.1109/TIT.1976.1055638
+oneLine: 公鑰密碼學的起點：不必先私下交換金鑰
+question: 通訊雙方沒有安全管道時，怎麼安全溝通，又怎麼做到等同於簽名的功能？
+method: 理論分析，提出新的密碼系統構想。
+result: 作者指出，電腦通訊的普及讓人們需要減少對安全金鑰管道的依賴，並提供相當於書面簽名的功能。論文提出解決這兩個問題的方向，成為公鑰加密與數位簽章的基礎。
+limits: 論文提出的是構想與金鑰交換方法，完整的公鑰加密系統由後人實作。
+evidence:
+  status: 需要更新
+  reason: 構想沿用至今，但所依賴的數學難題能被夠強大的量子電腦破解，因此需要換成抗量子的演算法。
+  sources:
+    - label: Shor（1997）量子電腦的質因數分解與離散對數演算法
+      url: https://doi.org/10.1137/S0097539795293172
+exam: 對應課本的公鑰加密圖。重點是記住「收件人的公鑰加密」。
+terms:
+  - 公鑰加密
+  - 金鑰交換
+  - 數位簽章
+readScope: 摘要

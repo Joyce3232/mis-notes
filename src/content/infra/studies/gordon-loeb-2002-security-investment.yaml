@@ -1,0 +1,25 @@
+subject: infra
+chapter: 8
+authors: Gordon 與 Loeb
+year: 2002
+title: The economics of information security investment
+venue: ACM Transactions on Information and System Security, 5(4), 438–457
+doi: 10.1145/581271.581274
+url: https://doi.org/10.1145/581271.581274
+oneLine: 資安投資有上限，最脆弱的不一定最該優先保護
+question: 保護一組資訊，最多該花多少錢？
+method: 建立經濟模型，考慮資訊的脆弱程度與外洩時的潛在損失。
+result: 在相同潛在損失下，公司不一定要把錢集中在最脆弱的資訊，因為保護它可能貴得不划算；有時投資在中等脆弱的資訊比較好。在模型設定的兩類函數下，最適投資不超過預期損失的約 37%。
+limits: 結論依賴數學假設，而實務上機率與損失都很難估計。
+evidence:
+  status: 有爭議
+  reason: 後續研究換用不同的外洩機率函數後，得到的上限也不同，所以 37% 不能當成通用規則。「投資要和預期損失相稱」的想法則普遍被接受。
+  sources:
+    - label: Hausken（2006）不同外洩函數下的最適投資
+      url: https://doi.org/10.1007/s10796-006-9011-6
+exam: 對應風險評估與年度預期損失，可以用來討論「保護到什麼程度才划算」。
+terms:
+  - 資安投資
+  - 預期損失
+  - 風險評估
+readScope: 摘要

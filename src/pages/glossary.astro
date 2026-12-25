@@ -1,0 +1,9 @@
+---
+import Base from '../layouts/Base.astro'; import { SITE, load, chapterHref } from '../lib/site';
+const { chapters } = await load(); const m = new Map();
+for (const c of chapters) for (const t of c.data.terms) { const k = t.en.toLowerCase(); if (!m.has(k)) m.set(k, { ...t, refs: [] }); m.get(k).refs.push(c.data); }
+const terms = [...m.values()].sort((a, z) => a.en.localeCompare(z.en, 'en'));
+---
+<Base title={`名詞表｜${SITE}`}><h1>中英名詞表</h1><p>依英文字母排序，共 {terms.length} 個。</p>
+<label class="find">篩選名詞<input id="gq" type="search" placeholder="例如：雲端、ERP、churn" /></label><p id="tn" role="status"></p>
+<dl class="terms" id="t">{terms.map(t => <div><dt>{t.zh} <span lang="en">{t.en}</span></dt><dd>{t.def} {t.refs.map((r: any) => <><a href={chapterHref(r.subject, r.order)}>第 {r.order} 章</a> </>)}</dd></div>)}</dl></Base>

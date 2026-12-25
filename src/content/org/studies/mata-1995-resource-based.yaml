@@ -1,0 +1,25 @@
+subject: org
+chapter: 3
+authors: Mata、Fuerst 與 Barney
+year: 1995
+title: "Information Technology and Sustained Competitive Advantage: A Resource-Based Analysis"
+venue: MIS Quarterly, 19(4), 487–505
+doi: 10.2307/249630
+url: https://doi.org/10.2307/249630
+oneLine: 能帶來持久優勢的，是管理資訊科技的能力
+question: 資訊科技的哪些特質能帶來「持久」的競爭優勢？
+method: 用資源基礎觀點逐一分析四種特質：資金需求、專屬技術、技術能力、管理資訊科技的能力。
+result: 分析結論是，只有管理資訊科技的能力能提供持久優勢，因為它難以快速模仿。
+limits: 屬於理論推論，文中沒有用大量公司資料檢驗。
+evidence:
+  status: 仍然適用
+  reason: 後續回顧支持用資源基礎觀點研究資訊系統，也提醒資訊科技資源常要和其他資源搭配，才會影響績效。
+  sources:
+    - label: Wade 與 Hulland（2004）資源基礎觀點與資訊系統研究回顧
+      url: https://doi.org/10.2307/25148626
+exam: 對應「優勢能不能維持」的討論，也能和互補資產一起答題。
+terms:
+  - 資源基礎觀點
+  - 持久競爭優勢
+  - 管理能力
+readScope: 摘要

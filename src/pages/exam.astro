@@ -1,0 +1,10 @@
+---
+import Base from '../layouts/Base.astro'; import { SITE, SUBJECTS, load, chapterHref } from '../lib/site';
+const { quizzes } = await load();
+const bank = quizzes.flatMap(q => q.data.mc.map(m => ({ s: q.data.subject, c: q.data.chapter, u: chapterHref(q.data.subject, q.data.chapter), q: m.q, o: m.options, a: m.answer, e: m.explain })));
+---
+<Base title={`綜合測驗｜${SITE}`}><div class="exam"><h1>綜合測驗</h1><p>從 {bank.length} 題選擇題中隨機出題，選項順序也會打亂。答完立刻看得到解析。</p>
+<form id="exam"><fieldset><legend>範圍</legend>{SUBJECTS.map(s => <label><input type="checkbox" name="part" value={s.id} checked /> {s.n}　{s.name}</label>)}</fieldset>
+<label class="find">題數<select name="n"><option>10</option><option selected>20</option><option>40</option></select></label>
+<p><button class="button" type="submit">開始出題</button></p><p id="exam-msg" role="status"></p></form><div id="paper"></div></div>
+<script is:inline type="application/json" id="bank" set:html={JSON.stringify(bank).replace(/</g, '\\u003c')}></script></Base>

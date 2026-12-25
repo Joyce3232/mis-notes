@@ -1,0 +1,25 @@
+subject: build
+chapter: 14
+authors: Davis
+year: 1989
+title: Perceived Usefulness, Perceived Ease of Use, and User Acceptance of Information Technology
+venue: MIS Quarterly, 13(3), 319–340
+doi: 10.2307/249008
+url: https://doi.org/10.2307/249008
+oneLine: 科技接受模型：覺得有用，比覺得好用更能預測使用
+question: 什麼因素決定人們會不會接受一套系統？
+method: 開發「知覺有用性」與「知覺易用性」量表，並以兩項研究、共 152 名使用者檢驗。
+result: 兩個因素都和使用行為相關，有用性的關聯明顯較強。分析也顯示，易用性可能透過有用性間接影響使用。
+limits: 使用情形由受訪者自行回報，樣本不大，也沒有納入社會影響等因素。
+evidence:
+  status: 仍然適用
+  reason: 統合分析支持模型在多種情境下有效，效果大小會隨使用者與科技類型改變。後來的整合模型加入社會影響與促成條件等因素。
+  sources:
+    - label: King 與 He（2006）科技接受模型統合分析
+      url: https://doi.org/10.1016/j.im.2006.05.003
+exam: 解釋使用者為什麼抗拒。本章開頭的「點 11 次」同時傷害易用性與有用性。
+terms:
+  - 科技接受模型
+  - 知覺有用性
+  - 知覺易用性
+readScope: 摘要

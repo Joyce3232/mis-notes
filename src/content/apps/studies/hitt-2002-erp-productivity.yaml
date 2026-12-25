@@ -1,0 +1,25 @@
+subject: apps
+chapter: 9
+authors: Hitt、Wu 與 Zhou
+year: 2002
+title: "Investment in Enterprise Resource Planning: Business Impact and Productivity Measures"
+venue: Journal of Management Information Systems, 19(1), 71–98
+doi: 10.1080/07421222.2002.11045716
+url: https://doi.org/10.1080/07421222.2002.11045716
+oneLine: 投資 ERP 的公司，多項財務表現較好
+question: ERP 的效益是否大於成本與風險？
+method: 使用多年、多家公司的 ERP 導入資料與財務資料，做統計分析。
+result: 投資 ERP 的公司在多項財務指標上表現較好。導入後的短期間，績效與生產力會放緩，但資本市場持續給採用者較高的評價。
+limits: 作者說明缺少導入後的中長期資料。採用 ERP 的公司也可能本來就比較好。
+evidence:
+  status: 有爭議
+  reason: 後續研究發現效果並不一致，要看專案範圍等決策：涵蓋較多功能或較多據點的專案，市場反應較好。
+  sources:
+    - label: Ranganathan 與 Brown（2006）ERP 投資與公司市值
+      url: https://doi.org/10.1287/isre.1060.0084
+exam: 對應課本「效益延遲」的說法。引用時要說明是相關，不能直接推論因果。
+terms:
+  - ERP
+  - 生產力
+  - 財務績效
+readScope: 摘要

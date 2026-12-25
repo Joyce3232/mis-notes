@@ -1,0 +1,27 @@
+subject: org
+chapter: 1
+authors: Brynjolfsson
+year: 1993
+title: The productivity paradox of information technology
+venue: Communications of the ACM, 36(12), 66–77
+doi: 10.1145/163298.163309
+url: https://doi.org/10.1145/163298.163309
+oneLine: 電腦投資大增，生產力統計卻看不出來
+question: 企業的電腦運算能力大幅成長，為什麼當時的研究看不到相應的生產力提升？
+method: 回顧製造業與服務業的資訊科技與生產力研究，整理可能的解釋。
+result: 摘要指出，美國經濟的運算能力自 1970 年以來成長超過兩個數量級，生產力卻沒有明顯跟上，兩者關係「廣受討論但了解不多」。文章常被引用的四種解釋是：衡量錯誤、時間落差、利益重新分配，以及管理不當。
+limits: 使用 1990 年代初以前的資料。當時網際網路商業應用還沒普及，結論不能直接套用到今天。
+evidence:
+  status: 需要更新
+  reason: 作者後來的公司層級研究發現資訊科技確實有貢獻，但效果和組織調整有關。也有研究指出，近年美國製造業的資訊科技效益不如先前以為的明顯，爭論仍在進行。
+  sources:
+    - label: Brynjolfsson 與 Hitt（2000）整理組織投資與無形效益
+      url: https://doi.org/10.1257/jep.14.4.23
+    - label: Acemoglu 等人（2014）重新檢驗資訊科技與製造業生產力
+      url: https://doi.org/10.1257/aer.104.5.394
+exam: 對應第 1 章「投資相同、報酬不同」的討論。常考題型是列出生產力悖論的可能解釋。
+terms:
+  - 生產力悖論
+  - 衡量問題
+  - 時間落差
+readScope: 摘要
