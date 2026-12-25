@@ -190,5 +190,5 @@ CRM 套裝也常包含 PRM（管理經銷商等夥伴）與 ERM（管理與顧�
 ## 課本出版後的變化
 
 - **供應鏈韌性**受到重視。2020 年起的疫情、2021 年蘇伊士運河堵塞，以及地緣政治衝突，讓許多公司發現 JIT 太脆弱，因此增加庫存、分散供應商或把產線移近市場。課本強調效率，現在還要衡量中斷的風險。
-- **ERP 換代**：SAP 舊版 Business Suite 7（含 ECC）的主流維護到 2027 年底，付費延長可到 2030 年底（[SAP](https://support.sap.com/en/release-upgrade-maintenance/maintenance-information/maintenance-strategy/s4hana-business-suite7.html)）。許多企業因此面臨升級或更換的決定，這正是轉換成本的實例。
+- **ERP 換代**：SAP 舊版 Business Suite 7 的主流維護到 2027 年底，付費延長可到 2030 年底（[SAP](https://support.sap.com/en/release-upgrade-maintenance/maintenance-information/maintenance-strategy/s4hana-business-suite7.html)）。ERP 6.0 若只裝到增強套件 5 以下，2025 年底就已結束主流維護（[SAP Community](https://community.sap.com/t5/enterprise-resource-planning-blogs-by-sap/maintenance-timelines-for-sap-erp-6-0/bc-p/13524568)）。許多企業因此面臨升級或更換的決定，這正是轉換成本的實例。
 - CRM 產品加入生成式 AI，例如自動摘要通話、草擬回信。效益還要看資料品質，也要注意顧客個資的使用範圍。
