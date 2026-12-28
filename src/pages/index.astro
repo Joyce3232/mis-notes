@@ -14,6 +14,6 @@ const first = chapters[0]; const S = Object.fromEntries(SUBJECTS.map(s => [s.id,
 {SUBJECTS.map(s => { const cs = chapters.filter(c => c.data.subject === s.id); return (
 <section class="track" data-subject={s.id}>
   <div class="track-head"><h2><a href={href(`/${s.id}/`)}><Bi zh={`${s.n}　${s.name}`} en={`${s.nEn}: ${s.en}`} /></a></h2><p><Bi zh={`${s.why}。`} en={`${s.whyEn}.`} /></p></div>
-  <ol class="chapters">{cs.map(c => <li><a href={chapterHref(s.id, c.data.order)} data-key={`${s.id}/${c.data.order}`}><b>{c.data.order}</b><span class="t"><Bi zh={c.data.title} en={c.data.titleEn} /></span></a></li>)}</ol>
+  <ol class="chapters">{cs.map(c => <li><a href={chapterHref(s.id, c.data.order)} data-key={`${s.id}/${c.data.order}`}><b>{c.data.order}</b><span class="t"><Bi zh={c.data.title} en={c.data.titleFull} /></span></a></li>)}</ol>
 </section>);})}
 </Base>

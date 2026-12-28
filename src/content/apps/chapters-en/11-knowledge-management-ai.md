@@ -139,4 +139,4 @@ The medical algorithm in Chapter 4 is an example. The data themselves were biase
 - A study of a customer service center found that with a generative AI assistant, the number of issues resolved per hour rose by 15% on average. Less experienced workers improved the most, while the most experienced became slightly faster and their quality fell slightly ([Brynjolfsson et al., 2025](https://doi.org/10.1093/qje/qjae044)). One way to read this is that the assistant passes the tacit knowledge of senior staff on to newcomers.
 - A writing experiment also found that time fell by 40% and quality rose by 18% ([Noy and Zhang, 2023](https://doi.org/10.1126/science.adh2586)). These results come from specific tasks and cannot be extended to every occupation.
 - Deep learning has also led to breakthroughs in science, such as predicting the three-dimensional structure of proteins ([Jumper et al., 2021](https://doi.org/10.1038/s41586-021-03819-2)).
-- Regulation is catching up. The EU's AI Act has been passed and is taking effect in stages; see Chapter 4.
+- Regulation is catching up. The AI Act of the EU has been passed and is taking effect in stages; see Chapter 4.

@@ -47,13 +47,13 @@ terms:
     en: executive support system (ESS)
     def: 協助高階主管處理非例行決策，常以入口網站或數位儀表板呈現。
   - zh: 商業智慧
-    en: business intelligence
+    en: business intelligence (BI)
     def: 整理、分析並提供資料，協助主管與員工做更好決策的工具總稱。
   - zh: 企業應用系統
     en: enterprise applications
     def: 跨越部門與層級、協調整個公司流程的系統。
   - zh: 企業系統
-    en: enterprise system / ERP
+    en: enterprise system / enterprise resource planning (ERP)
     def: 把製造、財會、銷售行銷與人資流程整合到單一軟體系統。
   - zh: 供應鏈管理系統
     en: supply chain management (SCM) system
@@ -80,10 +80,10 @@ terms:
     en: chief information officer (CIO)
     def: 負責公司資訊科技策略與運用的高階主管。
   - zh: IT 治理
-    en: IT governance
+    en: information technology (IT) governance
     def: 規範組織內資訊科技使用的策略與政策，包括決策權與課責。
   - zh: 影子 IT
-    en: shadow IT
+    en: shadow IT (information technology)
     def: 使用單位沒有經過資訊部門就自行採用的系統或服務。
 ---
 
@@ -153,7 +153,7 @@ MIS 這個詞有兩種意思，考試時要看上下文。廣義是這門學科�
 
 高階主管的英文縮寫常考：CIO 是資訊長，CSO 管資訊安全，CPO 管隱私，CKO 管知識，CDO 管資料。
 
-IT 治理（IT governance）回答的是：資訊部門要集中還是分散？哪些決策由誰做？預算誰負責？集中管理容易統一標準、控制成本；分散管理比較能快速回應單位需求，但可能重複投資。
+IT 治理（information technology governance）回答的是：資訊部門要集中還是分散？哪些決策由誰做？預算誰負責？集中管理容易統一標準、控制成本；分散管理比較能快速回應單位需求，但可能重複投資。
 
 ## 常見混淆
 

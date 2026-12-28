@@ -1,5 +1,6 @@
 // 檢查數量、交叉引用與內容完整性(欄位格式由 Astro 建置時檢查)。
-import fs from 'node:fs'; import path from 'node:path'; import YAML from 'yaml'; import { FIGURES } from '../src/figures/index.mjs';
+import fs from 'node:fs'; import path from 'node:path'; import { ABBR, abbrOf, scan } from '../src/lib/abbr.mjs';
+import YAML from 'yaml'; import { FIGURES } from '../src/figures/index.mjs';
 const root = 'src/content', want = { org: [1,4,3], infra: [5,8,3], apps: [9,12,3], build: [13,15,3] };
 const only = process.argv[2]; const err = []; const chapters = new Map(), data = {};
 const ls = d => fs.existsSync(d) ? fs.readdirSync(d).sort() : [];
@@ -42,5 +43,10 @@ if (!only) for (const s of Object.keys(want)) for (const k of ['chapters', 'quiz
     if (k === 'chapters') { for (const x of ['keyPoints', 'sections', 'terms']) same(x, z[x].length, e[x].length); same('連結', urls(tz), urls(te)); }
     if (k === 'quizzes') { same('選擇題', z.mc.length, e.mc.length); z.essay.forEach((q, i) => same(`申論 ${i + 1} 要點`, q.points.length, e.essay[i]?.points.length)); e.mc.forEach((m, i) => { if (new Set(m.options).size !== 4) err.push(`${at}: 第 ${i + 1} 題選項重複`); }); }
     if (k === 'studies') { same('來源', z.evidence.sources.length, e.sources.length); same('名詞', z.terms.length, e.terms.length); } } }
+// 縮寫：內容裡出現的每個縮寫都要列在 src/lib/abbr.mjs；名詞的英文欄要同時有縮寫與全名
+const NAMES = new Set(['SAP', 'NT', 'CHAOS']), flat = t => t.toLowerCase().replace(/[- ]+/g, ' ');
+if (!only) for (const s of Object.keys(want)) for (const k of ['chapters', 'chapters-en', 'quizzes', 'quizzes-en', 'studies', 'studies-en']) for (const f of ls(`${root}/${s}/${k}`)) {
+  const at = `${s}/${k}/${f}`, t = fs.readFileSync(`${root}/${s}/${k}/${f}`, 'utf8').replace(/^\s*(title|venue|authors|doi|url|label):.*$/gm, '').replace(/https?:[^\s)]+/g, ''); const no = new Set([...t.matchAll(/(?<![A-Za-z0-9_-])(?:[A-Z]{2,}\d*|[A-Z]\d[A-Z]|\dG|[A-Z][a-z]?[a-z][A-Z]|No[A-Z]{3}|IPv\d|VoIP|DDoS)(?=s?(?![A-Za-z0-9]))/g)].map(m => m[0]).filter(x => !ABBR[x] && !NAMES.has(x))); no.forEach(x => err.push(`${at}: 縮寫 ${x} 沒有列在 src/lib/abbr.mjs`));
+  if (k === 'chapters') { const d = YAML.parse(fs.readFileSync(`${root}/${s}/${k}/${f}`, 'utf8').split(/^---$/m)[1]); for (const x of d.terms) for (const a of scan(x.en)) { if (a === 'SQL' && x.en.includes('not only SQL')) continue; const v = abbrOf(a, d.order); if (![v[0], v[2]].some(n => n && flat(x.en).includes(flat(n)))) err.push(`${at}: 名詞「${x.zh}」的英文缺 ${a} 的全名`); } } }
 if (err.length) { console.error(err.join('\n')); console.error(`\n${err.length} 個問題`); process.exit(1); }
 console.log('內容檢查通過');

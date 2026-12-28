@@ -70,7 +70,7 @@ terms:
     en: digital firm
     def: 和顧客、供應商、員工的重要往來幾乎都以數位方式進行的公司。
   - zh: 資訊科技基礎建設
-    en: IT infrastructure
+    en: information technology (IT) infrastructure
     def: 硬體、軟體、資料管理、網路，加上操作這些技術的人，構成全公司共用的平台。
   - zh: 互補資產
     en: complementary assets

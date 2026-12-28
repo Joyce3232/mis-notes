@@ -62,7 +62,7 @@ terms:
     en: Internet service provider (ISP)
     def: 擁有網際網路固定連線，並把連線賣給用戶的公司。
   - zh: IP 位址
-    en: IP address
+    en: Internet Protocol (IP) address
     def: 網路上每個裝置的數字位址。
   - zh: 網域名稱系統
     en: Domain Name System (DNS)
@@ -71,7 +71,7 @@ terms:
     en: Internet Protocol version 6
     def: 使用 128 位元位址的新版協定，解決 IPv4 位址不足的問題。
   - zh: 網路電話
-    en: Voice over IP (VoIP)
+    en: Voice over Internet Protocol (VoIP)
     def: 用封包交換在 IP 網路上傳送語音。
   - zh: 虛擬私有網路
     en: virtual private network (VPN)

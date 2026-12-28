@@ -138,4 +138,4 @@ Each perspective has its own measurable KPIs, so attention does not go to financ
 
 - The benefits of data-driven decisions come with conditions. Later research on US manufacturing found that the gains from predictive analytics were concentrated in firms with complementary conditions, such as investment in information technology, educated workers, or a suitable plant design ([Brynjolfsson et al., 2021](https://doi.org/10.1057/s11369-021-00224-5)).
 - Many analytics tools now accept questions in everyday language. This makes them easier for casual users, but it also makes it more important to judge where an answer comes from and what its limits are.
-- Transparency in automated decisions has become a legal issue. The EU's GDPR and AI Act both regulate automated decisions that affect individuals; see Chapter 4.
+- Transparency in automated decisions has become a legal issue. The GDPR and the AI Act of the EU both regulate automated decisions that affect individuals; see Chapter 4.

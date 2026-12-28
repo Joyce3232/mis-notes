@@ -5,7 +5,7 @@ summary: "Information technology raises five kinds of problems: privacy, intelle
 keyPoints:
   - The five moral dimensions of the information age are information rights and obligations, property rights and obligations, accountability and control, system quality, and quality of life.
   - Ethical analysis has five steps, and there are six principles you can use, such as the Golden Rule and the utilitarian principle.
-  - Privacy protection in the United States is based on Fair Information Practices. The EU's GDPR takes a stricter approach to informed consent.
+  - Privacy protection in the United States is based on Fair Information Practices. The GDPR of the EU takes a stricter approach to informed consent.
   - "Intellectual property can be protected in four ways: copyright, patents, trademarks, and trade secrets."
   - Technology redistributes power, jobs, and health risks, and its effects are not evenly spread.
 sections:
@@ -108,7 +108,7 @@ A first-party cookie is set by the website you are visiting, for example to reme
 |---|---|---|
 | Default | Data may be collected | Data may not be collected |
 | What the user has to do | Actively ask for it to stop | Actively give consent |
-| Where it is common | Business practice in the United States | The spirit of the EU's GDPR |
+| Where it is common | Business practice in the United States | The spirit of the GDPR in the EU |
 | Burden on the user | Heavier | Lighter |
 
 Under the GDPR, an organization that processes the personal data of people in the EU must have a legal basis and give a clear explanation. Individuals can look up, correct, delete, and take away their data. The law does not look at where a company is located. It may apply to any company that offers goods or services to people in the EU.
@@ -151,5 +151,5 @@ Digital media are especially hard to protect. Copying costs almost nothing, the 
 
 - **Data transfers between the EU and the United States**: the early Safe Harbor framework became invalid in 2015, and its successor, Privacy Shield, was ruled invalid by the Court of Justice of the EU in 2020. The current Data Privacy Framework took effect in July 2023, and the EU General Court upheld it in September 2025 ([eucrim](https://eucrim.eu/news/general-court-confirms-adequacy-of-us-data-protection/)).
 - **Third-party cookies**: Google once planned to phase out third-party cookies in Chrome. In April 2025 it decided to keep its current approach, and in October of the same year it retired most of the replacement technologies ([Google's announcement](https://privacysandbox.google.com/blog/update-on-plans-for-privacy-sandbox-technologies)). Safari and Firefox have long restricted cross-site tracking by default.
-- **AI regulation**: the EU's AI Act regulates systems according to their level of risk. Amendments in 2026 postponed the obligations for most high-risk systems to December 2027, and those for systems embedded in products to August 2028 ([European Parliament](https://www.europarl.europa.eu/legislative-train/package-digital-package/file-digital-omnibus-on-ai)).
+- **AI regulation**: the AI Act of the EU regulates systems according to their level of risk. Amendments in 2026 postponed the obligations for most high-risk systems to December 2027, and those for systems embedded in products to August 2028 ([European Parliament](https://www.europarl.europa.eu/legislative-train/package-digital-package/file-digital-omnibus-on-ai)).
 - **Taiwan**: amendments to the Personal Data Protection Act were promulgated in November 2025. They add or adjust rules on matters such as breach notification and the supervisory authority, and the Executive Yuan will set the date on which they take effect ([Laws and Regulations Database](https://law.moj.gov.tw/LawClass/LawAll.aspx?Pcode=I0050021)). In Taiwan, economic rights in a copyrighted work are in principle protected until 50 years after the author's death ([Copyright Act, Article 30](https://law.moj.gov.tw/LawClass/LawAll.aspx?Pcode=J0070017)). The 70 years given in the textbook is the rule in the United States. Laws change quickly, so always check the latest official text.

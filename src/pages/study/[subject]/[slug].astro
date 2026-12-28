@@ -1,5 +1,6 @@
 ---
 import Base from '../../../layouts/Base.astro'; import Bi from '../../../components/Bi.astro';
+import { bi, headline } from '../../../lib/pair.mjs';
 import { load, chapterHref, cite, STATUS_EN } from '../../../lib/site';
 export async function getStaticPaths() { const { studies } = await load(); return studies.map(s => ({ params: { subject: s.data.subject, slug: s.id.split('/').pop() }, props: { s } })); }
 const { s } = Astro.props; const d = s.data, e = s.en; const { chapters } = await load();
@@ -10,9 +11,9 @@ const parts = [['想回答什麼', 'The question', d.question, e.question], ['�
 <Base title={`${cite(d.authors)} (${d.year})｜文獻`} titleEn={`${cite(d.authors)} (${d.year}) | Studies`} description={d.oneLine} subject={d.subject}>
 <article class="study-page">
 {c && <p class="crumb"><a href={chapterHref(d.subject, d.chapter)}><Bi zh={`第 ${d.chapter} 章・${c.data.title}`} en={`Chapter ${d.chapter}, ${c.data.titleEn}`} /></a></p>}
-<h1><Bi zh={d.oneLine} en={e.oneLine} /></h1>
+<h1 set:html={bi(headline(d.oneLine), e.oneLine)} />
 <p class="cite" lang="en">{cite(d.authors)} ({d.year}). {d.title}. <i>{cite(d.venue)}</i></p>
-<p><a href={d.url}><Bi zh={`原文 DOI：${d.doi}`} en={`Original article, DOI: ${d.doi}`} /></a></p>
+<p><a href={d.url}><Bi zh={`原文 DOI（digital object identifier）：${d.doi}`} en={`Original article, DOI (digital object identifier): ${d.doi}`} /></a></p>
 <section class="verdict"><h2><Bi zh="現在怎麼看" en="How it stands today" /></h2><p><span class="status" data-s={d.evidence.status}><Bi zh={d.evidence.status} en={STATUS_EN[d.evidence.status]} row /></span></p><p><Bi zh={d.evidence.reason} en={e.reason} /></p>
 {d.evidence.sources.length > 0 && <ul>{d.evidence.sources.map((x, i) => <li><a href={x.url}><Bi zh={x.label} en={e.sources[i]} /></a></li>)}</ul>}</section>
 {parts.map(([hz, he, z, en]) => <><h2><Bi zh={hz} en={he} /></h2><p><Bi zh={z} en={en} /></p></>)}

@@ -19,6 +19,8 @@ main{padding-block:1.5rem 4rem}footer{border-top:1px solid var(--line);padding-b
 .chapters a{display:flex;gap:.7rem;padding:.4rem 0;text-decoration:none;color:var(--ink);border-bottom:1px solid var(--line)}.chapters a:hover span{text-decoration:underline}.chapters b,.toc b{color:var(--ac);min-width:1.5em;font-variant-numeric:tabular-nums}.chapters small{margin-left:auto;white-space:nowrap;color:var(--good)}
 /* 中英並列：data-lang 指定的主要語言排在上面，另一種語言排在下面，字較小、顏色較淡 */
 .bi{display:flex;flex-direction:column;gap:.12em;min-width:0}.bi.row{display:inline-flex;flex-flow:row wrap;align-items:baseline;gap:0 .55em}
+/* 項目符號與編號自己畫：Safari 會把預設的符號留在原始碼的第一種語言，切換後就對不到上面那一行 */
+main :is(.prose,.keys,.verdict,.after,.essay) :is(ul,ol){list-style:none;padding-left:1.5rem}main :is(.prose,.keys,.verdict,.after,.essay) li{position:relative}main :is(.prose,.keys,.verdict,.after,.essay) li::before{content:"•";position:absolute;right:100%;top:0;margin-right:.55rem;line-height:var(--lh,1.8)}[data-lang=en]{--lh:1.6}main .prose ol{counter-reset:n}main .prose ol>li{counter-increment:n}main .prose ol>li::before{content:counter(n) "."}
 .bi>*{min-width:0}[lang=en]{line-height:1.6}.bi>.en{hyphens:none}
 [data-lang=en] .bi>.en{order:-1}
 [data-lang=zh] .bi>.en,[data-lang=en] .bi>.zh{font-size:.9em;font-weight:400;color:var(--soft)}
@@ -34,13 +36,14 @@ main{padding-block:1.5rem 4rem}footer{border-top:1px solid var(--line);padding-b
 .toc{list-style:none;padding:0}.toc a{display:flex;gap:1rem;padding:.8rem 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}.toc a:hover strong{text-decoration:underline}.toc em{display:block;font-style:normal;margin-top:.3em}
 .chapter,.study-page{max-width:44rem;margin-inline:auto}.prose{max-width:44rem;margin-inline:auto}
 .keys,.verdict{background:var(--panel);padding:1rem 1.4rem;border-radius:8px}.keys h2,.verdict h2{margin:.2em 0;font-size:1.15rem}
-.jump{display:flex;gap:1.25rem;margin-block:1rem}
+.jump{display:flex;flex-wrap:wrap;gap:.4rem 1.25rem;margin-block:1rem}
 .prose table{border-collapse:collapse;display:block;overflow-x:auto;font-size:.97rem}.prose th,.prose td{border-bottom:1px solid var(--line);padding:.55rem .8rem .55rem 0;text-align:left;vertical-align:top;min-width:7.5rem}.prose th{border-bottom:2px solid var(--ac)}
 .prose blockquote{margin:1.2rem 0;padding:.2rem 1.2rem;background:var(--panel);border-radius:8px}
 .study{padding:1rem 0;border-bottom:1px solid var(--line)}.study h3{margin:.2rem 0}.study p{margin:.2rem 0}.study .cite{font-size:.95rem}
 .meta{display:flex;flex-wrap:wrap;gap:.2rem 1rem;font-size:.95rem}
 .status{font-weight:700}.status[data-s=仍然適用]{color:var(--good)}.status[data-s=仍然適用]::before{content:"✓ "}.status[data-s=有爭議]{color:var(--warn)}.status[data-s=有爭議]::before{content:"◐ "}.status[data-s=需要更新]{color:var(--ac)}.status[data-s=需要更新]::before{content:"↻ "}.status[data-s=尚待驗證]{color:var(--soft)}.status[data-s=尚待驗證]::before{content:"? "}
 .terms>div{padding:.6rem 0;border-bottom:1px solid var(--line)}.terms dt{font-weight:700}.terms dd{margin:0}.terms .refs{display:flex;flex-wrap:wrap;gap:0 1.2rem;font-size:.95rem}
+.abbrs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,19rem),1fr));gap:0 2rem;margin:0}.abbrs>div{display:grid;grid-template-columns:6.5rem minmax(0,1fr);gap:.6rem;padding:.5rem 0;border-bottom:1px solid var(--line)}.abbrs dt{font-weight:700}.abbrs dd{margin:0}.abbrs dd>.bi{gap:0}h1 .nb{display:inline-block}.abbrs .refs{display:flex;flex-wrap:wrap;gap:0 .9rem;font-size:.85rem}.fig-abbr{margin-top:.4rem}
 .quiz ol{padding:0;list-style:none}.quiz li{margin-block:1.6rem}.quiz fieldset{border:0;padding:0;margin:0;min-width:0}.quiz legend{font-weight:700;padding:0;margin-bottom:.4rem}.quiz label{display:flex;gap:.6rem;padding:.4rem .7rem;border-radius:6px;cursor:pointer}.quiz label:hover{background:var(--panel)}.quiz input{accent-color:var(--ac);align-self:flex-start;flex:none;margin-top:.62em}.quiz .q{display:flex;gap:.5rem}.quiz label b{font-weight:400}.quiz .o{flex:1}.right{color:var(--good);font-weight:700}.right b{font-weight:700}.wrong{color:var(--bad)}.right .bi>*,.wrong .bi>*{color:inherit!important}.tag{white-space:nowrap;font-size:.9em}.score{font-weight:700}summary{cursor:pointer;color:var(--ac);padding-block:.3rem}summary .bi.row{max-width:calc(100% - 1.6rem);vertical-align:top}
 .pager{display:flex;justify-content:space-between;gap:1rem;margin-top:2rem}.pager a{flex:1;min-width:0;padding-block:.8rem;border-top:3px solid var(--ac);text-decoration:none;font-weight:700}.pager small{display:block;font-weight:400;color:var(--soft)}.next{text-align:right}
 .filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(10rem,1fr));gap:1rem}.filters label,.find{display:grid;gap:.2rem;font-weight:700}.filters select,.find input{font:inherit;font-weight:400;padding:.5rem;border:1px solid var(--soft);border-radius:6px;background:var(--bg);color:var(--ink);width:100%}

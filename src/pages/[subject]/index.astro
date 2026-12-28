@@ -8,6 +8,6 @@ const cs = chapters.filter(c => c.data.subject === s.id);
 <Base title={`${s.name}｜${SITE}`} titleEn={`${s.en} | ${SITE_EN}`} subject={s.id}>
 <h1><Bi zh={`${s.n}　${s.name}`} en={`${s.nEn}: ${s.en}`} /></h1><p class="lead"><Bi zh={`${s.why}。`} en={`${s.whyEn}.`} /></p>
 <p class="crumb"><Bi zh={`課本篇名：${s.book}`} en={`Title in the textbook: ${s.book}`} /></p>
-<ol class="toc">{cs.map(c => <li><a href={chapterHref(s.id, c.data.order)}><b>{c.data.order}</b><span><strong><Bi zh={c.data.title} en={c.data.titleEn} /></strong><em><Bi zh={c.data.summary} en={c.en.summary} /></em></span></a></li>)}</ol>
+<ol class="toc">{cs.map(c => <li><a href={chapterHref(s.id, c.data.order)}><b>{c.data.order}</b><span><strong><Bi zh={c.data.title} en={c.data.titleFull} /></strong><em><Bi zh={c.data.summary} en={c.en.summary} /></em></span></a></li>)}</ol>
 {next && <p><a href={href(`/${next.id}/`)}><Bi zh={`下一篇：${next.n}　${next.name}`} en={`Next: ${next.nEn}: ${next.en}`} /></a></p>}
 </Base>

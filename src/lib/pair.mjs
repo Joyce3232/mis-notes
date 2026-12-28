@@ -3,6 +3,8 @@ const VOID = new Set(['br', 'hr', 'img']);
 const BOX = new Set(['ul', 'ol', 'table', 'thead', 'tbody', 'tr', 'blockquote']);
 const CJK = /[\u3400-\u9fff]/;
 export const bi = (zh, en, cls = '') => !en || zh === en ? zh : !zh ? en : `<span class="bi${cls ? ' ' + cls : ''}"><span class="zh" lang="zh-Hant">${zh}</span><span class="en" lang="en">${en}</span></span>`;
+// 大標太長時從冒號後面換行，不拆開詞
+export const headline = t => t.split(/(?<=：)/).map(x => `<span class="nb">${x}</span>`).join('');
 export function blocks(html) {
   const out = [], re = /<(\/?)([a-z][a-z0-9]*)([^>]*)>/g; let depth = 0, start = 0, open = '', m;
   while ((m = re.exec(html))) {

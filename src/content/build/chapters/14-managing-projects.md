@@ -89,7 +89,7 @@ terms:
     en: Gantt chart
     def: 用橫條表示各項工作起訖時間的圖。
   - zh: PERT 圖
-    en: PERT chart
+    en: Program Evaluation and Review Technique (PERT) chart
     def: 用網路圖表示工作之間的先後關係。
   - zh: 使用者抗拒
     en: user resistance

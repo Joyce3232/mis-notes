@@ -2,6 +2,7 @@
 import { T, B, A, Q, L, P, svg, paint, strings } from './kit.mjs';
 import { enOf, trOf, cell, checkEn, KIND } from './en.mjs';
 import { bi } from '../lib/pair.mjs';
+import { legend, scan, sorted } from '../lib/abbr.mjs';
 const BK = s => `Laudon 16 版 ${s}`;
 const F = {};
 const fig = (id, w, h, body, o) => { F[id] = { id, w, h, body, ...o }; };
@@ -162,10 +163,11 @@ fig('core-systems', 600, 330, `<ellipse class="r1" cx="230" cy="165" rx="220" ry
 
 // 補上英文。缺翻譯時建置會直接失敗。
 for (const f of Object.values(F)) { const e = enOf(f.id); if (!e) throw new Error(`圖 ${f.id} 缺英文`); f.en = { title: e.title, alt: e.alt, caption: e.caption, kind: f.kind && KIND[f.kind], check: checkEn(f.check) }; const used = new Set(strings(f.body)); if (f.table) [f.table.head, ...f.table.rows].flat().forEach(s => used.add(String(s))); f.words = [...used]; used.forEach(s => trOf(f.id)(s)); for (const k of Object.keys(e.t)) if (!used.has(k)) throw new Error(`圖 ${f.id} 沒有用到的翻譯：${k}`); }
+for (const [id, f] of Object.entries(F)) f.abbr = sorted(scan([f.title, f.caption, f.en.title, f.en.caption, paint(f.body), paint(f.body, trOf(id))].join(' ')));
 export const FIGURES = F;
 const table = f => { const c = s => bi(String(s), cell(f.id, s)); return `<details><summary>${bi('看數據表', 'View the data table')}</summary><table><thead><tr>${f.table.head.map(h => `<th>${c(h)}</th>`).join('')}</tr></thead><tbody>${f.table.rows.map(r => `<tr>${r.map(d => `<td>${c(d)}</td>`).join('')}</tr>`).join('')}</tbody></table></details>`; };
 // 圖有中文版與英文版，平常顯示主要語言的那一張，按鈕可以叫出另一張
 export function figureHtml(id, n) { const f = F[id]; if (!f) throw new Error(`沒有這張圖：${id}`); const e = f.en;
-  return `<figure class="fig" id="fig-${id}"><div class="fig-title">${bi(`圖 ${n}　${f.title}${f.kind ? `<span class="fig-kind">${f.kind}</span>` : ''}`, `Figure ${n}. ${e.title}${f.kind ? `<span class="fig-kind">${e.kind}</span>` : ''}`)}</div><div class="fig-pair"><div class="fig-box zh">${svg(f.w, f.h, paint(f.body), f.alt)}</div><div class="fig-box en" lang="en">${svg(f.w, f.h, paint(f.body, trOf(id)), e.alt)}</div></div><p class="fig-tools"><button type="button" class="fig-zoom" aria-pressed="false">${bi('放大', 'Zoom', 'row')}</button><button type="button" class="fig-both" aria-pressed="false"><span class="zh-main">並列英文圖</span><span class="en-main" lang="en">Show Chinese figure below</span></button></p><figcaption>${bi(f.caption, e.caption)}${f.table ? table(f) : ''}</figcaption></figure>`; }
+  return `<figure class="fig" id="fig-${id}"><div class="fig-title">${bi(`圖 ${n}　${f.title}${f.kind ? `<span class="fig-kind">${f.kind}</span>` : ''}`, `Figure ${n}. ${e.title}${f.kind ? `<span class="fig-kind">${e.kind}</span>` : ''}`)}</div><div class="fig-pair"><div class="fig-box zh">${svg(f.w, f.h, paint(f.body), f.alt)}</div><div class="fig-box en" lang="en">${svg(f.w, f.h, paint(f.body, trOf(id)), e.alt)}</div></div><p class="fig-tools"><button type="button" class="fig-zoom" aria-pressed="false">${bi('放大', 'Zoom', 'row')}</button><button type="button" class="fig-both" aria-pressed="false"><span class="zh-main">並列英文圖</span><span class="en-main" lang="en">Show Chinese figure below</span></button></p><figcaption>${bi(f.caption, e.caption)}${f.abbr.length ? `<div class="fig-abbr">${bi(...legend(f.abbr, +String(n).split('-')[0]))}</div>` : ''}${f.table ? table(f) : ''}</figcaption></figure>`; }
 // 把章節 HTML 中的 [[代號]] 換成圖，並依出現順序編號
 export function withFigures(html, chapter) { let n = 0; return html.replace(/<p>\[\[([a-z0-9-]+)\]\]<\/p>/g, (_, id) => figureHtml(id, `${chapter}-${++n}`)); }

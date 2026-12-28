@@ -71,7 +71,7 @@ terms:
     en: evil twin
     def: 假冒可信任熱點的無線網路，用來攔截使用者資料。
   - zh: 資料隱碼攻擊
-    en: SQL injection
+    en: Structured Query Language (SQL) injection
     def: 利用網頁輸入欄位的漏洞，把惡意查詢指令送進資料庫。
   - zh: 社交工程
     en: social engineering

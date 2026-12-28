@@ -50,13 +50,13 @@ mc:
       - It needs no testing at all and no participation by users
       - It can be used only in hardware manufacturing and not in software
     explain: Agile works in repeated short cycles. Requirements can be adjusted in the next round, and testing continues throughout.
-  - q: Which of the following best represents the problem that DevOps tries to solve?
+  - q: The people who write programs and the people who run the systems work separately. Every new release fails after launch, and each side blames the other. Which approach addresses this most directly?
     options:
-      - Senior managers do not understand the company's long-term strategy
-      - Development and operations work separately, and errors are common after launch
-      - The contract price of the outsourcing vendor goes up every year
-      - Reports that users develop by themselves lack proper controls
-    explain: DevOps stresses close cooperation between development and operations, so that delivery is both fast and stable.
+      - A scoring model
+      - DevOps
+      - The direct cutover strategy
+      - End-user development
+    explain: DevOps makes both sides share responsibility and automates testing and deployment, so delivery is both fast and stable. A scoring model is used to choose projects, a direct cutover is a way to change systems, and end-user development means users build things themselves.
 essay:
   - q: A city government needs to replace its tax system. Choose a development method and a conversion strategy, and explain your reasons.
     points:

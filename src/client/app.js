@@ -45,8 +45,8 @@ function quiz(root) {
   }));
 }
 function glossary(root) {
-  const box = root.querySelector('#t'); if (!box) return; const rows = [...box.children], n = root.querySelector('#tn');
-  root.querySelector('#gq').addEventListener('input', e => { const v = e.target.value.trim().toLowerCase(); let c = 0; rows.forEach(r => { r.hidden = !r.textContent.toLowerCase().includes(v); if (!r.hidden) c++; }); if (!v) say(n, ''); else if (c) say(n, `符合 ${c} 個`, `${c} found`); else say(n, '找不到，換個說法試試', 'Nothing found. Try another word'); });
+  const box = root.querySelector('#t'); if (!box) return; const rows = [...box.children, ...root.querySelectorAll('#ab>div')], part = root.querySelector('#abbr'), n = root.querySelector('#tn');
+  root.querySelector('#gq').addEventListener('input', e => { const v = e.target.value.trim().toLowerCase(); let c = 0; rows.forEach(r => { r.hidden = !r.textContent.toLowerCase().includes(v); if (!r.hidden) c++; }); part.hidden = !part.querySelector('dl>div:not([hidden])'); if (!v) say(n, ''); else if (c) say(n, `符合 ${c} 個`, `${c} found`); else say(n, '找不到，換個說法試試', 'Nothing found. Try another word'); });
 }
 function studies(root) {
   const f = root.querySelector('#f'); if (!f) return; const cards = [...root.querySelectorAll('#list .study')];

@@ -37,7 +37,7 @@ mc:
     options:
       - 企業間網路（extranet）
       - 企業內部網路（intranet）
-      - 影子 IT（shadow IT）
+      - 影子 IT（shadow information technology）
       - 高階主管支援系統（ESS）
     answer: 0
     explain: 開放給公司以外的授權夥伴使用，稱為 extranet。

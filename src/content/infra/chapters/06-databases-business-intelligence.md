@@ -74,7 +74,7 @@ terms:
     en: entity-relationship diagram
     def: 用圖說明資料庫中各實體之間關係的工具。
   - zh: 非關聯式資料庫
-    en: nonrelational (NoSQL) DBMS
+    en: nonrelational (NoSQL, not only SQL) database management system (DBMS)
     def: 使用較有彈性的資料模型，適合分散在多台機器上的大量資料。
   - zh: 區塊鏈
     en: blockchain

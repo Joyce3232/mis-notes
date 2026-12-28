@@ -116,7 +116,7 @@ terms:
     en: agile development
     def: 把大專案切成許多短週期的小專案，持續交付並取得回饋。
   - zh: DevOps
-    en: DevOps
+    en: development and operations (DevOps)
     def: 讓開發人員與維運人員密切合作，加快並穩定軟體交付。
 ---
 

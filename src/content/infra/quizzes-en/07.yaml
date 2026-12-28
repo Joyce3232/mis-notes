@@ -15,7 +15,7 @@ mc:
       - The Internet layer
       - The network interface layer
     explain: IP belongs to the Internet layer, which handles addressing, routing, and packaging data into packets.
-  - q: After a user types a domain name, which system finds the matching IP address?
+  - q: After you type www.example.com into a browser, which system first looks up the IP address of the server?
     options:
       - DNS
       - VPN

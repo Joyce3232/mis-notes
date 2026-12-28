@@ -80,7 +80,7 @@ terms:
     en: inference engine
     def: 專家系統中搜尋規則並推出結論的策略。
   - zh: 機器學習
-    en: machine learning
+    en: machine learning (ML)
     def: 不靠明確寫好的規則，從大量資料中找出模式的演算法。
   - zh: 監督式學習
     en: supervised learning

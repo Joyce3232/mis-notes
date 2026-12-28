@@ -1,10 +1,10 @@
 ---
 subject: apps
 order: 9
-title: 企業應用系統：ERP、SCM 與 CRM
+title: 企業應用系統：達成卓越營運與顧客親密度
 titleEn: "Achieving Operational Excellence and Customer Intimacy: Enterprise Applications"
 level: 核心
-summary: 企業系統整合內部流程，供應鏈管理協調上下游，顧客關係管理統整顧客資料。三者效益大，導入也很難。
+summary: 企業系統（ERP）整合內部流程，供應鏈管理（SCM）協調上下游，顧客關係管理（CRM）統整顧客資料。三者效益大，導入也很難。
 keyPoints:
   - 企業系統以中央資料庫為核心，採用軟體內建的最佳實務流程，客製化越多風險越高。
   - 供應鏈有上游、內部與下游三部分，資訊不準會造成長鞭效應。
@@ -87,10 +87,10 @@ terms:
     en: up-selling
     def: 向顧客推銷價值更高的產品。
   - zh: 作業型 CRM
-    en: operational CRM
+    en: operational customer relationship management (CRM)
     def: 直接面對顧客的應用，例如銷售自動化、客服與行銷自動化。
   - zh: 分析型 CRM
-    en: analytical CRM
+    en: analytical customer relationship management (CRM)
     def: 分析顧客資料，提供改善績效的資訊。
   - zh: 顧客終身價值
     en: customer lifetime value (CLTV)
