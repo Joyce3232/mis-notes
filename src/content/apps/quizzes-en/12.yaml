@@ -1,0 +1,72 @@
+subject: apps
+chapter: 12
+mc:
+  - q: A supervisor has to decide whether an employee qualifies for overtime pay, and the company has clear rules to follow. What kind of decision is this?
+    options:
+      - An unstructured decision
+      - A structured decision
+      - A semistructured decision
+      - A strategic decision
+    explain: It is repetitive and routine and follows a definite procedure, so it is structured.
+  - q: In Simon's four stages, which stage does "listing three possible improvements" belong to?
+    options:
+      - Intelligence
+      - Choice
+      - Implementation
+      - Design
+    explain: The intelligence stage discovers the problem; the design stage looks for possible solutions.
+  - q: In Mintzberg's classification, which role does a manager play when passing outside news on to team members?
+    options:
+      - Disseminator
+      - Spokesperson
+      - Liaison
+      - Negotiator
+    explain: Passing information to people inside the organization is the disseminator role; speaking for the organization to outsiders is the spokesperson role.
+  - q: A manager wants to know, "If we raise the price by NT$10, how does the break-even point change?" What is this?
+    options:
+      - Drill down
+      - A production report
+      - Sensitivity analysis
+      - Location analytics
+    explain: Changing an assumption to see how the result changes is sensitivity (what-if) analysis.
+  - q: Which of the following is not one of the four perspectives of the balanced scorecard?
+    options:
+      - Learning and growth
+      - Business process
+      - Competitors
+      - Customer
+    explain: The four perspectives are financial, customer, business process, and learning and growth.
+  - q: A senior manager clicks from company-wide revenue to the northern region, and then to one store in Taipei. What is this function called?
+    options:
+      - Drill down
+      - Goal seeking
+      - Data cleansing
+      - A parameterized report
+    explain: Moving from a summary to finer and finer detail is called drill down.
+  - q: In a report, 30% of the "customer birthday" fields are blank. Which dimension of information quality is mainly at fault?
+    options:
+      - Timeliness
+      - Validity
+      - Accessibility
+      - Completeness
+    explain: Missing data that should be there is a completeness problem. Validity asks whether values fall within a sensible range.
+  - q: What is the main purpose of letting participants enter ideas anonymously in a GDSS meeting?
+    options:
+      - To let the host see at once who disagrees
+      - To keep a few people from dominating and encourage everyone to contribute
+      - To shorten the time each participant spends typing
+      - To make sure every proposal is adopted
+    explain: Anonymous, simultaneous input lowers the pressure and brings more people in.
+essay:
+  - q: For one company, give an example each of a structured, a semistructured, and an unstructured decision, and explain which information systems suit them.
+    points:
+      - The three examples should show clear differences in structure
+      - Match them with TPS/MIS, DSS, and ESS
+      - Explain what data sources are needed, including external data
+      - Point out the limits of systems in unstructured decisions
+  - q: Design a balanced scorecard for a restaurant chain. Propose one KPI for each perspective and explain how the four perspectives are related.
+    points:
+      - Each of the four perspectives has a measurable indicator
+      - Explain how learning and growth affects processes, processes affect customers, and customers affect finance
+      - Indicators should match the strategy, and there should not be too many of them
+      - Explain where the data come from and how often they are updated

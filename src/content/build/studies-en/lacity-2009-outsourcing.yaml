@@ -1,0 +1,16 @@
+subject: build
+chapter: 13
+oneLine: A review of outsourcing research that draws out points for use in practice
+question: What practical advice does academic research offer on IT outsourcing?
+method: The authors review 191 papers on IT outsourcing and organize them into six practical topics.
+result: Early research asked why firms outsource, what outsourcing strategies they use, and how to reduce risk. After the mid-1990s, attention turned to best practices and to the capabilities that clients and suppliers each need. Managing the relationship between the two sides is a constant challenge.
+limits: When it was written, cloud services were not yet common, so remember when you cite it that the environment has changed.
+reason: The authors later updated the review with more empirical evidence. Another study broke down the extra costs of offshore projects item by item and found that writing specifications, transferring knowledge, control, and coordination all raise costs.
+sources:
+  - Lacity, Khan, and Yan (2016), an updated review of the business services outsourcing literature
+  - Dibbern, Winkler, and Heinzl (2008), the extra costs of offshore projects
+exam: It matches outsourcing and hidden costs. In an essay question, you can use it to support the point that the salary gap is not the same as the amount saved.
+terms:
+  - outsourcing
+  - hidden costs
+  - offshore development

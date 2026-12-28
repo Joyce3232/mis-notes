@@ -1,12 +1,12 @@
 ---
-import Base from '../layouts/Base.astro'; import StudyCard from '../components/StudyCard.astro';
-import { SITE, load, SUBJECTS, STATUSES } from '../lib/site';
-const { studies, chapters } = await load();
+import Base from '../layouts/Base.astro'; import Bi from '../components/Bi.astro'; import StudyCard from '../components/StudyCard.astro';
+import { SITE, SITE_EN, load, SUBJECTS, STATUSES, STATUS_EN } from '../lib/site';
+const { studies, chapters } = await load(); const O = (zh: string, en: string) => ({ 'data-zh': `${zh} / ${en}`, 'data-en': `${en} / ${zh}` });
 ---
-<Base title={`文獻｜${SITE}`}><h1>延伸文獻</h1><p>每章三篇，選自管理資訊系統的經典與較新的實證研究。</p>
+<Base title={`文獻｜${SITE}`} titleEn={`Studies | ${SITE_EN}`}><h1><Bi zh="延伸文獻" en="Further reading" /></h1><p><Bi zh="每章三篇，選自管理資訊系統的經典與較新的實證研究。" en="Three for each chapter, chosen from classic papers and more recent empirical studies in the field." /></p>
 <form class="filters" id="f">
-<label>章節<select name="chapter"><option value="">所有章節</option>{SUBJECTS.map(s => <optgroup label={`${s.n}　${s.name}`}><option value={s.id}>{s.n}全部</option>{chapters.filter(c => c.data.subject === s.id).map(c => <option value={c.data.order}>{c.data.order}. {c.data.title}</option>)}</optgroup>)}</select></label>
-<label>現在怎麼看<select name="status"><option value="">所有狀態</option>{STATUSES.map(s => <option>{s}</option>)}</select></label>
-</form><p id="count" role="status">{studies.length} 篇</p>
+<label><Bi zh="章節" en="Chapter" row /><select name="chapter"><option value="" {...O('所有章節', 'All chapters')}>所有章節</option>{SUBJECTS.map(s => <optgroup label={s.name} {...O(`${s.n}　${s.name}`, `${s.nEn}: ${s.en}`)}><option value={s.id} {...O(`${s.n}全部`, `All of ${s.nEn}`)}>{s.n}全部</option>{chapters.filter(c => c.data.subject === s.id).map(c => <option value={c.data.order} data-zh={`${c.data.order}. ${c.data.title} / ${c.data.titleEn}`} data-en={`${c.data.order}. ${c.data.titleEn} / ${c.data.title}`}>{c.data.order}. {c.data.title}</option>)}</optgroup>)}</select></label>
+<label><Bi zh="現在怎麼看" en="How it stands today" row /><select name="status"><option value="" {...O('所有狀態', 'All')}>所有狀態</option>{STATUSES.map(s => <option value={s} {...O(s, STATUS_EN[s])}>{s}</option>)}</select></label>
+</form><p id="count" role="status"><Bi zh={`${studies.length} 篇`} en={`${studies.length} studies`} row /></p>
 <div id="list">{studies.map(s => <StudyCard study={s} showChapter />)}</div>
 </Base>

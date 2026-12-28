@@ -1,0 +1,15 @@
+subject: infra
+chapter: 5
+oneLine: Data from Tencent and Facebook fit Metcalfe's Law
+question: Is the value of a network really proportional to the square of the number of its users?
+method: The study uses actual operating data from Tencent and Facebook to compare how well several formulas for network value fit.
+result: "The title states the main conclusion: the data from both companies support the square relationship."
+limits: It looks at only two successful companies and uses revenue to stand for value, so it cannot explain network platforms that failed.
+reason: Other researchers argue that the square relationship overstates the value of a network and prefer formulas that grow more slowly, such as n log n. There is little dispute that the size of a network creates value, but how fast that value grows is still debated.
+sources:
+  - Briscoe, Odlyzko, and Tilly (2006), who argue that Metcalfe's Law is wrong
+exam: It reminds you to treat Metcalfe's Law as a rule of thumb. The textbook calls the growth "exponential"; strictly speaking, it should be the square.
+terms:
+  - Metcalfe's Law
+  - network effect
+  - platform value

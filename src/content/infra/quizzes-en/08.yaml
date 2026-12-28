@@ -1,0 +1,72 @@
+subject: infra
+chapter: 8
+mc:
+  - q: A malicious program can copy itself across a network without attaching to a file and without a user clicking anything. What is it most likely to be?
+    options:
+      - A virus
+      - A Trojan horse
+      - A worm
+      - Spyware
+    explain: Running independently and spreading on its own are the features of a worm. A virus has to attach to a file and usually needs a human action as well.
+  - q: A user types the correct address of a bank but is taken to a fake website. Which attack is this?
+    options:
+      - Pharming
+      - Phishing
+      - Denial of service (DoS)
+      - An evil twin
+    explain: Being sent to a fake website even after typing the correct address is pharming.
+  - q: A payroll system refuses to accept data saying that someone worked 30 hours in one day. Which kind of control is this?
+    options:
+      - Hardware control, a type of general control
+      - Administrative control, a type of general control
+      - Output control, a type of application control
+      - Input control, a type of application control
+    explain: Checking whether data are reasonable as they enter a single application is an input control.
+  - q: One threat has a 20% probability of occurring within a year and an average loss of NT$500,000. Another has a probability of 60% and an average loss of NT$200,000. Based on expected annual loss, which should be dealt with first?
+    options:
+      - The first, with an expected loss of NT$100,000
+      - The second, with an expected loss of NT$120,000
+      - The first, because a single loss is larger
+      - They are equal, both at NT$100,000
+    explain: The first is 0.2 × 500,000 = NT$100,000, and the second is 0.6 × 200,000 = NT$120,000.
+  - q: Mei wants to send a file that only Ming can read. With public key encryption, which key should be used to encrypt it?
+    options:
+      - Ming's private key
+      - Ming's public key
+      - Mei's public key
+      - Mei's private key
+    explain: Encrypt with the recipient's public key, and only the recipient's private key can decrypt it.
+  - q: Which of the following combinations is true two-factor authentication?
+    options:
+      - A password plus a security question about your mother's maiden name
+      - Two different passwords
+      - A username plus a password
+      - A password plus a one-time code generated on a phone
+    explain: The two factors must come from different categories. A password and a security question are both "something you know."
+  - q: A company is planning how customer service will take orders and where employees will work when the systems are down. What is this mainly an example of?
+    options:
+      - Business continuity planning
+      - Disaster recovery planning
+      - An intrusion detection system
+      - An acceptable use policy
+    explain: The focus is on restoring business processes, so this is business continuity. Disaster recovery focuses on systems and communications services.
+  - q: What is the main purpose of a digital certificate?
+    options:
+      - To make the images on a website load faster
+      - To detect viruses on a computer and delete them
+      - To prove who owns a particular public key
+      - To back up all of a user's files automatically
+    explain: After verifying identity, a certificate authority ties the public key to its owner.
+essay:
+  - q: A clinic wants to move its medical records system to the cloud. Use the steps of risk assessment to explain what should be protected first, and propose three control measures.
+    points:
+      - List the assets and threats, such as data leaks, ransomware, and downtime
+      - Estimate probabilities and losses, and explain the limits of the estimates
+      - Include both rules and technology in the controls, such as access rights, two-factor authentication, and backup drills
+      - Explain how responsibility is divided with the cloud provider and what the contract should say
+  - q: Explain the difference between symmetric key encryption and public key encryption, and why digital certificates are necessary.
+    points:
+      - Symmetric key encryption uses the same key on both sides; it is fast but has the problem of exchanging the key
+      - "Public key encryption uses a pair of keys: encrypt with the recipient's public key, decrypt with the private key"
+      - Someone may present a false public key, so a third party has to verify identity
+      - Explain the roles of certificate authorities and public key infrastructure

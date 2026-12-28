@@ -1,0 +1,15 @@
+subject: build
+chapter: 14
+oneLine: Overruns in IT projects have an extremely long tail, so the average alone is not enough
+question: What distribution do cost overruns in IT projects actually follow?
+method: The authors collected and analyzed data on 5,392 IT projects.
+result: Overruns follow a power-law distribution, which means that extreme overruns are far more likely than a normal distribution would predict. Managers who assume something close to a normal distribution will seriously underestimate the risk of large overruns. The authors also suggest mechanisms that may explain this.
+limits: The sample comes from organizations whose data could be obtained. It is not a random sample.
+reason: The sample is large and the conclusion is clear, but the paper is fairly recent and few independent teams have replicated it. When quoting overrun figures, check how the sample was drawn. Another review argues that the widely repeated "average overrun of 189%" may be far too high for ordinary projects in the 1990s.
+sources:
+  - Jørgensen and Moløkken-Østvold (2006), a review of the 1994 CHAOS report
+exam: It updates what the textbook says about overrun rates, and it explains why large projects should be split into phases.
+terms:
+  - cost overrun
+  - power-law distribution
+  - project risk

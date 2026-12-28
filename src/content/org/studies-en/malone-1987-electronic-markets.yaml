@@ -1,0 +1,15 @@
+subject: org
+chapter: 3
+oneLine: As coordination costs fall, more economic activity goes through markets
+question: Does information technology lead companies to do more themselves or to buy from the market?
+method: A theoretical analysis from the viewpoint of transaction costs, illustrated with industry examples.
+result: The authors argue that information technology lowers coordination costs, and that overall this will lead economic activity to use proportionally more market coordination and less hierarchical coordination (inside companies).
+limits: This is a theoretical prediction, published before commercial uses of the Internet appeared.
+reason: Later scholars revised this prediction. Clemons et al. argue that companies will indeed outsource more, but that they tend to work with a small number of suppliers over the long term and will not move completely to open markets.
+sources:
+  - Clemons, Reddi, and Row (1993), the "move to the middle" hypothesis
+exam: It can deepen your understanding of the textbook's transaction cost theory, and it also helps you understand Net marketplaces and private industrial networks in Chapter 10.
+terms:
+  - transaction costs
+  - electronic markets
+  - outsourcing

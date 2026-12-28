@@ -1,4 +1,5 @@
 ---
-import Base from '../layouts/Base.astro'; import { href } from '../lib/site';
+import Base from '../layouts/Base.astro'; import { bi } from '../lib/pair.mjs'; import { href } from '../lib/site';
+const h = href('/'), s = href('/search/');
 ---
-<Base title="找不到頁面"><h1>找不到這個頁面</h1><p>網址可能有誤。請<a href={href('/')}>回首頁</a>，或用<a href={href('/search/')}>搜尋</a>。</p></Base>
+<Base title="找不到頁面" titleEn="Page not found"><h1 set:html={bi('找不到這個頁面', 'Page not found')} /><p set:html={bi(`網址可能有誤。請<a href="${h}">回首頁</a>，或用<a href="${s}">搜尋</a>。`, `The address may be wrong. Go to the <a href="${h}">home page</a> or <a href="${s}">search</a>.`)} /></Base>

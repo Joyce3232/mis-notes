@@ -1,27 +1,27 @@
 ---
-import Base from '../../layouts/Base.astro';
+import Base from '../../layouts/Base.astro'; import Bi from '../../components/Bi.astro';
 import StudyCard from '../../components/StudyCard.astro';
 import Quiz from '../../components/Quiz.astro';
 import { withFigures } from '../../figures/index.mjs';
-import { load, subjectOf, chapterHref, href } from '../../lib/site';
+import { load, subjectOf, chapterHref, href, bodyOf, LEVEL_EN } from '../../lib/site';
 export async function getStaticPaths() { const { chapters } = await load(); return chapters.map((c, i) => ({ params: { subject: c.data.subject, order: String(c.data.order) }, props: { c, prev: chapters[i-1], next: chapters[i+1] } })); }
-const { c, prev, next } = Astro.props; const d = c.data; const { studies, quizzes, ref } = await load();
-const body = withFigures(c.rendered!.html, d.order); const s = subjectOf(d.subject);
+const { c, prev, next } = Astro.props; const d = c.data, e = c.en; const { studies, quizzes, ref } = await load();
+const body = withFigures(bodyOf(c), d.order); const s = subjectOf(d.subject);
 const mine = studies.filter(x => x.data.chapter === d.order), quiz = quizzes.find(q => q.data.chapter === d.order);
 const rel = d.related.map(ref).filter(Boolean);
 ---
-<Base title={`第 ${d.order} 章　${d.title}`} description={d.summary} subject={d.subject}>
+<Base title={`第 ${d.order} 章　${d.title}`} titleEn={`Chapter ${d.order}. ${d.titleEn}`} description={d.summary} subject={d.subject}>
 <article class="chapter" data-key={`${d.subject}/${d.order}`}>
-<p class="crumb"><a href={href(`/${d.subject}/`)}>{s.n}　{s.name}</a>・第 {d.order} 章・{d.level}</p>
-<h1>{d.title}</h1><p class="en" lang="en">{d.titleEn}</p>
-<section class="keys"><h2>本章重點</h2><ul>{d.keyPoints.map(k => <li>{k}</li>)}</ul></section>
-<details class="book"><summary>對照課本（第 {d.pages} 頁）</summary><ul>{d.sections.map(x => <li><b>{x.id}</b><span>{x.zh}</span><small>p. {x.page}</small></li>)}</ul></details>
-<nav class="jump" aria-label="本頁內容"><a href="#terms">名詞</a><a href="#studies">文獻</a><a href="#quiz">測驗</a></nav>
+<p class="crumb"><a href={href(`/${d.subject}/`)}><Bi zh={`${s.n}　${s.name}`} en={`${s.nEn}: ${s.en}`} row /></a><Bi zh={`第 ${d.order} 章・${d.level}`} en={`Chapter ${d.order}, ${LEVEL_EN[d.level]}`} row /></p>
+<h1><Bi zh={d.title} en={d.titleEn} /></h1>
+<section class="keys"><h2><Bi zh="本章重點" en="Key points" /></h2><ul>{d.keyPoints.map((k, i) => <li><Bi zh={k} en={e.keyPoints[i]} /></li>)}</ul></section>
+<details class="book"><summary><Bi zh={`對照課本（第 ${d.pages} 頁）`} en={`In the textbook (pp. ${d.pages})`} row /></summary><ul>{d.sections.map((x, i) => <li><b>{x.id}</b><Bi zh={x.zh} en={e.sections[i]} /><small>p. {x.page}</small></li>)}</ul></details>
+<nav class="jump" aria-label="本頁內容 On this page"><a href="#terms"><Bi zh="名詞" en="Terms" /></a><a href="#studies"><Bi zh="文獻" en="Studies" /></a><a href="#quiz"><Bi zh="測驗" en="Quiz" /></a></nav>
 <div class="prose" set:html={body}></div>
-<section id="terms"><h2>本章名詞</h2><dl class="terms">{d.terms.map(t => <div><dt>{t.zh} <span lang="en">{t.en}</span></dt><dd>{t.def}</dd></div>)}</dl></section>
-<section id="studies"><h2>延伸文獻</h2>{mine.map(x => <StudyCard study={x} />)}</section>
+<section id="terms"><h2><Bi zh="本章名詞" en="Terms in this chapter" /></h2><dl class="terms">{d.terms.map((t, i) => <div><dt><Bi zh={t.zh} en={t.en} row /></dt><dd><Bi zh={t.def} en={e.terms[i]} /></dd></div>)}</dl></section>
+<section id="studies"><h2><Bi zh="延伸文獻" en="Further reading" /></h2>{mine.map(x => <StudyCard study={x} />)}</section>
 {quiz && <Quiz quiz={quiz} />}
-<section class="after"><h2>下一步</h2><p><button type="button" id="mark" class="button">標為已讀</button></p>
-{rel.length > 0 && <p>相關章節：{rel.map((r, i) => <>{i>0 && '、'}<a href={r!.href}>{r!.label}</a></>)}</p>}
-<nav class="pager" aria-label="章節">{prev && <a href={chapterHref(prev.data.subject, prev.data.order)}><small>第 {prev.data.order} 章</small>{prev.data.title}</a>}{next && <a class="next" href={chapterHref(next.data.subject, next.data.order)}><small>第 {next.data.order} 章</small>{next.data.title}</a>}</nav></section>
+<section class="after"><h2><Bi zh="下一步" en="Next steps" /></h2><p><button type="button" id="mark" class="button"><Bi zh="標為已讀" en="Mark as read" /></button></p>
+{rel.length > 0 && <><p><Bi zh="相關章節" en="Related chapters" row /></p><ul>{rel.map(r => <li><a href={r!.href}><Bi zh={r!.label} en={r!.en} /></a></li>)}</ul></>}
+<nav class="pager" aria-label="章節 Chapters">{prev && <a href={chapterHref(prev.data.subject, prev.data.order)}><small><Bi zh={`第 ${prev.data.order} 章`} en={`Chapter ${prev.data.order}`} row /></small><Bi zh={prev.data.title} en={prev.data.titleEn} /></a>}{next && <a class="next" href={chapterHref(next.data.subject, next.data.order)}><small><Bi zh={`第 ${next.data.order} 章`} en={`Chapter ${next.data.order}`} row /></small><Bi zh={next.data.title} en={next.data.titleEn} /></a>}</nav></section>
 </article></Base>

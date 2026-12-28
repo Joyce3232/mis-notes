@@ -1,0 +1,72 @@
+subject: infra
+chapter: 6
+mc:
+  - q: You want to list only "customers who live in Tainan" from the customer table. Which basic operation do you use?
+    options:
+      - Select
+      - Project
+      - Join
+      - Normalize
+    explain: Picking out the rows that meet a condition is a select operation.
+  - q: The supplier number is placed in the ingredients table so that supplier data can be looked up. What is this field called in the ingredients table?
+    options:
+      - A primary key
+      - An index file
+      - A foreign key
+      - An attribute value
+    explain: It is the primary key in the supplier table and becomes a foreign key when it is placed in the ingredients table.
+  - q: Orders and products have a many-to-many relationship. What is the most common way to handle this when designing a database?
+    options:
+      - Write all the products into a single field of the order
+      - Delete the product table and keep only the order table
+      - Add an order detail table to make two one-to-many links
+      - Give the two tables the same primary key
+    explain: Normalization adds a table in between, which splits a many-to-many relationship into two one-to-many relationships.
+  - q: After the length of the postal code is changed, more than ten programs all have to be modified. Which problem of the traditional file environment does this show?
+    options:
+      - Program-data dependence
+      - Data redundancy
+      - Poor security
+      - Lack of data sharing
+    explain: The description of the data is written into the programs, so when the format changes, the programs have to change.
+  - q: A company does not know in advance what types of customers it has, and it lets the system group them automatically by their buying behavior. Which kind of data mining is this?
+    options:
+      - Classification
+      - Associations
+      - Sequences
+      - Clustering
+    explain: No groups are defined beforehand, so this is clustering. Classification judges by groups that are already known.
+  - q: Online reviews contain many comments from fake accounts, and this affects the results of an analysis. Which characteristic of big data does this involve?
+    options:
+      - Velocity
+      - Veracity
+      - Volume
+      - Variety
+    explain: Veracity is about whether the data can be trusted.
+  - q: Which form of storage is best for keeping sensor records, audio recordings, and pictures in their original format first and deciding later how to analyze them?
+    options:
+      - A data mart
+      - A data lake
+      - A data dictionary
+      - A primary key index
+    explain: A data lake stores all kinds of data in their original format. A data mart is an organized subset built for a particular subject.
+  - q: Which function is mainly responsible for setting information policy, planning for data, and overseeing how information systems staff and users use data?
+    options:
+      - Database design
+      - Network maintenance
+      - Online analytical processing
+      - Data administration
+    explain: Data administration is responsible for information policy and planning. Database administration is responsible for building and maintaining the database, and it also sets access rules and security procedures.
+essay:
+  - q: Compare the traditional file environment with a database management system, and explain how the second solves the problems of the first.
+    points:
+      - List the five problems of the traditional file environment and give examples
+      - Explain that a DBMS manages data centrally and separates the logical view from the physical view
+      - Explain that redundancy falls, programs and data become independent, access rights can be set, and unplanned queries are possible
+      - Point out that a DBMS does not automatically guarantee that data are correct, so governance is still needed
+  - q: A supermarket chain wants to use its member data to reduce the number of customers it loses. Design an architecture that runs from data sources to decisions, and point out the risks to data quality.
+    points:
+      - List internal and external data sources
+      - Explain the role of a data warehouse or data lake, and the steps for organizing the data
+      - Choose suitable methods of analysis, such as classification or forecasting
+      - Point out problems of duplication, missing data, bias, and privacy, and how to handle them

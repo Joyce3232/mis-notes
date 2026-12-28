@@ -1,0 +1,15 @@
+subject: apps
+chapter: 10
+oneLine: Buyers are willing to pay about 8% more to a seller with a good reputation
+question: Are reputation ratings in online auctions really worth money?
+method: A randomized field experiment in which the same seller sold matched pairs of antique postcards, using a high-reputation account and new accounts.
+result: The high-reputation account did better, and the difference in what buyers were willing to pay was about 8.1% of the selling price. An additional experiment found that one or two negative ratings for a new seller did not clearly affect buyers' willingness to pay.
+limits: There was only one seller and one kind of product, in a market for low-priced collectibles.
+reason: A later review confirms that reputation systems can encourage trade between strangers. It also points out that ratings are often too high, or are distorted because people fear retaliation.
+sources:
+  - Tadelis (2016), reputation and feedback systems in online platforms
+exam: It matches the market creator model and the problem of trust. You can use it to explain how platforms reduce information asymmetry.
+terms:
+  - reputation systems
+  - trust
+  - information asymmetry

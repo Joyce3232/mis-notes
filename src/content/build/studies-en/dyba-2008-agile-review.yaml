@@ -1,0 +1,15 @@
+subject: build
+chapter: 13
+oneLine: Early agile studies offer limited evidence, but benefits and limits can be seen
+question: Does agile development really have empirical support?
+method: A systematic review that selected empirical studies published up to 2005.
+result: "The authors found 1,996 studies, of which 36 were empirical. They fall into four themes: introduction and adoption, human and social factors, perceptions of agile methods, and comparative studies. The conclusion is that more and better empirical studies are needed."
+limits: It covers only studies up to 2005, when agile methods were still in the early stage of spreading.
+reason: A later survey of 1,002 projects found that using agile is related to a higher degree of project success, most clearly in stakeholder satisfaction. However, the data are self-reported, and how clear the goals are may also affect the results.
+sources:
+  - Serrador and Pinto (2015), a quantitative analysis of agile and project success
+exam: It matches the section on agile development. When you cite it, explain that agile helps but depends on the situation.
+terms:
+  - agile development
+  - systematic review
+  - strength of evidence

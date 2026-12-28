@@ -1,0 +1,15 @@
+subject: build
+chapter: 13
+oneLine: "The spiral model: each round deals with the highest-risk part first"
+question: How can a software development process provide both planning and flexibility?
+method: The author proposes a process model and describes how it was applied to a software project.
+result: "The spiral model is centered on risk. It repeats four steps: set objectives, evaluate alternatives and risks, develop and verify, and plan the next round. It can mix different methods according to how high the risk is."
+limits: The author admits that the model was not yet detailed enough at the time and that it needs people who are able to identify risks.
+reason: The author and a colleague later proposed using risk to balance agile and plan-driven methods, which continues the same idea. Letting risk decide the method is still an important principle in practice.
+sources:
+  - Boehm and Turner (2003), using risk to balance agile and plan-driven methods
+exam: It adds to the textbook's sections on the systems life cycle and prototyping by showing that the two can be mixed according to risk.
+terms:
+  - spiral model
+  - risk
+  - software process

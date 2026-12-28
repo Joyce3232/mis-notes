@@ -1,0 +1,15 @@
+subject: infra
+chapter: 8
+oneLine: Many people do not look at the browser's security cues, and that is why phishing works
+question: Which phishing methods succeed in fooling people, and why?
+method: The authors first analyzed a large set of phishing cases and formed hypotheses. They then asked 22 participants to judge whether 20 websites were real or fake.
+result: 23% of the participants did not look at browser cues such as the address bar, the status bar, and the security indicators at all, and as a result they judged wrongly 40% of the time. Some visual tricks fooled even the most experienced users.
+limits: The sample has only 22 people, and browser interfaces were different from today's, so the percentages cannot be applied directly.
+reason: A later meta-analysis that combined a number of phishing experiments found that about 21% of people are fooled on average, but the figure varies widely from one situation to another. The human factor is still a major weakness.
+sources:
+  - Sommestad and Karlzén (2019), a meta-analysis of susceptibility to phishing
+exam: It matches social engineering and phishing. In an essay question, it can support the point that "technology alone is not enough."
+terms:
+  - phishing
+  - social engineering
+  - user behavior

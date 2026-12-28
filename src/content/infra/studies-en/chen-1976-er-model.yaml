@@ -1,0 +1,15 @@
+subject: infra
+chapter: 6
+oneLine: Describing real-world data with entities and relationships
+question: When designing a database, how can the meaning of the real world be expressed clearly?
+method: The paper proposes the entity-relationship model and a way of drawing it, and uses an example to show the design process.
+result: The model captures important meaning from the real world, and its diagrams became a tool for designing databases. The author also explains that it can serve as a basis for unifying different data models.
+limits: It is a proposal for a method. The symbols used today, such as the crow's foot, are variations that were developed later.
+reason: Entity-relationship diagrams are still a basic tool in database design courses and in practice. Relational databases remain the mainstream, and this also keeps the method useful.
+sources:
+  - Stonebraker and Pavlo (2024), a review of how data models have developed
+exam: It matches the entity-relationship diagram in the textbook. Exam questions often ask you to draw one-to-many relationships for a given situation.
+terms:
+  - entity-relationship diagram
+  - database design
+  - semantics

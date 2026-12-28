@@ -1,0 +1,72 @@
+subject: apps
+chapter: 10
+mc:
+  - q: An online store can adjust its prices within seconds according to stock and demand, at almost no cost. Which feature of digital markets does this reflect?
+    options:
+      - Low delayed gratification
+      - High information asymmetry
+      - High search costs
+      - Low menu costs
+    explain: The cost of changing prices is called the menu cost. Dynamic pricing is practical only when menu costs are low.
+  - q: A manufacturer skips its distributors and retail stores and sells its goods directly to consumers. What is this called?
+    options:
+      - Long tail marketing
+      - Disintermediation
+      - Crowdsourcing
+      - Electronic data interchange
+    explain: Removing the steps in the middle is called disintermediation.
+  - q: A platform lets hosts and travelers meet, display rooms, and set prices, but the platform itself owns no rooms. Which business model is this?
+    options:
+      - E-tailer
+      - Market creator
+      - Content provider
+      - Portal
+    explain: A business that provides an environment where buyers and sellers can trade is a market creator.
+  - q: A blogger puts purchase links in an article and receives a commission when readers buy. Which revenue model is this for the blogger?
+    options:
+      - Subscription
+      - Freemium
+      - Advertising exposure
+      - Affiliate
+    explain: Sending visitors to another website and collecting a commission is the affiliate revenue model.
+  - q: A carmaker uses a secure network to connect with parts suppliers it has worked with for a long time, sharing design drawings and production schedules. What is this?
+    options:
+      - A private industrial network
+      - A Net marketplace
+      - A portal
+      - A social graph
+    explain: It is led by one large company and stresses long-term collaboration, so it is a private industrial network.
+  - q: Which statement about the cost structure of digital goods is correct?
+    options:
+      - Each additional copy sold costs the same as the first one
+      - Inventory and shipping are the most important sources of cost
+      - The first copy is expensive to make, and each additional copy costs almost nothing
+      - The first copy costs very little, and each later copy costs more and more
+    explain: The marginal cost of digital goods is close to zero, while the fixed cost of production is high.
+  - q: A physical record store can display only bestselling albums, but an online music service can build up considerable revenue from a large number of less popular songs. Which concept is this?
+    options:
+      - Disintermediation
+      - Menu costs
+      - The long tail
+      - Price discrimination
+    explain: Displaying a large number of less popular products at low cost, with considerable combined revenue, is the long tail.
+  - q: Which of the following is an example of "direct goods"?
+    options:
+      - Wooden boards that a furniture factory uses to make tabletops
+      - Copy paper used in the office
+      - Detergent used by the cleaning staff
+      - Plane tickets for a salesperson's business trip
+    explain: Direct goods go into the production of the product. The other three are indirect goods or services.
+essay:
+  - q: Choose a platform you use. Describe its business model and all of its revenue models, and analyze which features of digital markets matter most to it.
+    points:
+      - Separate the business model from the revenue models
+      - List at least two sources of revenue
+      - Connect them to features such as network effects, search costs, and information density
+      - Point out the risks to privacy or of depending on a platform
+  - q: '"The Internet makes middlemen disappear." Is this statement right? Explain with transaction costs and real examples.'
+    points:
+      - Define disintermediation and explain the effect of lower search and transaction costs
+      - Give an industry in which intermediaries have become fewer
+      - Give examples of new intermediaries, such as platforms, payment services, and price comparison services
+      - In the conclusion, state the conditions that make the result differ by industry

@@ -1,0 +1,15 @@
+subject: apps
+chapter: 9
+oneLine: Orders distort information about demand, and the swings grow larger farther upstream
+question: Why do the orders that upstream companies receive vary more than actual sales?
+method: The authors build a mathematical model and analyze how rational managers order under different conditions.
+result: The variance of orders can be larger than the variance of sales, and the problem gets worse farther upstream. The four sources are demand signal processing (updating demand forecasts), the rationing game (shortage gaming), order batching, and price variations. The article also discusses ways to reduce the effect.
+limits: It is a theoretical model with simplified assumptions. In reality, the causes appear at the same time.
+reason: A large body of later research has extended this topic. One review organizes three types of research, empirical, experimental, and mathematical modeling, and compares their results, which shows that the bullwhip effect is still an active research topic.
+sources:
+  - Wang and Disney (2016), a review of research on the bullwhip effect
+exam: It directly matches the bullwhip effect figure in the textbook. Remember the four causes, which often appear in essay questions.
+terms:
+  - bullwhip effect
+  - supply chain
+  - information distortion

@@ -1,0 +1,15 @@
+subject: org
+chapter: 1
+oneLine: A large part of the value of information technology comes from organizational change
+question: How should we understand the economic value of computers?
+method: It brings together case studies and firm-level econometric evidence.
+result: There are two main conclusions. Organizational "investments" have a large influence on the value of investments in information technology. And the benefits of information technology are often intangible and especially hard to measure.
+limits: It is a review article, and most of the data come from large US companies. A correlation between organizational investment and performance does not necessarily mean that one causes the other.
+reason: "Later research that includes intangible investment in productivity measurement gives an account consistent with this article: productivity is underestimated in the early stage of adoption, and the gains appear only later."
+sources:
+  - Brynjolfsson, Rock, and Syverson (2021), the productivity J-curve
+exam: This is the most frequently cited evidence for "complementary assets" and "organizational capital," and it can support an argument in an essay question.
+terms:
+  - complementary assets
+  - intangible investment
+  - organizational capital

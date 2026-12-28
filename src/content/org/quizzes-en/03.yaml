@@ -1,0 +1,72 @@
+subject: org
+chapter: 3
+mc:
+  - q: '"An organization is a set of rights and responsibilities that has reached a balance over a long time through conflict and the settling of conflict." Which definition is this?'
+    options:
+      - The technical definition
+      - The behavioral definition
+      - The economic definition
+      - The network definition
+    explain: The behavioral definition stresses rights, privileges, obligations, and responsibilities. The technical definition sees an organization as a formal structure that processes resources.
+  - q: Information systems let one manager keep effective track of more subordinates, and the cost of supervision falls. Which theory can explain this?
+    options:
+      - Transaction cost theory
+      - Agency theory
+      - Network economics
+      - Long tail theory
+    explain: Agency theory deals with the cost to owners of supervising their agents.
+  - q: An electronic procurement platform makes it cheaper to find suppliers and sign contracts, so a company outsources the manufacturing of its parts. Which theory fits this best?
+    options:
+      - Agency theory
+      - Core competency theory
+      - Disruptive technology theory
+      - Transaction cost theory
+    explain: When the cost of market transactions falls, companies tend to buy from outside.
+  - q: After video conferencing became common, airlines had fewer business travelers. For the airlines, which of the five forces is video conferencing?
+    options:
+      - A substitute product
+      - A new market entrant
+      - A traditional competitor
+      - A supplier
+    explain: A product that meets the same need in a different way is a substitute.
+  - q: A medical supplies company lets hospitals order directly in its system and restocks them automatically, so changing suppliers would be a lot of trouble for a hospital. What is the company mainly doing?
+    options:
+      - Lowering entry barriers
+      - Increasing substitute products
+      - Raising switching costs
+      - Extending diminishing returns
+    explain: Close links make it more costly to change suppliers. This is a strategy of strengthening intimacy.
+  - q: In the value chain, which of the following is a primary activity?
+    options:
+      - Employee recruiting and training
+      - Technology research and development
+      - After-sales service and repair
+      - Negotiating the purchase of raw materials
+    explain: Primary activities include inbound logistics, operations, outbound logistics, sales and marketing, and service. Human resources, technology, and procurement are support activities.
+  - q: Which statement about the assumptions of the traditional five forces model is correct?
+    options:
+      - Industry boundaries are relatively clear and the environment is relatively static
+      - There are no boundaries between industries and roles change at any time
+      - Customers and suppliers will always cooperate with each other
+      - The model applies only to nonprofit organizations
+    explain: The model assumes a relatively static environment, clear boundaries, and stable suppliers, substitutes, and customers. The ecosystem view revises exactly these assumptions.
+  - q: Adding one new user costs almost nothing, yet everyone gets more value. What does this describe?
+    options:
+      - Diseconomies of scale
+      - Agency costs
+      - Benchmarking
+      - Network economics
+    explain: In network economics, value grows with the number of users, and the marginal cost is close to zero.
+essay:
+  - q: Choose an industry that the Internet has affected greatly (such as taxis, bookstores, or travel agencies) and use the five forces model to analyze the changes the Internet has brought.
+    points:
+      - Explain for each of the five forces whether it has become stronger or weaker, and give reasons
+      - Name at least one new entrant and one substitute
+      - Explain which generic strategy a company could adopt and which information systems it would need
+      - Point out the limits of the five forces model in this example, such as blurred industry boundaries
+  - q: Explain the difference between a value chain and a value web, and describe how managers use the value chain to set priorities for investment in systems.
+    points:
+      - A value chain is a series of value-adding activities inside a company, divided into primary and support activities
+      - A value web is made up of independent companies that use information technology to coordinate in step with one another, driven by customer demand
+      - Use benchmarking to find the activity with the largest gap
+      - Set the order after considering how each activity affects cost or customer value

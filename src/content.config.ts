@@ -36,4 +36,18 @@ const quizzes = defineCollection({
     essay: z.array(z.object({ q: z.string(), points: z.array(z.string()).min(3) })).length(2),
   }),
 });
-export const collections = { chapters, studies, quizzes };
+// 英文放在 *-en 資料夾，檔名與中文相同；條目的數量與順序也相同，由 scripts/check-content.mjs 檢查
+const enId = ({ entry }: { entry: string }) => entry.replace(/-en\//, '/').replace(/\.(md|yaml)$/, '');
+const chaptersEn = defineCollection({
+  loader: glob({ pattern: '*/chapters-en/*.md', base, generateId: enId }),
+  schema: z.object({ subject, order: z.number().int(), summary: z.string(), keyPoints: z.array(z.string()), sections: z.array(z.string()), terms: z.array(z.string()) }),
+});
+const studiesEn = defineCollection({
+  loader: glob({ pattern: '*/studies-en/*.yaml', base, generateId: enId }),
+  schema: z.object({ subject, chapter: z.number().int(), oneLine: z.string(), question: z.string(), method: z.string(), result: z.string(), limits: z.string(), reason: z.string(), sources: z.array(z.string()), exam: z.string(), terms: z.array(z.string()) }),
+});
+const quizzesEn = defineCollection({
+  loader: glob({ pattern: '*/quizzes-en/*.yaml', base, generateId: enId }),
+  schema: z.object({ subject, chapter: z.number().int(), mc: z.array(z.object({ q: z.string(), options: z.array(z.string()).length(4), explain: z.string() })).length(8), essay: z.array(z.object({ q: z.string(), points: z.array(z.string()) })).length(2) }),
+});
+export const collections = { chapters, studies, quizzes, chaptersEn, studiesEn, quizzesEn };

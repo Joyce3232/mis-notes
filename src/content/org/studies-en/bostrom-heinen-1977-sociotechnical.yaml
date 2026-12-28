@@ -1,0 +1,15 @@
+subject: org
+chapter: 1
+oneLine: When systems fail, the problem often lies in how designers see the organization
+question: Why do management information systems fail again and again, and where do the behavioral problems come from?
+method: A conceptual analysis from the viewpoint of sociotechnical systems, setting out assumptions that designers commonly make.
+result: The authors argue that most so-called behavioral problems are really the result of poor design, and that poor design comes from the ideas designers already hold about organizations, their members, and what a system is for. The paper discusses seven conditions that reflect such ideas.
+limits: This is a theoretical argument with no quantitative test.
+reason: The sociotechnical view is still regarded as central to the information systems field, but some scholars caution that many studies since 2000 have moved away from it.
+sources:
+  - Sarker et al. (2019), a review of the place of the sociotechnical view in the field
+exam: It matches the textbook's sociotechnical view, and it can also be used in Chapter 14's discussion of failed system implementations.
+terms:
+  - sociotechnical view
+  - system failure
+  - design assumptions

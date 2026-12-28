@@ -41,7 +41,7 @@ terms:
     en: structured decisions
     def: 重複、例行，有明確處理程序的決策。
   - zh: 半結構化決策
-    en: semi-structured decisions
+    en: semistructured decisions
     def: 只有部分問題能用既定程序得到明確答案的決策。
   - zh: 情報
     en: intelligence

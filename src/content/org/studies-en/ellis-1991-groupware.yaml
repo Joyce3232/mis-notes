@@ -1,0 +1,15 @@
+subject: org
+chapter: 2
+oneLine: Groupware shifts the focus of computers toward supporting interaction between people
+question: How can computers support a group of people working together, and what problems come up in the design?
+method: It organizes the categories and examples of groupware and describes one group editor, GROVE, in detail.
+result: The authors point out that groupware represents a shift in focus, from using computers to solve problems to using computers to help people interact. The article sets out categories, examples, and issues in research and development.
+limits: It discusses software from the early 1990s, when interfaces and network conditions were very different from today's.
+reason: The idea of classifying collaboration tools by time and space is still often used. Later research adds that the success of a tool also depends on whether the people who put in the effort also benefit.
+sources:
+  - Grudin (1994), eight challenges for groupware developers
+exam: It matches the time/space matrix. Exam questions often describe a situation and ask you to choose the right type of tool.
+terms:
+  - groupware
+  - collaboration
+  - time/space matrix

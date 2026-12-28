@@ -1,0 +1,15 @@
+subject: infra
+chapter: 7
+oneLine: The most frequently cited early survey of the Internet of Things
+question: What is the Internet of Things? What technologies does it need, and what problems remain?
+method: A survey of the concepts, technologies, and applications of the time.
+result: The article sorts out the different ways of looking at the Internet of Things and introduces technologies such as RFID and sensor networks. It also lists areas of application and unsolved problems, such as standards, addressing, security, and privacy.
+limits: When it was written, cloud computing and mobile devices were not as common as they are today, and the market has changed since then.
+reason: Later surveys added the cloud, fog computing, and new communication protocols, and they continue to list security and interoperability as major challenges.
+sources:
+  - Al-Fuqaha et al. (2015), a survey of IoT technologies and protocols
+exam: It matches the section on wireless sensor networks and the Internet of Things. The security issues connect to Chapter 8.
+terms:
+  - Internet of Things
+  - RFID
+  - sensor networks

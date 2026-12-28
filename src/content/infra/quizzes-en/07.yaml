@@ -1,0 +1,72 @@
+subject: infra
+chapter: 7
+mc:
+  - q: Data are cut into small pieces that travel along different paths and are put back together at the destination. Which technology is this?
+    options:
+      - Circuit switching
+      - Virtualization
+      - Packet switching
+      - Normalization
+    explain: Packet switching lets lines be shared. Circuit switching reserves the whole line for the length of a call.
+  - q: In the TCP/IP model, which layer handles addressing and routing?
+    options:
+      - The application layer
+      - The transport layer
+      - The Internet layer
+      - The network interface layer
+    explain: IP belongs to the Internet layer, which handles addressing, routing, and packaging data into packets.
+  - q: After a user types a domain name, which system finds the matching IP address?
+    options:
+      - DNS
+      - VPN
+      - HTTP
+      - RFID
+    explain: The Domain Name System matches names with IP addresses.
+  - q: An employee on a business trip needs to connect safely to company systems over the public network in a coffee shop. Which is the best choice?
+    options:
+      - NFC
+      - SEO
+      - LAN
+      - VPN
+    explain: A VPN uses encryption and tunneling to build a secure connection over a public network.
+  - q: A logistics company wants to read the data for dozens of boxes on a pallet all at once, without lining up a scanner with each box. Which technology fits best?
+    options:
+      - NFC
+      - RFID
+      - Bar codes
+      - Bluetooth
+    explain: RFID can read many tags at the same time without being lined up with them. NFC reaches only a few centimeters, and bar codes have to be scanned one by one.
+  - q: Which of the following describes the "World Wide Web" rather than the "Internet"?
+    options:
+      - The infrastructure that connects networks around the world with TCP/IP
+      - A service of pages written in HTML and sent over HTTP
+      - A network made up of backbone lines and local area networks
+      - The underlying network that is also used when email is sent
+    explain: The World Wide Web is one of the services that run on the Internet.
+  - q: A university uses a network to connect several buildings within an area of about one kilometer. Classified by range, what is this?
+    options:
+      - A wide area network (WAN)
+      - A metropolitan area network (MAN)
+      - A personal area network
+      - A campus area network (CAN)
+    explain: A network for a campus or factory site within about 1,000 meters is called a CAN.
+  - q: Which statement about the basic idea of PageRank is correct?
+    options:
+      - A page that many important pages link to is more important
+      - The more words a page contains, the higher it ranks
+      - The website that pays the most always appears first
+      - The longer a website has existed, the higher its score
+    explain: PageRank estimates how important a page is from the number of links to it and the importance of the pages they come from.
+essay:
+  - q: Explain the roles that DNS, packet switching, and TCP/IP each play between typing a web address and seeing the page.
+    points:
+      - DNS looks up the domain name and returns an IP address
+      - The request is created in the application layer, then split and numbered by TCP
+      - IP handles addressing and routing, and packets may take different paths
+      - On arrival, packets are put back in order and checked, and sent again if necessary
+  - q: A fresh food logistics company wants to know the temperature and location of its goods in transit. Design the wireless technologies it should use, and explain how the data enter the company's systems.
+    points:
+      - Give reasons for choosing technologies such as sensors and RFID
+      - Send data back over cellular networks, and plan for places with no signal
+      - Explain how the data trigger alerts and improve decisions
+      - Point out issues of cost, batteries, security, and data volume

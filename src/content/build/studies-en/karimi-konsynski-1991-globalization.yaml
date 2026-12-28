@@ -1,0 +1,15 @@
+subject: build
+chapter: 15
+oneLine: Global strategy and information technology architecture have to be aligned with each other
+question: When a business goes global, how should its strategy for managing information technology change to match?
+method: A conceptual analysis of the choices that senior managers face.
+result: The authors point out that coordination has become a key to competitive advantage, and that many global firms lack a clear way to make their IT architecture evolve together with their global strategy. The article discusses forms of control, organizational structures, and the IT management strategies that match them.
+limits: There is no quantitative test, and the Internet was not yet in commercial use when the article was written.
+reason: The case for alignment is still useful. However, later research points out that cultural conflict at the national, organizational, and group levels strongly affects how systems are developed, adopted, and used, so looking at structure alone is not enough.
+sources:
+  - Leidner and Kayworth (2006), a review of research on information systems and culture
+exam: It follows the same line of thought as the textbook's table that matches strategy, structure, and systems configuration.
+terms:
+  - global strategy
+  - alignment
+  - coordination

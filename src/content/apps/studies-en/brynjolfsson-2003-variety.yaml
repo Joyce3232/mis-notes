@@ -1,0 +1,15 @@
+subject: apps
+chapter: 10
+oneLine: A large part of what consumers gain from the Internet comes from having more choice
+question: How much value does greater product variety bring to consumers?
+method: The authors build an estimation framework and apply it to sales data from online bookstores.
+result: The benefit to consumers from greater product variety may be far larger than the benefit from competition pushing prices down. The main reason is that online stores can catalog, recommend, and offer a large number of products.
+limits: It studies only books, and it depends on an estimated relationship between sales rank and sales volume.
+reason: A later study compared the Internet and catalog channels of the same retailer. It found that online sales were more spread out across products and that this was related to lower search costs, which supports the idea of the long tail.
+sources:
+  - Brynjolfsson, Hu, and Simester (2011), search costs and the long tail
+exam: It matches the textbook's section on long tail marketing, and it shows a benefit of e-commerce other than low prices.
+terms:
+  - long tail
+  - consumer surplus
+  - product variety

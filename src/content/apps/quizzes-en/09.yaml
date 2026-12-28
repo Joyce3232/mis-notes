@@ -1,0 +1,72 @@
+subject: apps
+chapter: 9
+mc:
+  - q: Customer demand rises only a little, but the distributor, the manufacturer, and the raw materials supplier each enlarge their orders in turn. What is this called?
+    options:
+      - The bullwhip effect
+      - Synergy
+      - Network effects
+      - Economies of scale
+    explain: When demand information is distorted and amplified as it passes upstream, the result is the bullwhip effect.
+  - q: Which of the following is the most effective way to reduce the bullwhip effect at its root?
+    options:
+      - Require every level to keep twice as much inventory
+      - Reduce the exchange of information with downstream partners
+      - Leave a longer interval between orders
+      - Share real-time sales data among supply chain members
+    explain: The problem comes from distorted information, so sharing data on actual demand is the most direct solution. Longer intervals make orders more concentrated and make things worse.
+  - q: A factory starts production only after it receives an actual order from a customer. Which model is this?
+    options:
+      - A push-based model
+      - A pull-based model
+      - A planning model
+      - A batch model
+    explain: Production started by an actual order is pull-based, also called build-to-order.
+  - q: When a customer buys a camera, the shop assistant recommends a memory card and a tripod. What is this?
+    options:
+      - Up-selling
+      - Cross-selling
+      - Demand planning
+      - Partner relationship management
+    explain: Recommending products that go with the purchase is cross-selling. Recommending a higher-end camera would be up-selling.
+  - q: A staff member uses customer data to predict who may cancel their contract next month. What is this an example of?
+    options:
+      - Operational CRM
+      - A supply chain execution system
+      - Sales force automation
+      - Analytical CRM
+    explain: Analyzing data behind the scenes to improve performance is analytical CRM.
+  - q: When a company implements ERP, the usual advice is to keep customization to a minimum. What is the main reason?
+    options:
+      - To avoid difficult upgrades and keep the benefits of integration
+      - To let every department keep its own definitions of data
+      - To make sure employees do not need any training at all
+      - To prevent competitors from buying the same software
+    explain: Too much customization raises costs, makes upgrades difficult, and breaks integration.
+  - q: A streaming service has 2,000 subscribers at the start of the month, and 60 of them cancel during the month. What is the churn rate for the month?
+    options:
+      - 6%
+      - 30%
+      - 3%
+      - 0.3%
+    explain: 60 ÷ 2,000 = 3%.
+  - q: Which kind of system handles "managing picking in the warehouse and tracking goods in transit"?
+    options:
+      - Supply chain planning systems
+      - Employee relationship management
+      - Supply chain execution systems
+      - Analytical CRM
+    explain: Execution systems manage the actual movement of products; planning systems handle forecasts and plans.
+essay:
+  - q: Explain the four causes of the bullwhip effect. For each cause, suggest one practice that information systems can support.
+    points:
+      - "Demand forecast updating: share point-of-sale data"
+      - "Shortage gaming: allocate goods according to past sales instead of the quantities ordered"
+      - "Order batching: use electronic ordering to lower the cost of each order, and order small amounts more often"
+      - "Price fluctuation: cut back on short-term promotions and use stable prices"
+  - q: A medium-sized manufacturer is considering ERP. Explain the expected benefits, the main risks, and ways to reduce the risks.
+    points:
+      - "Benefits: integrated processes, company-wide data, faster response"
+      - "Risks: cost overruns, resistance to change, inconsistent data, dependence on the vendor"
+      - "Reducing risk: support from top management, implementation in stages, less customization, cleaning up data first"
+      - Explain that benefits may be delayed and that measures of success must be set

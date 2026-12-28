@@ -1,0 +1,15 @@
+subject: org
+chapter: 4
+oneLine: People's privacy choices are uncertain, depend on the situation, and are easily influenced
+question: People say they value privacy, yet their behavior is often inconsistent with this. Why?
+method: A review of empirical research in economics, psychology, and the behavioral sciences.
+result: The authors identify three themes. People are uncertain about the consequences of their own behavior. How much they care about privacy changes with the situation. And this concern can be manipulated to serve commercial or government interests.
+limits: It is a review, and most of the individual studies used experimental settings or samples from particular countries.
+reason: A review devoted to the "privacy paradox" points out that the results seem contradictory partly because the studies used different settings and different measures.
+sources:
+  - Kokolakis (2017), a review of research on the privacy paradox
+exam: Use it to support the argument that clicking "I agree" is not the same as informed consent. It is also relevant to how the defaults in opt-in and opt-out are designed.
+terms:
+  - privacy paradox
+  - informed consent
+  - default

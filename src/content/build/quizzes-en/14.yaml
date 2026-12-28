@@ -1,0 +1,72 @@
+subject: build
+chapter: 14
+mc:
+  - q: During a project, users keep asking for new features, which causes delays and cost overruns. Which variable is most directly out of control?
+    options:
+      - Scope
+      - Quality
+      - Experience with technology
+      - The discount rate
+    explain: Scope states which work is inside the project. When scope keeps growing, time and cost grow with it.
+  - q: According to portfolio analysis, which kind of project should be avoided most?
+    options:
+      - High benefits, low risk
+      - High benefits, high risk
+      - Low benefits, high risk
+      - Low benefits, low risk
+    explain: High benefits with high risk call for careful evaluation. Low benefits with low risk can be treated as routine work. Low benefits with high risk should be avoided.
+  - q: A project uses a new technology that the team has never worked with, but the requirements are very clear. Which kind of tool is it best to strengthen?
+    options:
+      - External integration tools
+      - Counterimplementation tools
+      - Internal integration tools
+      - Marketing and promotion tools
+    explain: When the technology is difficult, a project relies on experienced leaders, technical reviews, and team coordination. These belong to internal integration.
+  - q: Which of the following is an intangible benefit?
+    options:
+      - Higher customer satisfaction
+      - Postage savings of NT$300,000 a year
+      - A 20% drop in warehouse rent
+      - Lower costs from using two fewer contract workers
+    explain: Benefits that cannot be turned into an amount of money right away are intangible.
+  - q: A firm invests NT$800,000 and has a net cash inflow of NT$200,000 a year. How long is the payback period?
+    options:
+      - 2.5 years
+      - 5 years
+      - 16 years
+      - 4 years
+    explain: 800,000 ÷ 200,000 = 4 years.
+  - q: What does a PERT chart show more easily than a Gantt chart?
+    options:
+      - How much each team member is paid
+      - Which tasks depend on other tasks
+      - How satisfied the users are
+      - The net present value of the project
+    explain: A Gantt chart is good at showing how long tasks take. A PERT chart shows the order of tasks and the critical path.
+  - q: Users are afraid of losing power, so they deliberately enter no data in order to make the new system fail. What is this behavior called?
+    options:
+      - External integration
+      - Counterimplementation
+      - Sociotechnical design
+      - Scope creep
+    explain: A deliberate strategy to block the implementation of an information system is called counterimplementation.
+  - q: A project has vague requirements that change often. What is the best way to lower the risk?
+    options:
+      - Ask the engineers to work overtime to catch up
+      - Cut down the number of meetings held with users
+      - Rewrite all of the project documents in English
+      - Put users on the team and keep reviewing results with them
+    explain: A project with little structure depends on external integration tools, which involve users at every stage.
+essay:
+  - q: A hospital's electronic medical records project is a year late, and doctors are unwilling to use the system. Analyze the possible causes and propose a plan for improvement.
+    points:
+      - Analyze risk in terms of size, structure, and experience with technology
+      - Explain the communications gap and the resistance caused by changes in power and workload
+      - Propose internal integration, external integration, and formal control tools
+      - Explain how to redesign the interface, train users, and measure benefits
+  - q: Why might it be insufficient to evaluate information systems with financial models alone? Explain, and propose a more complete way to evaluate them.
+    points:
+      - Distinguish tangible from intangible benefits
+      - Explain the uncertainty of estimates and the organizational costs
+      - Combine financial models with portfolio analysis and scoring models
+      - Explain why use and benefits still need to be tracked after the system goes live

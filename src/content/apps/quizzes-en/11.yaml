@@ -1,0 +1,72 @@
+subject: apps
+chapter: 11
+mc:
+  - q: A senior technician can tell where a machine is faulty just by its sound but has never written down how. What kind of knowledge is this?
+    options:
+      - Explicit knowledge
+      - Tacit knowledge
+      - Structured data
+      - A taxonomy
+    explain: Expertise that stays in someone's head and has not been recorded is tacit knowledge.
+  - q: Which of the following is the best example of "knowledge" rather than "information"?
+    options:
+      - The average temperature this week is 12% higher than last week
+      - Rising temperature with a low-pitched noise usually means a worn bearing
+      - The temperature at ten o'clock this morning was 78 degrees
+      - There were 35 repair records this month
+    explain: Knowledge includes a pattern and the situation in which it applies. The other three are summarized figures or raw records.
+  - q: What is the correct order of the four stages in the knowledge management value chain?
+    options:
+      - Store, acquire, apply, disseminate
+      - Disseminate, acquire, store, apply
+      - Apply, store, acquire, disseminate
+      - Acquire, store, disseminate, apply
+    explain: Knowledge is acquired first, then stored and disseminated, and finally used in decisions and processes.
+  - q: A bank trains a system with hundreds of thousands of transactions already labeled "normal" or "fraudulent." What is this?
+    options:
+      - Supervised learning
+      - Unsupervised learning
+      - An expert system
+      - A genetic algorithm
+    explain: The training data already carry answers labeled by people, so this is supervised learning.
+  - q: In an expert system, which part searches the rules and works out a conclusion?
+    options:
+      - The knowledge base
+      - The hidden layer
+      - The inference engine
+      - The taxonomy
+    explain: The knowledge base stores the rules; the inference engine decides how to use them.
+  - q: A factory has a scheduling problem with hundreds of variables and wants to improve generation by generation until it finds a better plan among many possible ones. Which technique fits best?
+    options:
+      - A learning management system
+      - An enterprise content management system
+      - Genetic algorithms
+      - Computer-aided design
+    explain: Genetic algorithms use selection, crossover, and mutation to look for the best of many solutions.
+  - q: Which statement about AI, machine learning, and deep learning is correct?
+    options:
+      - Deep learning is a kind of machine learning, and machine learning is a kind of AI
+      - Machine learning is a kind of deep learning, and neither counts as AI
+      - They are three completely separate techniques that do not overlap
+      - AI is a kind of machine learning, but deep learning is not
+    explain: The three are nested, from the broadest to the narrowest.
+  - q: A company has built a knowledge base, but employees rarely share anything. According to the knowledge management value chain, what should it review first?
+    options:
+      - The colors and fonts used in the database
+      - Whether to close every discussion board
+      - Whether to buy larger monitors
+      - Management and organizational support, such as incentives and culture
+    explain: Beyond the technology, incentives and a culture of sharing matter just as much.
+essay:
+  - q: A consulting firm worries about losing knowledge when senior staff leave. Use the knowledge management value chain to propose a plan.
+    points:
+      - "Acquire: interviews, project reviews, a directory of experts"
+      - "Store: a content management system with a consistent taxonomy"
+      - "Disseminate: communities of practice, training, collaboration tools"
+      - "Apply: build it into templates and workflows, and design incentives for sharing"
+  - q: Compare the strengths and weaknesses of expert systems and machine learning in loan approval, and explain how to reduce the risks.
+    points:
+      - Expert systems can be explained, but their rules are hard to maintain
+      - Machine learning finds complex patterns, but it needs data and is harder to explain
+      - Point out that historical data may carry bias
+      - Propose human review, fairness checks, and regular retesting

@@ -1,10 +1,10 @@
 ---
-import Base from '../layouts/Base.astro'; import { SITE, SUBJECTS, load, chapterHref } from '../lib/site';
+import Base from '../layouts/Base.astro'; import Bi from '../components/Bi.astro'; import { SITE, SITE_EN, SUBJECTS, load, chapterHref } from '../lib/site';
 const { quizzes } = await load();
-const bank = quizzes.flatMap(q => q.data.mc.map(m => ({ s: q.data.subject, c: q.data.chapter, u: chapterHref(q.data.subject, q.data.chapter), q: m.q, o: m.options, a: m.answer, e: m.explain })));
+const bank = quizzes.flatMap(q => q.data.mc.map((m, i) => { const e = q.en.mc[i]; return { s: q.data.subject, c: q.data.chapter, u: chapterHref(q.data.subject, q.data.chapter), q: [m.q, e.q], o: m.options.map((o, j) => [o, e.options[j]]), a: m.answer, e: [m.explain, e.explain] }; }));
 ---
-<Base title={`綜合測驗｜${SITE}`}><div class="exam"><h1>綜合測驗</h1><p>從 {bank.length} 題選擇題中隨機出題，選項順序也會打亂。答完立刻看得到解析。</p>
-<form id="exam"><fieldset><legend>範圍</legend>{SUBJECTS.map(s => <label><input type="checkbox" name="part" value={s.id} checked /> {s.n}　{s.name}</label>)}</fieldset>
-<label class="find">題數<select name="n"><option>10</option><option selected>20</option><option>40</option></select></label>
-<p><button class="button" type="submit">開始出題</button></p><p id="exam-msg" role="status"></p></form><div id="paper"></div></div>
+<Base title={`綜合測驗｜${SITE}`} titleEn={`Practice test | ${SITE_EN}`}><div class="exam"><h1><Bi zh="綜合測驗" en="Practice test" /></h1><p><Bi zh={`從 ${bank.length} 題選擇題中隨機出題，選項順序也會打亂。答完立刻看得到解析。`} en={`Questions are drawn at random from ${bank.length} multiple-choice questions, and the options are shuffled. You see the explanation as soon as you answer.`} /></p>
+<form id="exam"><fieldset><legend><Bi zh="範圍" en="Parts to include" row /></legend>{SUBJECTS.map(s => <label><input type="checkbox" name="part" value={s.id} checked /><Bi zh={`${s.n}　${s.name}`} en={`${s.nEn}: ${s.en}`} /></label>)}</fieldset>
+<label class="find"><Bi zh="題數" en="Number of questions" row /><select name="n"><option>10</option><option selected>20</option><option>40</option></select></label>
+<p><button class="button" type="submit"><Bi zh="開始出題" en="Start" /></button></p><p id="exam-msg" role="status"></p></form><div id="paper"></div></div>
 <script is:inline type="application/json" id="bank" set:html={JSON.stringify(bank).replace(/</g, '\\u003c')}></script></Base>

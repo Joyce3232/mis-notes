@@ -1,0 +1,15 @@
+subject: org
+chapter: 3
+oneLine: When employees resist a system, the cause often has to do with a shift in power
+question: Why do people resist management information systems?
+method: It compares three theories and uses one case to show what each theory predicts.
+result: The three explanations are factors within the people themselves, poor system design, and the interaction between features of the system and the organizational setting. The author uses case data to show that the third one, interaction theory, explains more.
+limits: It relies mainly on a single case. The conclusions are useful for understanding the mechanism but cannot show how common it is.
+reason: Later research keeps the idea of "interaction" and expands it into a multilevel model that shows how individual resistance builds up over time into group resistance.
+sources:
+  - Lapointe and Rivard (2005), a multilevel model of resistance
+exam: It matches the textbook's behavioral definition and organizational politics, and it also relates to managing implementation in Chapter 14.
+terms:
+  - resistance
+  - organizational politics
+  - interaction theory

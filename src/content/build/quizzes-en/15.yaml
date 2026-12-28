@@ -1,0 +1,72 @@
+subject: build
+chapter: 15
+mc:
+  - q: When a company develops an international information systems architecture, which of the following should be decided last?
+    options:
+      - The global environment
+      - The corporate strategy
+      - The technology platform
+      - The organizational structure
+    explain: The order is environment, strategy, structure, management and processes, and finally the technology platform.
+  - q: A company's finances are controlled by headquarters, while each country is responsible for its own production and marketing. Which strategy is this?
+    options:
+      - Domestic exporter
+      - Franchiser
+      - Multinational
+      - Transnational
+    explain: A multinational strategy centralizes financial control and disperses production, sales, and marketing.
+  - q: A fast-food chain develops one store system in its home country and hands it to franchisees in other countries to run on their own. Which systems configuration is this?
+    options:
+      - Duplicated
+      - Networked
+      - Decentralized
+      - Centralized
+    explain: Systems that are developed in the home country and operated independently abroad are duplicated systems.
+  - q: Headquarters lets branches that oppose a new system take part in designing it, but holds firm on the direction of the change. What is this practice called?
+    options:
+      - Direct cutover
+      - Particularism
+      - Disintermediation
+      - Cooptation
+    explain: Cooptation lets opponents take part in the process without giving up the direction of the change.
+  - q: Which statement about core systems best matches the textbook's advice?
+    options:
+      - Have headquarters develop every system for all units
+      - Standardize only the few systems that are absolutely vital
+      - Let each country decide on its systems entirely by itself
+      - Start by standardizing the email style of every unit
+    explain: Worldwide standardization is costly and meets strong resistance, so the number of core systems should be kept to a minimum.
+  - q: A software product's dates, currencies, tax rules, and interface are all changed to match local habits. What is this work called?
+    options:
+      - Data mining
+      - Software localization
+      - Parallel conversion
+      - Virtualization
+    explain: Localization goes beyond translation. It also covers formats, regulations, and cultural habits.
+  - q: Which of the following is a "specific business factor" in globalization?
+    options:
+      - The rise of a global culture
+      - A stable political situation
+      - Shared social norms
+      - Global economies of scale
+    explain: Global markets, production, coordination, workforce, and economies of scale are specific business factors. The others are general cultural factors.
+  - q: A country rules that its citizens' personal data may not be freely sent abroad. Which issue in global systems does this directly affect?
+    options:
+      - Transborder data flow
+      - The software debugging process
+      - The colors of the user interface
+      - The purchase of printing equipment
+    explain: The movement of information across national borders is called transborder data flow, and it is restricted by each country's laws.
+essay:
+  - q: The bicycle company at the start of the chapter wants to integrate its global systems. Propose a plan using the three layers of core, regional, and local systems, and explain the order of implementation.
+    points:
+      - Define the key processes, such as inventory, orders, and financial reporting
+      - State which systems belong in each of the three layers, and give reasons
+      - Use gradual evolution and set milestones
+      - Reduce resistance through cooptation and centers of excellence
+  - q: Compare the organizational structures and systems configurations of the four global strategies, and give an example of a suitable industry for each.
+    points:
+      - Explain the differences between centralized, dispersed, and coordinated
+      - Match the strategies to centralized, decentralized, duplicated, and networked systems
+      - Choose examples that show why the strategy fits
+      - Point out that a strategy changes as a company grows

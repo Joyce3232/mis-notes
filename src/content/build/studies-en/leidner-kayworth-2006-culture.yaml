@@ -1,0 +1,15 @@
+subject: build
+chapter: 15
+oneLine: Culture affects how systems are developed, adopted, and used, and it can also cause conflict
+question: How do national, organizational, and group cultures affect information technology?
+method: The authors reviewed research on culture in the field of information systems and proposed a theory.
+result: The authors organize the effects of culture on systems development, adoption and diffusion, use and outcomes, management, and other areas. They propose a theory of "information technology culture conflict," which explains what happens when the values behind a technology do not match the values of its users.
+limits: Studies define and measure culture in very different ways, which makes it hard to combine their results.
+reason: Another review looks at culture from three perspectives (integration, differentiation, and fragmentation) and argues that no single perspective is enough to explain the complex relationship between culture and information systems.
+sources:
+  - Kappos and Rivard (2008), culture, information systems, and how they are developed and used
+exam: Use it to explain that the difficulties of global systems often lie in values and habits as well as in technology.
+terms:
+  - culture
+  - culture conflict
+  - global systems

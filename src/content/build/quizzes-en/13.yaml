@@ -1,0 +1,72 @@
+subject: build
+chapter: 13
+mc:
+  - q: A company replaces its paper leave form with an online form, and the approval steps do not change at all. What type of change is this?
+    options:
+      - Rationalization of procedures
+      - Business process redesign
+      - Paradigm shift
+      - Automation
+    explain: The existing work is only done faster and the procedures stay the same, so this is automation.
+  - q: Of the four types of organizational change, which has the highest risk and the highest potential reward?
+    options:
+      - Paradigm shift
+      - Automation
+      - Business process redesign
+      - Rationalization of procedures
+    explain: A paradigm shift rethinks what the business is. The reward is high, and so is the failure rate.
+  - q: A hospital is replacing its medication system. It requires the old and new systems to run at the same time for two months so that the results can be compared. Which conversion strategy is this?
+    options:
+      - Direct cutover strategy
+      - Pilot study strategy
+      - Parallel strategy
+      - Phased approach strategy
+    explain: The old and new systems run at the same time. This is the safest strategy, but it costs more in staff time and money.
+  - q: Users confirm whether a system meets the needs of their work and can go live. Which type of testing is this?
+    options:
+      - Unit testing
+      - System testing
+      - Acceptance testing
+      - Stress testing
+    explain: In acceptance testing, users evaluate the system and managers review it.
+  - q: Users cannot explain clearly what they want the interface to look like. Which method is the best one to start with?
+    options:
+      - Prototyping
+      - The traditional systems life cycle
+      - Direct cutover
+      - Six sigma
+    explain: When requirements are unclear or the interface matters, the most effective approach is to make a working version quickly and let users try it.
+  - q: What do we call the work of judging whether the company can afford a solution, the technology can do it, and employees can adapt to it?
+    options:
+      - Acceptance testing
+      - Structure chart design
+      - Request for proposal
+      - Feasibility study
+    explain: "A feasibility study evaluates a solution from three sides: financial, technical, and organizational."
+  - q: Which statement about agile development is correct?
+    options:
+      - All of the requirements must be completely decided on the first day
+      - It cuts a large project into short cycles, with continuous delivery and feedback
+      - It needs no testing at all and no participation by users
+      - It can be used only in hardware manufacturing and not in software
+    explain: Agile works in repeated short cycles. Requirements can be adjusted in the next round, and testing continues throughout.
+  - q: Which of the following best represents the problem that DevOps tries to solve?
+    options:
+      - Senior managers do not understand the company's long-term strategy
+      - Development and operations work separately, and errors are common after launch
+      - The contract price of the outsourcing vendor goes up every year
+      - Reports that users develop by themselves lack proper controls
+    explain: DevOps stresses close cooperation between development and operations, so that delivery is both fast and stable.
+essay:
+  - q: A city government needs to replace its tax system. Choose a development method and a conversion strategy, and explain your reasons.
+    points:
+      - Point out that the system is large, the regulations are clear, and errors are costly
+      - Explain why the traditional systems life cycle or another method with heavier planning is suitable, and which parts could use prototypes
+      - Compare the safety and cost of the parallel and phased strategies
+      - Describe the plans for testing, training, and data conversion
+  - q: "Compare three options: developing a system in-house, buying a cloud service, and outsourcing. Explain how small and medium-sized businesses should choose."
+    points:
+      - Compare them on cost, time, control, customization, and expertise
+      - Point out the hidden costs of outsourcing and the risk of dependence
+      - Use cloud services for common functions, and consider in-house development only where the competitive advantage lies
+      - Explain the purpose of RFPs and service level agreements

@@ -1,0 +1,15 @@
+subject: apps
+chapter: 12
+oneLine: The share of US factories using data-driven decision making nearly tripled in five years
+question: How fast did data-driven decision making spread, and which factories were more likely to adopt it?
+method: A large, representative US Census Bureau survey of manufacturing plants.
+result: Between 2005 and 2010, adoption rose from 11% to 30%. Larger plants, plants with complements such as information technology and educated workers, and plants with relevant learning experience were more likely to adopt.
+limits: It covers only US manufacturing, and plants reported their own adoption.
+reason: Later research with data from more years linked predictive analytics to higher productivity, but the benefits appeared mainly in plants with complementary conditions.
+sources:
+  - Brynjolfsson, Jin, and McElheran (2021), predictive analytics and complements
+exam: "It links Chapter 12 to the complementary assets in Chapter 1: with the same tool, different conditions give different results."
+terms:
+  - data-driven decision making
+  - predictive analytics
+  - complements

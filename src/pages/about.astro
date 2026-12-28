@@ -1,13 +1,23 @@
 ---
-import Base from '../layouts/Base.astro'; import { SITE, load } from '../lib/site'; import { FIGURES } from '../figures/index.mjs';
+import Base from '../layouts/Base.astro'; import { SITE, SITE_EN, load, STATUS_EN } from '../lib/site'; import { FIGURES } from '../figures/index.mjs'; import { bi } from '../lib/pair.mjs';
 const { studies } = await load(); const figs = Object.values(FIGURES) as any[]; const n = (k: string) => studies.filter(s => s.data.readScope === k).length;
+const book = '<span lang="en">Kenneth C. Laudon &amp; Jane P. Laudon, <i>Management Information Systems: Managing the Digital Firm</i>, 16th ed., Pearson, 2020</span>';
+const P = [
+  ['p', '本站是學習用整理，由 AI 協助撰寫。準備考試或寫報告時，請回到課本與論文原文確認。', 'These study notes were written with the help of AI. When you prepare for an exam or write a paper, check the textbook and the original articles.'],
+  ['h2', '主要課本', 'Main textbook'],
+  ['p', `章節順序、名詞範圍與頁碼依據：${book}。內文、例子、圖與題目都是重新撰寫和繪製，沒有收錄課本原文、個案或習題。課本著作權屬原作者與出版社。`, `The order of chapters, the choice of terms, and the page numbers follow ${book}. The text, examples, figures, and questions were written and drawn for this site. No text, cases, or exercises from the textbook are included. Copyright in the textbook belongs to its authors and publisher.`],
+  ['h2', '中英並列', 'Chinese and English together'],
+  ['p', '每一段都有中文與英文。畫面右下角的按鈕可以選主要語言：選到的語言排在上面，字比較大；另一種語言排在下面。選擇會記在這個瀏覽器。英文由 AI 依中文內容翻譯，術語採用課本的英文說法。考英文名詞時，以課本的寫法為準。', 'Every paragraph appears in both languages. The buttons at the lower right set the main language: the one you choose goes on top in larger type, and the other goes below it. The choice is saved in this browser. The English was translated from the Chinese by AI and uses the terms of the textbook. If an exam asks for English terms, follow the wording in the textbook.'],
+  ['h2', '課本之後的變化', 'What has changed since the textbook'],
+  ['p', '這本書的資料大多停在 2018 年前後。每章最後的「課本出版後的變化」列出已經改變的技術、法規或市場，主要的數據與法規附上來源，查證日期為 2026 年 12 月。考試若以課本為準，請以課本說法作答。', 'Most of the data in the book stop around 2018. The section “What has changed since the textbook” at the end of each chapter lists technologies, laws, and markets that have changed. The main figures and laws come with sources, checked in December 2026. If your exam follows the textbook, answer with the textbook’s version.'],
+  ['h2', '文獻怎麼查證', 'How the studies were checked'],
+  ['p', `${studies.length} 篇文獻的作者、年份、標題與 DOI 都和 Crossref 書目對照過。其中 ${n('摘要')} 篇依原文摘要整理，少數常被引用的細節另依學界通說補充；${n('書目')} 篇讀不到摘要，只核對書目，內容依公開資料與學界通說整理。引用前請閱讀原文。`, `The authors, years, titles, and DOIs of all ${studies.length} studies were compared with Crossref records. For ${n('摘要')} of them, the notes are based on the abstract, with a few often-cited details added from generally accepted knowledge in the field. For the other ${n('書目')}, no abstract was available, so only the bibliographic details were checked and the content draws on public sources and generally accepted knowledge in the field. Read the original before you cite it.`],
+];
+const S = [['仍然適用', '核心主張有後續研究或實務支持。', 'Later research or practice supports the main claim.'], ['有爭議', '後續研究對結論、解釋或適用範圍有不同看法。', 'Later research disagrees about the conclusion, the explanation, or where it applies.'], ['需要更新', '技術或市場已經改變，原結論要調整後才能套用。', 'Technology or markets have changed, so the conclusion has to be adjusted before it is used.'], ['尚待驗證', '研究較新，獨立的後續驗證還不多。', 'The study is recent, and few independent follow-ups exist yet.']];
 ---
-<Base title={`說明｜${SITE}`}><div class="prose"><h1>資料來源與查證方式</h1>
-<p>本站是學習用整理，由 AI 協助撰寫。準備考試或寫報告時，請回到課本與論文原文確認。</p>
-<h2>主要課本</h2><p>章節順序、名詞範圍與頁碼依據：<span lang="en">Kenneth C. Laudon &amp; Jane P. Laudon, <i>Management Information Systems: Managing the Digital Firm</i>, 16th ed., Pearson, 2020</span>。內文、例子、圖與題目都是重新撰寫和繪製，沒有收錄課本原文、個案或習題。課本著作權屬原作者與出版社。</p>
-<h2>課本之後的變化</h2><p>這本書的資料大多停在 2018 年前後。每章最後的「課本出版後的變化」列出已經改變的技術、法規或市場，主要的數據與法規附上來源，查證日期為 2026 年 12 月。考試若以課本為準，請以課本說法作答。</p>
-<h2>文獻怎麼查證</h2><p>{studies.length} 篇文獻的作者、年份、標題與 DOI 都和 Crossref 書目對照過。其中 {n('摘要')} 篇依原文摘要整理，少數常被引用的細節另依學界通說補充；{n('書目')} 篇讀不到摘要，只核對書目，內容依公開資料與學界通說整理。引用前請閱讀原文。</p>
-<dl class="terms"><div><dt>仍然適用</dt><dd>核心主張有後續研究或實務支持。</dd></div><div><dt>有爭議</dt><dd>後續研究對結論、解釋或適用範圍有不同看法。</dd></div><div><dt>需要更新</dt><dd>技術或市場已經改變，原結論要調整後才能套用。</dd></div><div><dt>尚待驗證</dt><dd>研究較新，獨立的後續驗證還不多。</dd></div></dl>
-<h2>圖示依據</h2><p>全站 {figs.length} 張圖都是自行繪製。標有「示意」的圖只表示大致關係，標有「假設數字」的圖用練習數字說明算法。</p>
-<table><thead><tr><th>圖</th><th>核對依據</th></tr></thead><tbody>{figs.map(f => <tr><td>{f.title}{f.kind && `（${f.kind}）`}</td><td>{f.url ? <a href={f.url}>{f.check}</a> : f.check}</td></tr>)}</tbody></table>
+<Base title={`說明｜${SITE}`} titleEn={`About | ${SITE_EN}`}><div class="prose"><h1 set:html={bi('資料來源與查證方式', 'Sources and how they were checked')} />
+<Fragment set:html={P.map(([t, z, e]) => `<${t}>${bi(z, e)}</${t}>`).join('\n')} />
+<dl class="terms" set:html={S.map(([k, z, e]) => `<div><dt>${bi(k, STATUS_EN[k], 'row')}</dt><dd>${bi(z, e)}</dd></div>`).join('')} />
+<h2 set:html={bi('圖示依據', 'Sources for the figures')} /><p set:html={bi(`全站 ${figs.length} 張圖都是自行繪製，各有中文版與英文版。標有「示意」的圖只表示大致關係，標有「假設數字」的圖用練習數字說明算法。`, `All ${figs.length} figures were drawn for this site, each in a Chinese and an English version. Figures marked “illustration” show only general relationships; those marked “made-up numbers” use practice numbers to explain a calculation.`)} />
+<table><thead><tr><th set:html={bi('圖', 'Figure')} /><th set:html={bi('核對依據', 'Checked against')} /></tr></thead><tbody set:html={figs.map(f => { const c = bi(f.check, f.en.check); return `<tr><td>${bi(`${f.title}${f.kind ? `（${f.kind}）` : ''}`, `${f.en.title}${f.kind ? ` (${f.en.kind})` : ''}`)}</td><td>${f.url ? `<a href="${f.url}">${c}</a>` : c}</td></tr>`; }).join('')} /></table>
 </div></Base>

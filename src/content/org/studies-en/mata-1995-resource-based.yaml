@@ -1,0 +1,15 @@
+subject: org
+chapter: 3
+oneLine: What brings a lasting advantage is the ability to manage information technology
+question: Which attributes of information technology can bring a "sustained" competitive advantage?
+method: "It uses the resource-based view to analyze four attributes one by one: capital requirements, proprietary technology, technical skills, and the skills to manage information technology."
+result: The analysis concludes that only the skills to manage information technology can provide a sustained advantage, because they are hard to imitate quickly.
+limits: This is theoretical reasoning; the paper does not test it with data from a large number of companies.
+reason: A later review supports using the resource-based view to study information systems. It also cautions that information technology resources often have to be combined with other resources before they affect performance.
+sources:
+  - Wade and Hulland (2004), a review of the resource-based view and information systems research
+exam: It matches the discussion of "Can the advantage last?" and can be used together with complementary assets in an answer.
+terms:
+  - resource-based view
+  - sustained competitive advantage
+  - managerial skills

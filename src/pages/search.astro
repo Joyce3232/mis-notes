@@ -1,4 +1,4 @@
 ---
-import Base from '../layouts/Base.astro'; import { SITE, href } from '../lib/site';
+import Base from '../layouts/Base.astro'; import Bi from '../components/Bi.astro'; import { SITE, SITE_EN, href } from '../lib/site';
 ---
-<Base title={`搜尋｜${SITE}`}><h1>搜尋</h1><label class="find">輸入主題、學者或名詞<input id="q" type="search" autofocus data-src={href('/index.json')} placeholder="例如：五力、長鞭效應、Porter" /></label><p id="msg" role="status"></p><ul id="r" class="results"></ul></Base>
+<Base title={`搜尋｜${SITE}`} titleEn={`Search | ${SITE_EN}`}><h1><Bi zh="搜尋" en="Search" /></h1><label class="find"><Bi zh="輸入主題、學者或名詞，中英文都可以" en="Type a topic, author, or term in Chinese or English" /><input id="q" type="search" autofocus data-src={href('/index.json')} data-zh="例如：五力、長鞭效應、Porter" data-en="For example: five forces, bullwhip effect, Porter" placeholder="例如：五力、長鞭效應、Porter" /></label><p id="msg" role="status"></p><ul id="r" class="results"></ul></Base>

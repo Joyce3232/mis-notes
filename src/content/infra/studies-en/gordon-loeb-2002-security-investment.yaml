@@ -1,0 +1,15 @@
+subject: infra
+chapter: 8
+oneLine: Security investment has an upper limit, and the most vulnerable information does not always deserve protection first
+question: What is the most a company should spend to protect a set of information?
+method: The authors build an economic model that considers how vulnerable the information is and how much could be lost in a breach.
+result: For the same potential loss, a company does not always have to put its money into the most vulnerable information, because protecting it may cost more than it is worth. Sometimes it is better to invest in information that is moderately vulnerable. Overall, a company should spend only a small fraction of the expected loss. The often-cited upper limit of "about 37%" comes from the body of the paper and applies only to the two classes of functions assumed in the model.
+limits: The conclusions depend on mathematical assumptions, and in practice both probabilities and losses are hard to estimate.
+reason: Later studies that used different breach probability functions reached different upper limits, so 37% cannot be treated as a general rule. The idea that "investment should be in proportion to the expected loss" is widely accepted.
+sources:
+  - Hausken (2006), optimal investment under different breach functions
+exam: It matches risk assessment and expected annual loss, and it can be used to discuss "how much protection is worth the cost."
+terms:
+  - security investment
+  - expected loss
+  - risk assessment

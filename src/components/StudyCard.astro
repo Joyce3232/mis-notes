@@ -1,9 +1,10 @@
 ---
-import { studyHref } from '../lib/site';
+import Bi from './Bi.astro';
+import { studyHref, STATUS_EN, cite } from '../lib/site';
 const { study, showChapter = false } = Astro.props; const d = study.data;
 ---
 <article class="study" data-subject={d.subject} data-chapter={d.chapter} data-status={d.evidence.status}>
-  <p class="meta"><span>{d.year}</span><span class="status" data-s={d.evidence.status}>{d.evidence.status}</span>{showChapter && <span>第 {d.chapter} 章</span>}</p>
-  <h3><a href={studyHref(study.id)}>{d.oneLine}</a></h3>
-  <p class="cite">{d.authors}・<span lang="en">{d.title}</span></p>
+  <p class="meta"><span>{d.year}</span><span class="status" data-s={d.evidence.status}><Bi zh={d.evidence.status} en={STATUS_EN[d.evidence.status]} row /></span>{showChapter && <Bi zh={`第 ${d.chapter} 章`} en={`Chapter ${d.chapter}`} row />}</p>
+  <h3><a href={studyHref(study.id)}><Bi zh={d.oneLine} en={study.en.oneLine} /></a></h3>
+  <p class="cite" lang="en">{cite(d.authors)}. {d.title}</p>
 </article>

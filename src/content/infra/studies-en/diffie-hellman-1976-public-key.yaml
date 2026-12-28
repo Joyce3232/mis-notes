@@ -1,0 +1,15 @@
+subject: infra
+chapter: 8
+oneLine: "The starting point of public key cryptography: no need to exchange a key in private first"
+question: When two parties have no secure channel, how can they communicate safely, and how can they achieve something equal to a signature?
+method: Theoretical analysis that proposes ideas for a new kind of cryptographic system.
+result: The authors point out that as computer communication spreads, people need to rely less on secure channels for sending keys, and they need something that does the job of a written signature. The paper proposes directions for solving both problems, and it became the foundation of public key encryption and digital signatures.
+limits: The paper offers the concept and a method of key exchange. Complete public key encryption systems were built by others later.
+reason: The ideas are still in use today, but the mathematical problems they depend on could be solved by a powerful enough quantum computer, so today's algorithms need to be replaced with quantum-resistant ones.
+sources:
+  - Shor (1997), quantum algorithms for prime factorization and discrete logarithms
+exam: It matches the public key encryption figure in the textbook. The main thing to remember is "encrypt with the recipient's public key."
+terms:
+  - public key encryption
+  - key exchange
+  - digital signature

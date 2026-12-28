@@ -1,0 +1,72 @@
+subject: org
+chapter: 1
+mc:
+  - q: A supermarket chain uses sales forecasts to waste less fresh food, and its costs fall as a result. Which objective does this mainly serve?
+    options:
+      - Operational excellence
+      - Survival
+      - Customer and supplier intimacy
+      - New products and business models
+    explain: The point is higher efficiency and lower cost, which is operational excellence.
+  - q: The government requires food companies to keep records that trace where their products come from, so a company builds a system. Which reason for investing is this?
+    options:
+      - Improved decision making
+      - Competitive advantage
+      - Operational excellence
+      - Survival
+    explain: The company has no choice because regulations require it, so this is survival.
+  - q: Which of the following is an example of "feedback"?
+    options:
+      - A clerk scans a bar code to send the product number into the system
+      - A report shows unusual returns, so a manager corrects the input rules
+      - The system adds up the day's transactions to get total sales
+      - The system sends an inventory report to the purchasing staff
+    explain: Feedback sends output back to evaluate or correct the input. The other three are, in order, input, processing, and output.
+  - q: A company buys a new customer service system, but the agents do not want to fill in records because their bonuses depend only on the number of calls. Where does the problem mainly lie?
+    options:
+      - Too little database capacity
+      - The design of management incentives
+      - Too little network bandwidth
+      - Poor telecommunications in society
+    explain: Incentive systems are managerial assets. The technology works, but the support around it discourages people from using it.
+  - q: Which of the following is a "social" complementary asset?
+    options:
+      - Support from senior management
+      - Efficient business processes
+      - An internal systems development team
+      - Internet and telecommunications infrastructure
+    explain: Telecommunications, education, standards, and regulations are social assets. Senior management support is a managerial asset; processes and teams are organizational assets.
+  - q: Which statement about information systems literacy is correct?
+    options:
+      - It covers organizations, management, and technology
+      - It means the ability to write computer programs
+      - It only requires knowledge of hardware and networks
+      - It is narrower in scope than computer literacy
+    explain: Information systems literacy covers all three dimensions, while computer literacy focuses only on technical knowledge.
+  - q: "\"Which delivery route uses the least fuel?\" and \"Why don't drivers follow the route?\" Which approach does each question belong to?"
+    options:
+      - The first is behavioral and the second is technical
+      - Both questions belong to the technical approach
+      - The first is technical and the second is behavioral
+      - Both questions belong to the behavioral approach
+    explain: Optimization models belong to the technical approach; the behavior and reactions of users belong to the behavioral approach.
+  - q: Which of the following practices fits the sociotechnical view best?
+    options:
+      - Buy the whole system first, then ask employees to adapt by themselves
+      - Leave the system unchanged and only tighten employee discipline
+      - Adjust work processes and training while introducing the new system
+      - Let the technology department decide the whole design alone
+    explain: The sociotechnical view holds that technology and the organization should be adjusted together so that they fit each other.
+essay:
+  - q: Two hospitals of similar size adopt the same registration system. Waiting times fall clearly at one and hardly change at the other. Use the idea of complementary assets to explain the possible reasons.
+    points:
+      - "Define complementary assets: the other assets needed before the main investment can pay off"
+      - Divide them into organizational, managerial, and social assets, with a hospital example of each
+      - Explain that the two hospitals share a similar outside environment, so the difference more likely comes from organizational and managerial assets
+      - Propose a way to test this, such as comparing whether each hospital also adjusted its consultation process and staff training
+  - q: Choose a service you often use and analyze the information system behind it from the three dimensions of organizations, management, and technology.
+    points:
+      - "Organizations: describe the processes, the division of work, or the culture"
+      - "Management: describe the problem to be solved and the decisions involved"
+      - "Technology: describe the hardware, software, data, and networks"
+      - Point out how the three dimensions affect one another instead of listing points for each one separately

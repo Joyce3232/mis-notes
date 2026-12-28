@@ -1,0 +1,15 @@
+subject: apps
+chapter: 11
+oneLine: Deep learning uses many layers to learn how to represent data by itself
+question: What is deep learning, and why does it work better than earlier methods?
+method: A review by three leading researchers in the field.
+result: Many layers of processing let a model learn representations at different levels of abstraction. During training, backpropagation adjusts the internal parameters. These methods greatly improved speech recognition, image recognition, and object detection, and have been applied to drug discovery and genomics.
+limits: Written by advocates, so it says less about the limits. Large language models came later and are not discussed.
+reason: In the years that followed, deep learning made breakthroughs in more fields, such as predicting the three-dimensional structure of proteins.
+sources:
+  - Jumper et al. (2021), AlphaFold protein structure prediction
+exam: It adds to the textbook's section on neural networks. The body of the article also notes that supervised learning is the most common form of machine learning.
+terms:
+  - deep learning
+  - neural network
+  - backpropagation

@@ -1,20 +1,21 @@
 ---
-import Base from '../../../layouts/Base.astro';
-import { load, chapterHref } from '../../../lib/site';
+import Base from '../../../layouts/Base.astro'; import Bi from '../../../components/Bi.astro';
+import { load, chapterHref, cite, STATUS_EN } from '../../../lib/site';
 export async function getStaticPaths() { const { studies } = await load(); return studies.map(s => ({ params: { subject: s.data.subject, slug: s.id.split('/').pop() }, props: { s } })); }
-const { s } = Astro.props; const d = s.data; const { chapters } = await load();
+const { s } = Astro.props; const d = s.data, e = s.en; const { chapters } = await load();
 const c = chapters.find(c => c.data.order === d.chapter);
-const scope = { 摘要: '依原文摘要整理，未讀全文', 書目: '已核對書目；內容依公開資料與學界通說整理，未讀原文' }[d.readScope];
+const scope = { 摘要: ['依原文摘要整理，未讀全文', 'Based on the abstract; the full text was not read'], 書目: ['已核對書目；內容依公開資料與學界通說整理，未讀原文', 'Bibliographic details checked; the content draws on public sources and generally accepted knowledge in the field, and the article itself was not read'] }[d.readScope];
+const parts = [['想回答什麼', 'The question', d.question, e.question], ['怎麼做', 'Method', d.method, e.method], ['發現或主張', 'Findings or argument', d.result, e.result], ['限制', 'Limits', d.limits, e.limits], ['和課本的關係', 'Link to the textbook', d.exam, e.exam]];
 ---
-<Base title={`${d.authors}（${d.year}）｜文獻`} description={d.oneLine} subject={d.subject}>
+<Base title={`${cite(d.authors)} (${d.year})｜文獻`} titleEn={`${cite(d.authors)} (${d.year}) | Studies`} description={d.oneLine} subject={d.subject}>
 <article class="study-page">
-{c && <p class="crumb"><a href={chapterHref(d.subject, d.chapter)}>第 {d.chapter} 章・{c.data.title}</a></p>}
-<h1>{d.oneLine}</h1>
-<p class="cite">{d.authors}（{d.year}）。<span lang="en">{d.title}. <i>{d.venue}</i></span></p>
-<p><a href={d.url}>原文 DOI：{d.doi}</a></p>
-<section class="verdict"><h2>現在怎麼看</h2><p><span class="status" data-s={d.evidence.status}>{d.evidence.status}</span></p><p>{d.evidence.reason}</p>
-{d.evidence.sources.length > 0 && <ul>{d.evidence.sources.map(x => <li><a href={x.url}>{x.label}</a></li>)}</ul>}</section>
-<h2>想回答什麼</h2><p>{d.question}</p><h2>怎麼做</h2><p>{d.method}</p><h2>發現或主張</h2><p>{d.result}</p><h2>限制</h2><p>{d.limits}</p>
-<h2>和課本的關係</h2><p>{d.exam}</p><p class="meta">{d.terms.map(t => <span>{t}</span>)}</p>
-<p class="scope">{scope}</p>
+{c && <p class="crumb"><a href={chapterHref(d.subject, d.chapter)}><Bi zh={`第 ${d.chapter} 章・${c.data.title}`} en={`Chapter ${d.chapter}, ${c.data.titleEn}`} /></a></p>}
+<h1><Bi zh={d.oneLine} en={e.oneLine} /></h1>
+<p class="cite" lang="en">{cite(d.authors)} ({d.year}). {d.title}. <i>{cite(d.venue)}</i></p>
+<p><a href={d.url}><Bi zh={`原文 DOI：${d.doi}`} en={`Original article, DOI: ${d.doi}`} /></a></p>
+<section class="verdict"><h2><Bi zh="現在怎麼看" en="How it stands today" /></h2><p><span class="status" data-s={d.evidence.status}><Bi zh={d.evidence.status} en={STATUS_EN[d.evidence.status]} row /></span></p><p><Bi zh={d.evidence.reason} en={e.reason} /></p>
+{d.evidence.sources.length > 0 && <ul>{d.evidence.sources.map((x, i) => <li><a href={x.url}><Bi zh={x.label} en={e.sources[i]} /></a></li>)}</ul>}</section>
+{parts.map(([hz, he, z, en]) => <><h2><Bi zh={hz} en={he} /></h2><p><Bi zh={z} en={en} /></p></>)}
+<p class="meta">{d.terms.map((t, i) => <Bi zh={t} en={e.terms[i]} row />)}</p>
+<p class="scope"><Bi zh={scope[0]} en={scope[1]} /></p>
 </article></Base>

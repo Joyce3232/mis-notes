@@ -1,12 +1,13 @@
 ---
-import Base from '../../layouts/Base.astro';
-import { SITE, SUBJECTS, load, chapterHref, href } from '../../lib/site';
+import Base from '../../layouts/Base.astro'; import Bi from '../../components/Bi.astro';
+import { SITE, SITE_EN, SUBJECTS, load, chapterHref, href } from '../../lib/site';
 export const getStaticPaths = () => SUBJECTS.map((s, i) => ({ params: { subject: s.id }, props: { s, next: SUBJECTS[i+1] } }));
 const { s, next } = Astro.props; const { chapters } = await load();
 const cs = chapters.filter(c => c.data.subject === s.id);
 ---
-<Base title={`${s.name}｜${SITE}`} subject={s.id}>
-<h1>{s.n}　{s.name}</h1><p class="en" lang="en">{s.en}</p><p class="lead">{s.why}。</p>
-<ol class="toc">{cs.map(c => <li><a href={chapterHref(s.id, c.data.order)}><b>{c.data.order}</b><span><strong>{c.data.title}</strong><small lang="en">{c.data.titleEn}</small><em>{c.data.summary}</em></span></a></li>)}</ol>
-{next && <p>下一篇：<a href={href(`/${next.id}/`)}>{next.n}　{next.name}</a>。{next.why}。</p>}
+<Base title={`${s.name}｜${SITE}`} titleEn={`${s.en} | ${SITE_EN}`} subject={s.id}>
+<h1><Bi zh={`${s.n}　${s.name}`} en={`${s.nEn}: ${s.en}`} /></h1><p class="lead"><Bi zh={`${s.why}。`} en={`${s.whyEn}.`} /></p>
+<p class="crumb"><Bi zh={`課本篇名：${s.book}`} en={`Title in the textbook: ${s.book}`} /></p>
+<ol class="toc">{cs.map(c => <li><a href={chapterHref(s.id, c.data.order)}><b>{c.data.order}</b><span><strong><Bi zh={c.data.title} en={c.data.titleEn} /></strong><em><Bi zh={c.data.summary} en={c.en.summary} /></em></span></a></li>)}</ol>
+{next && <p><a href={href(`/${next.id}/`)}><Bi zh={`下一篇：${next.n}　${next.name}`} en={`Next: ${next.nEn}: ${next.en}`} /></a></p>}
 </Base>

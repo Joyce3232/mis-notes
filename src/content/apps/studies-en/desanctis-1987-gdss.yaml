@@ -1,0 +1,15 @@
+subject: apps
+chapter: 12
+oneLine: The research foundation for group decision-support systems
+question: How can computers help a group solve unstructured problems?
+method: The authors propose a conceptual framework based on information exchange.
+result: A GDSS combines communication, computing, and decision support technologies. The authors describe three levels of system, which represent different degrees of intervention in group decision making, and point to influences such as the task, the size of the group, and whether members meet face to face.
+limits: A conceptual framework; there was little empirical work at the time.
+reason: A later meta-analysis found that the effects vary with the task, the tool, the size of the group, and whether there is a facilitator. Virtual teams made lower-quality decisions but produced just as many ideas, so it is wrong to say simply that GDSS works.
+sources:
+  - Dennis and Wixom (2002), a meta-analysis of group support systems
+exam: It matches the textbook's section on GDSS. In an answer, add "under what conditions it works."
+terms:
+  - GDSS
+  - group decision making
+  - anonymity

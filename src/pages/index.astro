@@ -1,19 +1,19 @@
 ---
-import Base from '../layouts/Base.astro';
-import { SITE, SUBJECTS, load, href, chapterHref } from '../lib/site';
+import Base from '../layouts/Base.astro'; import Bi from '../components/Bi.astro';
+import { SITE, SITE_EN, SUBJECTS, load, href, chapterHref } from '../lib/site';
 import { FIGURES } from '../figures/index.mjs';
-const { chapters, studies, quizzes } = await load(); const nq = quizzes.reduce((a, q) => a + q.data.mc.length, 0);
+const { chapters, studies, quizzes } = await load(); const nq = quizzes.reduce((a, q) => a + q.data.mc.length, 0), nf = Object.keys(FIGURES).length;
 const first = chapters[0]; const S = Object.fromEntries(SUBJECTS.map(s => [s.id, s]));
 ---
-<Base title={SITE}>
-<section class="hero"><div><h1>管理資訊系統，<br/>15 章讀懂</h1>
-<p>重點、圖解、名詞與練習題，依 Laudon 課本的順序編排。每章附上課本頁碼，並標出 2020 年之後已經改變的內容。</p>
-<p><a class="button" id="resume" href={chapterHref(first.data.subject, first.data.order)}>從第 1 章開始</a></p>
-<p class="tally">{chapters.length} 章・{Object.keys(FIGURES).length} 張圖・{nq} 題選擇・{studies.length} 篇文獻</p></div>
-<nav class="stack" aria-label="全書架構">{['org','apps','infra','build'].map(k => <a href={href(`/${k}/`)} data-subject={k} class={`s-${k}`}><b>{S[k].n}　{S[k].name}</b><span>{S[k].ask}</span></a>)}</nav></section>
+<Base title={SITE} titleEn={SITE_EN}>
+<section class="hero"><div><h1><Bi zh="管理資訊系統，15 章讀懂" en="Management information systems in 15 chapters" /></h1>
+<p><Bi zh="重點、圖解、名詞與練習題，依 Laudon 課本的順序編排，每一段都有中文與英文。每章附上課本頁碼，並標出 2020 年之後已經改變的內容。" en="Key points, figures, terms, and practice questions in the order of the Laudon textbook, with every paragraph in both Chinese and English. Each chapter gives textbook page numbers and shows what has changed since 2020." /></p>
+<p><a class="button" id="resume" href={chapterHref(first.data.subject, first.data.order)}><Bi zh="從第 1 章開始" en="Start with Chapter 1" /></a></p>
+<p class="tally"><Bi zh={`${chapters.length} 章・${nf} 張圖・${nq} 題選擇・${studies.length} 篇文獻`} en={`${chapters.length} chapters, ${nf} figures, ${nq} multiple-choice questions, ${studies.length} studies`} /></p></div>
+<nav class="stack" aria-label="全書架構 Structure of the book">{['org','apps','infra','build'].map(k => <a href={href(`/${k}/`)} data-subject={k} class={`s-${k}`}><b><Bi zh={`${S[k].n}　${S[k].name}`} en={`${S[k].nEn}: ${S[k].en}`} /></b><span><Bi zh={S[k].ask} en={S[k].askEn} row /></span></a>)}</nav></section>
 {SUBJECTS.map(s => { const cs = chapters.filter(c => c.data.subject === s.id); return (
 <section class="track" data-subject={s.id}>
-  <div class="track-head"><h2><a href={href(`/${s.id}/`)}>{s.n}　{s.name}</a></h2><p>{s.why}。</p></div>
-  <ol class="chapters">{cs.map(c => <li><a href={chapterHref(s.id, c.data.order)} data-key={`${s.id}/${c.data.order}`}><b>{c.data.order}</b><span>{c.data.title}</span></a></li>)}</ol>
+  <div class="track-head"><h2><a href={href(`/${s.id}/`)}><Bi zh={`${s.n}　${s.name}`} en={`${s.nEn}: ${s.en}`} /></a></h2><p><Bi zh={`${s.why}。`} en={`${s.whyEn}.`} /></p></div>
+  <ol class="chapters">{cs.map(c => <li><a href={chapterHref(s.id, c.data.order)} data-key={`${s.id}/${c.data.order}`}><b>{c.data.order}</b><span class="t"><Bi zh={c.data.title} en={c.data.titleEn} /></span></a></li>)}</ol>
 </section>);})}
 </Base>

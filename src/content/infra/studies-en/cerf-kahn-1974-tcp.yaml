@@ -1,0 +1,15 @@
+subject: infra
+chapter: 7
+oneLine: A protocol that lets different packet networks communicate with one another
+question: Packet-switching networks are all designed differently. How can they be made to work together?
+method: The paper proposes a protocol design and discusses how to implement it.
+result: The protocol deals with different packet sizes, transmission failures, ordering, flow control, end-to-end error checking, and setting up and ending connections between processes. It became the foundation of TCP/IP.
+limits: It is a design proposal. TCP and IP were split into two protocols only later, and the details were revised many times.
+reason: Surveys of the Internet of Things still take the Internet protocols as the underlying layer and discuss how to adapt them to low-power devices. The core ideas are still in use today.
+sources:
+  - Al-Fuqaha et al. (2015), a survey of IoT technologies and protocols
+exam: It matches the textbook's coverage of TCP/IP and packet switching, and it can be used to explain why "common standards" matter.
+terms:
+  - TCP/IP
+  - packet switching
+  - protocol

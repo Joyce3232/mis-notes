@@ -1,0 +1,5 @@
+---
+// 中英並列的文字。排在上面的是主要語言，由 <html data-lang> 決定；row 讓兩種語言排在同一行。
+const { zh, en, row = false } = Astro.props;
+---
+{en && en !== zh ? <span class:list={['bi', { row }]}><span class="zh" lang="zh-Hant">{zh}</span><span class="en" lang="en">{en}</span></span> : zh}

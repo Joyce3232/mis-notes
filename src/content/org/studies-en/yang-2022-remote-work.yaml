@@ -1,0 +1,16 @@
+subject: org
+chapter: 2
+oneLine: After a whole company went remote, its collaboration networks became more fixed and more closed
+question: When a whole company moves to remote work, how does collaboration among colleagues change?
+method: The study analyzes the email, calendars, instant messages, calls, and working hours of 61,182 Microsoft employees in the United States in the first half of 2020. People who already worked remotely before the pandemic serve as the baseline for comparison.
+result: Collaboration networks became more fixed and more like separate small circles, with fewer links across units. Real-time communication decreased, and asynchronous communication increased.
+limits: It covers only one company and the first six months of the pandemic period, and it did not measure performance directly.
+reason: There is no agreed conclusion yet about how remote work affects performance. A study of fully remote work found lower productivity, while a randomized experiment on hybrid work found no difference in performance and a lower rate of employees quitting.
+sources:
+  - Gibbs et al. (2023), working from home and productivity
+  - Bloom et al. (2024), a randomized experiment on hybrid work
+exam: Use it to update the textbook's section on collaboration, and to practice telling "a change in how people collaborate" apart from "a change in performance."
+terms:
+  - remote work
+  - asynchronous communication
+  - collaboration networks

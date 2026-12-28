@@ -1,0 +1,15 @@
+subject: infra
+chapter: 5
+oneLine: The number of components on a chip will keep doubling
+question: How will integrated circuits develop over the next ten years?
+method: Projecting forward from a few years of industry data available at the time.
+result: The author predicted that integrated circuits would lead to applications such as home computers, automatic controls in cars, and personal mobile communications. The article estimated that the number of components per chip at the lowest cost doubled about every year, and projected this to 1975. He later revised the pace to about every two years.
+limits: It is a projection from short-term data, not a law of physics.
+reason: The doubling trend lasted for decades. Shrinking transistors is now harder and harder, and gains in performance are beginning to depend more on software, algorithms, and specialized hardware.
+sources:
+  - Leiserson et al. (2020), sources of performance after Moore's Law
+exam: The textbook warns that the popular "18 months" version is not what Moore actually said. This is a common trick question.
+terms:
+  - Moore's Law
+  - integrated circuit
+  - computing cost

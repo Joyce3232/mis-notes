@@ -1,0 +1,15 @@
+subject: apps
+chapter: 11
+oneLine: A generative AI assistant raised customer service productivity by 15% on average, and newcomers gained the most
+question: How does generative AI affect productivity in a real workplace?
+method: The study uses the staggered rollout of an AI assistant at one company and analyzes data on 5,172 customer service agents.
+result: Issues resolved per hour rose by 15% on average. Less experienced and lower-skilled workers improved in both speed and quality. The most experienced and highest-skilled became slightly faster, and their quality fell slightly. There is also evidence that AI helped workers learn.
+limits: It covers one company and one type of job. Long-term effects and changes in wages and employment are not part of the main findings.
+reason: A randomized experiment on writing tasks points in the same direction, and it too narrowed the gap between workers. The range of tasks is still small, though, so effects in other jobs need more research.
+sources:
+  - Noy and Zhang (2023), an experiment on writing with generative AI
+exam: "It fills in the generative AI missing from the textbook, and it connects to knowledge management: it spreads what the best workers do to everyone else."
+terms:
+  - generative AI
+  - productivity
+  - knowledge transfer

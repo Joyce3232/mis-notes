@@ -1,9 +1,9 @@
 ---
-import Base from '../layouts/Base.astro'; import { SITE, load, chapterHref } from '../lib/site';
+import Base from '../layouts/Base.astro'; import Bi from '../components/Bi.astro'; import { SITE, SITE_EN, load, chapterHref } from '../lib/site';
 const { chapters } = await load(); const m = new Map();
-for (const c of chapters) for (const t of c.data.terms) { const k = t.en.toLowerCase(); if (!m.has(k)) m.set(k, { ...t, refs: [] }); m.get(k).refs.push(c.data); }
+for (const c of chapters) c.data.terms.forEach((t, i) => { const k = t.en.toLowerCase(); if (!m.has(k)) m.set(k, { ...t, defEn: c.en.terms[i], refs: [] }); m.get(k).refs.push(c.data); });
 const terms = [...m.values()].sort((a, z) => a.en.localeCompare(z.en, 'en'));
 ---
-<Base title={`名詞表｜${SITE}`}><h1>中英名詞表</h1><p>依英文字母排序，共 {terms.length} 個。</p>
-<label class="find">篩選名詞<input id="gq" type="search" placeholder="例如：雲端、ERP、churn" /></label><p id="tn" role="status"></p>
-<dl class="terms" id="t">{terms.map(t => <div><dt>{t.zh} <span lang="en">{t.en}</span></dt><dd>{t.def} {t.refs.map((r: any) => <><a href={chapterHref(r.subject, r.order)}>第 {r.order} 章</a> </>)}</dd></div>)}</dl></Base>
+<Base title={`名詞表｜${SITE}`} titleEn={`Glossary | ${SITE_EN}`}><h1><Bi zh="中英名詞表" en="Glossary" /></h1><p><Bi zh={`依英文字母排序，共 ${terms.length} 個。`} en={`${terms.length} terms in English alphabetical order.`} /></p>
+<label class="find"><Bi zh="篩選名詞" en="Filter terms" row /><input id="gq" type="search" data-zh="例如：雲端、ERP、churn" data-en="For example: cloud, ERP, 流失率" placeholder="例如：雲端、ERP、churn" /></label><p id="tn" role="status"></p>
+<dl class="terms" id="t">{terms.map(t => <div><dt><Bi zh={t.zh} en={t.en} row /></dt><dd><Bi zh={t.def} en={t.defEn} /><span class="refs">{t.refs.map((r: any) => <a href={chapterHref(r.subject, r.order)}><Bi zh={`第 ${r.order} 章`} en={`Chapter ${r.order}`} row /></a>)}</span></dd></div>)}</dl></Base>

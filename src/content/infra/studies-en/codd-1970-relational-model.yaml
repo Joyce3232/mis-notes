@@ -1,0 +1,15 @@
+subject: infra
+chapter: 6
+oneLine: Users do not need to know how data are stored inside the machine
+question: How should a large shared database be designed so that its internal storage does not affect users?
+method: The paper proposes a data model based on the mathematical concept of a "relation."
+result: The author argues that users and most programs should not be affected when the internal representation of data changes, or even when some parts of the external representation change. He proposes a model based on relations to achieve this.
+limits: It is a theoretical model, and at the time there were no mature products whose performance could be compared.
+reason: More than fifty years later, the relational model and SQL are still the mainstream for databases, and most of the later rivals have been absorbed into them.
+sources:
+  - Stonebraker and Pavlo (2024), a review of how data models have developed
+exam: It matches the textbook's "program-data dependence" and its distinction between the logical view and the physical view.
+terms:
+  - relational model
+  - data independence
+  - database

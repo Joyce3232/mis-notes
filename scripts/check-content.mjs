@@ -32,5 +32,15 @@ for (const [s, [m, n, k]] of Object.entries(want)) {
   }
   for (const q of qz) { const c = [0,0,0,0]; q.mc.forEach(m => { c[m.answer]++; if (new Set(m.options).size !== 4) err.push(`${q.f}: 選項重複`); }); if (Math.max(...c) > 3) err.push(`${q.f}: 答案集中在同一選項`); q.mc.forEach((m, i) => { const L = m.options.map(o => o.length), a = L[m.answer]; if (a > 1.6 * Math.max(...L.filter((_, j) => j !== m.answer))) err.push(`${q.f} 第 ${i + 1} 題: 正解明顯較長`); }); }
 }
+// 英文：每個中文檔都要有同名的英文檔，條目數量相同，英文檔不可夾雜中文，內文連結要一致
+const CJK = /[\u3000-\u9fff\uff00-\uffef]/, urls = t => [...t.matchAll(/\]\(([^)]+)\)/g)].map(m => m[1]).sort().join();
+if (!only) for (const s of Object.keys(want)) for (const k of ['chapters', 'quizzes', 'studies']) {
+  const zh = ls(`${root}/${s}/${k}`), en = ls(`${root}/${s}/${k}-en`); en.filter(f => !zh.includes(f)).forEach(f => err.push(`${s}/${k}-en/${f}: 沒有對應的中文檔`));
+  for (const f of zh) { const at = `${s}/${k}-en/${f}`; if (!en.includes(f)) { err.push(`${at}: 缺英文檔`); continue; } const te = fs.readFileSync(`${root}/${s}/${k}-en/${f}`, 'utf8'), tz = fs.readFileSync(`${root}/${s}/${k}/${f}`, 'utf8');
+    te.split('\n').forEach((l, i) => { if (CJK.test(l)) err.push(`${at}:${i + 1} 有中文或全形字：${l.trim().slice(0, 50)}`); });
+    const parse = t => k === 'chapters' ? YAML.parse(t.split(/^---$/m)[1]) : YAML.parse(t), z = parse(tz), e = parse(te), same = (n, a, b) => { if (a !== b) err.push(`${at}: ${n} 中文 ${a}、英文 ${b}`); };
+    if (k === 'chapters') { for (const x of ['keyPoints', 'sections', 'terms']) same(x, z[x].length, e[x].length); same('連結', urls(tz), urls(te)); }
+    if (k === 'quizzes') { same('選擇題', z.mc.length, e.mc.length); z.essay.forEach((q, i) => same(`申論 ${i + 1} 要點`, q.points.length, e.essay[i]?.points.length)); e.mc.forEach((m, i) => { if (new Set(m.options).size !== 4) err.push(`${at}: 第 ${i + 1} 題選項重複`); }); }
+    if (k === 'studies') { same('來源', z.evidence.sources.length, e.sources.length); same('名詞', z.terms.length, e.terms.length); } } }
 if (err.length) { console.error(err.join('\n')); console.error(`\n${err.length} 個問題`); process.exit(1); }
 console.log('內容檢查通過');

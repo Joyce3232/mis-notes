@@ -1,0 +1,15 @@
+subject: org
+chapter: 4
+oneLine: By using medical spending to stand for health needs, an algorithm underestimated how ill Black patients were
+question: Is there racial bias in a risk prediction algorithm that is widely used in health care systems?
+method: The study analyzes a commercial algorithm in actual use and compares the health of different groups at the same risk score.
+result: At the same score, Black patients were sicker than White patients. Correcting this gap would raise the share of Black patients who receive extra care from 17.7% to 46.5%. The bias arises because the algorithm predicts medical spending. Black patients have less access to care, so less is spent on them.
+limits: The study covers one algorithm and particular health care systems, so the size of the bias cannot be applied directly to other systems.
+reason: A later survey lists many sources of bias that can affect AI systems and organizes the definitions of fairness proposed by researchers. It shows that such problems are not limited to health care.
+sources:
+  - Mehrabi et al. (2021), a survey of bias and fairness in machine learning
+exam: It relates to system quality and accountability. In an essay question, you can use it to show that "accurate data" can still produce unfair results.
+terms:
+  - algorithmic bias
+  - proxy measure
+  - fairness

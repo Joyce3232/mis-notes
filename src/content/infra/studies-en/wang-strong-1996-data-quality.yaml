@@ -1,0 +1,15 @@
+subject: infra
+chapter: 6
+oneLine: "Data quality is more than accuracy: data must also be fit for use, easy to understand, and easy to get"
+question: For the people who use data, what counts as good-quality data?
+method: A two-stage survey and a two-stage sorting study were used to build a framework for data quality.
+result: "Users have a broader idea of quality than information systems staff assume. The framework has four categories: the quality of the data themselves, whether they fit the situation in which they are used, whether they are presented clearly, and whether they are easy to obtain."
+limits: The people surveyed and the period are limited, and data from sensors and social media are not covered.
+reason: The view that quality has many dimensions is still in use. Now that machine learning is widespread, whether data are representative and whether they are biased have also become important parts of quality.
+sources:
+  - Mehrabi et al. (2021), a survey of bias and fairness in machine learning
+exam: Read it side by side with the seven dimensions of information quality in Chapter 12.
+terms:
+  - data quality
+  - data governance
+  - context of use

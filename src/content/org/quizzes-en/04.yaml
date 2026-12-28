@@ -1,0 +1,73 @@
+subject: org
+chapter: 4
+mc:
+  - q: A company can find out from its system logs which employee changed an account record. Which concept does this mechanism match?
+    options:
+      - Due process
+      - Accountability
+      - Informed consent
+      - Intellectual property
+    explain: Accountability refers to mechanisms that can determine who took an action and who should answer for it.
+  - q: '"If everyone did this and society could no longer function, then it should not be done." Which principle is this?'
+    options:
+      - The utilitarian principle
+      - The risk aversion principle
+      - The Golden Rule
+      - Kant's categorical imperative
+    explain: The categorical imperative checks whether an action could apply to everyone. The Golden Rule asks you to put yourself in the other person's place.
+  - q: By default, a website shares data with its partner companies, and users have to go to a settings page to cancel this. Which model is it?
+    options:
+      - The opt-out model
+      - The opt-in model
+      - The informed consent model
+      - The due process model
+    explain: Data may be collected by default, and the user has to ask for it to stop. This is opt-out.
+  - q: A competitor did not copy any code. It wrote an entirely new program that performs the same patented function. Which right has it most likely infringed?
+    options:
+      - A copyright
+      - A trademark
+      - A patent
+      - A trade secret
+    explain: Copyright protects expression, while a patent protects an idea and its function. Rewritten code can still infringe a patent.
+  - q: Which of the following belongs to "system quality" among the five moral dimensions?
+    options:
+      - Whether people have the right to delete their own data
+      - Whether it is acceptable to copy other people's software
+      - How much testing is needed before launch to protect the public
+      - Whether automation makes it harder for the disadvantaged to find work
+    explain: System quality asks what standards data and systems should meet. The other three are, in order, information rights, property rights, and quality of life.
+  - q: Of the five steps of ethical analysis, what should you do first?
+    options:
+      - Find out and describe the facts
+      - Identify the stakeholders
+      - Evaluate the consequences of each option
+      - List the options you can take
+    explain: Only when the facts are clear can you define the conflict, identify the stakeholders, list the options, and evaluate the consequences.
+  - q: Which statement about cookies is correct?
+    options:
+      - They are antivirus programs installed on a server
+      - They automatically obtain the user's real name
+      - They can be set only by government agencies
+      - They are small text files a website puts on a device
+    explain: Cookies are used to recognize a browser. Unless users provide it themselves, a website cannot learn their real name directly from a cookie.
+  - q: An algorithm used "past medical spending" to stand for "health needs," and as a result it underestimated how ill certain groups were. Which criticism fits best?
+    options:
+      - The computer's processing speed was too slow
+      - The proxy chosen already carried inequality
+      - The cost of storing the data was too high
+      - The users did not change their passwords regularly
+    explain: Spending is affected by access to health care. Using it to stand for need carries that inequality into the predictions.
+essay:
+  - q: A company plans to use software to monitor employees' screens and typing speed. Analyze the plan using the five steps, and apply at least three ethical principles.
+    points:
+      - Describe the facts and the purpose, and separate working hours from private time
+      - Point out the values in conflict, such as productivity, trust, and privacy
+      - List the stakeholders and the feasible options, including looking only at overall figures or giving notice in advance
+      - Compare the options using principles such as the Golden Rule, the utilitarian principle, and the risk aversion principle
+      - Reach a conclusion supported by reasons
+  - q: Compare opt-in and opt-out, and explain why "the user has already clicked agree" does not always mean real informed consent.
+    points:
+      - Define the two models and explain how their defaults differ
+      - Explain that informed consent requires enough information and a rational decision
+      - Point out problems such as terms that are too long, interfaces that steer users, and the lack of any other choice
+      - Suggest improvements, such as separate consent for each item and a clear summary

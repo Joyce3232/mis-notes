@@ -1,0 +1,15 @@
+subject: build
+chapter: 15
+oneLine: The practices built into ERP do not always suit organizations in Asia
+question: What problems arise when an ERP system designed around Western practices is used in Asia?
+method: A case study of public hospitals in Singapore.
+result: 'The authors sort the misfits into three types: data, function (processing procedures), and output. They explain that the gaps come from the special needs of a country, the public sector, or an individual company. For example, the reports in the packaged software did not include the "bed class" that Singapore hospitals need.'
+limits: The cases are limited to public health care in one country, so the results cannot be applied directly to other industries.
+reason: "A later long-term qualitative study found more types of misfit and separated two situations: functions that are missing, and practices that the software imposes. This supports the view that packaged software can hardly ever fit completely."
+sources:
+  - Strong and Volkoff (2010), the fit between enterprise systems and organizations
+exam: It connects to software localization and also to the trade-offs of customization in Chapter 9.
+terms:
+  - ERP
+  - misfit
+  - localization

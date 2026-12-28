@@ -1,0 +1,15 @@
+subject: apps
+chapter: 9
+oneLine: Carrying out the full CRM process of starting, maintaining, and ending relationships has a moderate positive relationship with performance
+question: What does the CRM process include? Does it really improve performance?
+method: The authors first define the CRM process and validate a way to measure it. They then use two cross-sectional surveys (four industries, three countries) to test its relationship with performance.
+result: "The CRM process can be divided into three main stages: starting, maintaining, and ending relationships. Implementing CRM processes has a moderate positive relationship with company performance, whether performance is judged subjectively or measured objectively."
+limits: Cross-sectional data can show only correlation. They cannot tell us whether CRM leads to good performance or whether companies that perform well are better at CRM.
+reason: A later study of US banks found that after CRM was implemented, cost efficiency fell and profit efficiency rose. In other words, the banks had to spend more but could earn more. Whether the effect looks good or bad depends on which measure is used.
+sources:
+  - Krasnikov, Jayachandran, and Kumar (2009), the effect of CRM on cost efficiency and profit efficiency
+exam: Use it to support the point that "CRM is process and strategy as well as software."
+terms:
+  - CRM
+  - customer relationships
+  - performance

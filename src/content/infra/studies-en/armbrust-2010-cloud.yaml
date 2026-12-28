@@ -1,0 +1,15 @@
+subject: infra
+chapter: 5
+oneLine: The strengths of cloud computing are elasticity and paying by use
+question: What is new about cloud computing, and what stands in the way of its growth?
+method: A viewpoint article by an academic team that sorts out definitions, economic analysis, and obstacles to growth.
+result: "From the user's point of view, the article stresses three things: resources that seem unlimited, no need to commit to an investment in advance, and paying for use over short periods. It also lists obstacles such as service availability, data lock-in, and data confidentiality."
+limits: The cloud market was just starting when it was written, so prices and types of service differ from today's.
+reason: Elasticity and paying by use are still the core value of the cloud. On the other hand, shrinking transistors is getting harder and harder. Later gains in performance will have to come from software, algorithms, and hardware architecture, and the kinds of computing done in the cloud will change as well.
+sources:
+  - Leiserson et al. (2020), sources of performance after Moore's Law
+exam: It matches the textbook's points on the features and risks of the cloud, and you can use it to add the point about avoiding vendor lock-in.
+terms:
+  - cloud computing
+  - elasticity
+  - vendor lock-in

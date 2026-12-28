@@ -1,0 +1,15 @@
+subject: build
+chapter: 14
+oneLine: "The technology acceptance model: finding a system useful predicts use better than finding it easy to use"
+question: What determines whether people will accept a system?
+method: The author developed scales for "perceived usefulness" and "perceived ease of use" and tested them in two studies with 152 users in total.
+result: Both factors were related to use, and the link with usefulness was clearly stronger. The analysis also suggested that ease of use may affect use indirectly, through usefulness.
+limits: Use was reported by the respondents themselves, the sample was not large, and factors such as social influence were not included.
+reason: A meta-analysis of 88 studies concluded that the model is valid and holds up well, though the size of the effects varies with the type of user and the type of use. Later integrated models added factors such as social influence and facilitating conditions.
+sources:
+  - King and He (2006), a meta-analysis of the technology acceptance model
+exam: Use it to explain why users resist. The "11 clicks" at the start of this chapter hurt both ease of use and usefulness.
+terms:
+  - technology acceptance model
+  - perceived usefulness
+  - perceived ease of use

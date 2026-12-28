@@ -1,0 +1,15 @@
+subject: org
+chapter: 4
+oneLine: "Four ethical issues of the information age: privacy, accuracy, property, and accessibility"
+question: What are the most important ethical issues of the information age?
+method: An argumentative essay that explains each issue with examples.
+result: "The author raises four issues, known together by their initials as PAPA: privacy, accuracy, property, and accessibility. According to the abstract, two forces threaten privacy: the growing power of information technology to monitor and process, and the rising value of information in decision making."
+limits: It makes normative claims and offers no empirical data. It was written before social media and before the wide use of machine learning.
+reason: "The four issues are still a common framework for discussing information ethics. A later review of privacy research sorted the literature into four levels of analysis: individual, group, organizational, and societal."
+sources:
+  - Smith, Dinev, and Xu (2011), an interdisciplinary review of information privacy research
+exam: It can be compared with the textbook's five moral dimensions. Privacy matches information rights, accuracy matches system quality, property is the same in both, and accessibility is close to the digital divide under quality of life.
+terms:
+  - PAPA
+  - privacy
+  - information ethics

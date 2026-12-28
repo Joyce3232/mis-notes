@@ -1,0 +1,72 @@
+subject: org
+chapter: 2
+mc:
+  - q: In the order fulfillment process, which of the following steps is usually handled by the accounting department?
+    options:
+      - Receiving and entering the customer's order
+      - Assembling or manufacturing the product
+      - Packing the goods and arranging shipping
+      - Checking the credit limit and sending the invoice
+    explain: 'Order fulfillment crosses three departments: sales, accounting, and manufacturing and logistics. Accounting is responsible for the credit check and the invoice.'
+  - q: Every week, a regional manager receives a fixed report comparing sales with targets for each store. Which type of system does this fit best?
+    options:
+      - Transaction processing system (TPS)
+      - Management information system (MIS)
+      - Decision-support system (DSS)
+      - Executive support system (ESS)
+    explain: A system that gives middle managers routine summary reports specified in advance is an MIS.
+  - q: A manager wants to work out what would happen to orders and profit if shipping fees rose by 5% while oil prices fell. Which system is most suitable?
+    options:
+      - Transaction processing system (TPS)
+      - Decision-support system (DSS)
+      - Management information system (MIS)
+      - Intranet
+    explain: A DSS suits semistructured problems in which conditions change and trial calculations are needed.
+  - q: Which type of system, if it stops working, is most likely to affect operations at once and to cut off the data source for other systems?
+    options:
+      - Executive support system (ESS)
+      - Decision-support system (DSS)
+      - Knowledge management system (KMS)
+      - Transaction processing system (TPS)
+    explain: A TPS records daily transactions and is the main source of data for the other systems.
+  - q: A company opens a website where authorized suppliers can look up inventory and usage forecasts. What is this website?
+    options:
+      - An extranet
+      - An intranet
+      - Shadow IT
+      - An executive support system (ESS)
+    explain: A network open to authorized partners outside the company is called an extranet.
+  - q: Teams in Taipei and Vancouver need to edit a specification document together, and their working hours hardly overlap. According to the time and space categories, which kind of tool should they choose?
+    options:
+      - Real-time tools such as video conferencing
+      - An electronic voting system in a physical meeting room
+      - Asynchronous tools such as wikis or shared documents
+      - Face-to-face discussion with a shared whiteboard
+    explain: People working at different times and in different places need asynchronous tools, such as email, wikis, and shared documents.
+  - q: Which of the following best describes a question that IT governance deals with?
+    options:
+      - Which syntax programmers should use to write their code
+      - How large the screen of each computer should be
+      - Who makes system decisions and who is accountable for them
+      - How many emails employees need to send each day
+    explain: IT governance deals with decision rights, accountability, and whether to centralize or decentralize.
+  - q: The marketing department signs up for a cloud survey service by itself and stores customer data there, and the information systems department knows nothing about it. What is this called?
+    options:
+      - Shadow IT
+      - Social business
+      - Knowledge management
+      - An enterprise system
+    explain: A system adopted without going through the information systems department is called shadow IT. It may bring security and compatibility risks.
+essay:
+  - q: Compare TPS, MIS, DSS, and ESS in terms of users, types of problems, and data sources, using examples from one company.
+    points:
+      - The users are, in order, the operational level, middle managers, middle managers and analysts, and senior managers
+      - The problems range from structured to unstructured
+      - The TPS is the data source for the other systems, and the ESS also needs external data
+      - The examples should come from the same company and show how data are summarized upward
+  - q: A company installs an internal social platform, but half a year later fewer than 10% of employees use it. Analyze the reasons and propose improvements.
+    points:
+      - The tool is not built into the way people work, so it becomes an extra burden
+      - Managers do not use it, and employees see no benefit or worry about the consequences of speaking up
+      - Incentives and culture do not support sharing
+      - Suggestions include trying it out on one real process, having managers lead by example, and setting measurable results

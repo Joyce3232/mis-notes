@@ -1,0 +1,72 @@
+subject: infra
+chapter: 5
+mc:
+  - q: A company rents virtual machines and storage space from a cloud provider and installs the operating systems and software itself. What is this?
+    options:
+      - SaaS
+      - PaaS
+      - SOA
+      - IaaS
+    explain: The provider supplies only computing, storage, and networking, and the company manages the rest. This is infrastructure as a service.
+  - q: Employees open a browser and use customer management software hosted by a vendor. They do not have to install or maintain it. What is this?
+    options:
+      - SaaS
+      - IaaS
+      - PaaS
+      - BYOD
+    explain: Using a finished application directly is software as a service.
+  - q: A company normally handles member data in its own server room, and on sale days it borrows extra capacity from a public cloud. Which approach is this?
+    options:
+      - Public cloud
+      - Private cloud
+      - Hybrid cloud
+      - Edge computing
+    explain: Keeping the core on its own equipment and using a public cloud at peak times is a hybrid cloud.
+  - q: In a factory, equipment beside the production line first decides whether an image is abnormal, and only the results are uploaded. What is the main benefit?
+    options:
+      - No need at all for a cloud or a network
+      - Software license fees drop to zero
+      - Less delay and less data to send
+      - Printers are used more fully
+    explain: Edge computing processes data close to where they are produced, which reduces delay and the need for bandwidth.
+  - q: According to the textbook's estimate, about how much of the total cost of ownership goes to buying hardware and software?
+    options:
+      - About 20%
+      - About 50%
+      - About 80%
+      - About 95%
+    explain: Purchases account for about 20%. The rest is installation, training, support, maintenance, downtime, energy, and so on.
+  - q: Which statement about Moore's Law is closest to what Moore himself said?
+    options:
+      - Computer prices fall by half every 18 months
+      - Processor speed doubles every 18 months
+      - A network's value is proportional to the square of its number of users
+      - The number of components on a chip doubles at regular intervals
+    explain: Moore was talking about the number of components. The versions about price and speed were added by others. "A network's value is proportional to the square of its number of users" is Metcalfe's Law.
+  - q: Which of the following is a direct benefit of virtualization?
+    options:
+      - All data are encrypted automatically, so firewalls are no longer needed
+      - One physical server can run several virtual machines, so it is used more fully
+      - Employees can bring their own mobile phones to work and use them there
+      - Website content is automatically translated into several languages
+    explain: Virtualization frees resources from the limits of their physical setup, so servers are used more fully.
+  - q: A website is divided into a web server, an application server, and a database server. What is the main benefit?
+    options:
+      - Users no longer have to connect to the Internet
+      - A tier that is overloaded can be expanded separately
+      - A single computer is enough to do all the work
+      - No network communication protocols are needed
+    explain: A multitiered architecture divides work by function, so resources can be added to the tier that is busy.
+essay:
+  - q: A company with 50 employees is considering moving all of its own servers to a public cloud. Analyze the advantages, the risks, and the costs that need to be evaluated.
+    points:
+      - "Advantages: no one-time investment, quick expansion, fewer maintenance staff"
+      - "Risks: dependence on the provider, data security and regulations, network outages, long-term fees"
+      - Compare by TCO, not only by hardware price
+      - Explain what the SLA should include, and prepare an exit plan
+  - q: Describe the five stages in the evolution of infrastructure. Give an example in which technology from an old stage is still in use, and explain why it has not been replaced.
+    points:
+      - List the five stages in order, with the features of each
+      - Point out that the stages overlap and do not fully replace one another
+      - Give an example of a legacy system, such as a bank's mainframe
+      - Explain the reasons, such as replacement cost, risk, and stability

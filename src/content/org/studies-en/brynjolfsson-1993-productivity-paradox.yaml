@@ -1,0 +1,16 @@
+subject: org
+chapter: 1
+oneLine: Investment in computers soared, but it did not show up in the productivity statistics
+question: The computing power of businesses grew enormously, so why did studies at the time find no matching rise in productivity?
+method: A review of research on information technology and productivity in manufacturing and services, organizing the possible explanations.
+result: "The abstract notes that computing power in the US economy had grown by more than two orders of magnitude since 1970, while productivity had not clearly kept up, and that the relationship between them was widely discussed but little understood. Four explanations from the article are often cited: mismeasurement, time lags, redistribution of benefits, and mismanagement."
+limits: It uses data from before the early 1990s. Commercial use of the Internet was not yet common, so the conclusions cannot be applied directly to today.
+reason: The author's later firm-level research found that information technology does contribute, but that the effect is linked to organizational change. Other research points out that the benefits of information technology in US manufacturing in recent years are less clear than was once thought, so the debate continues.
+sources:
+  - Brynjolfsson and Hitt (2000), an overview of organizational investment and intangible benefits
+  - Acemoglu et al. (2014), a new test of information technology and productivity in manufacturing
+exam: It matches Chapter 1's discussion of "same investment, different returns." A common exam question asks for the possible explanations of the productivity paradox.
+terms:
+  - productivity paradox
+  - measurement problems
+  - time lags

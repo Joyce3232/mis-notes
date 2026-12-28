@@ -1,0 +1,15 @@
+subject: apps
+chapter: 9
+oneLine: Companies that invest in ERP do better on many financial measures
+question: Are the benefits of ERP greater than its costs and risks?
+method: Statistical analysis of ERP implementation data and financial data from many companies over many years.
+result: Companies that invested in ERP did better on many financial measures. For a short time after implementation, performance and productivity slowed down, but the capital market kept giving adopters a higher valuation.
+limits: The authors explain that they lack medium-term and long-term data from after implementation. Companies that adopt ERP may also have been better to begin with.
+reason: Later research found that the effects are not consistent and depend on decisions such as project scope. The market reacted better to projects that covered more functions or more sites.
+sources:
+  - Ranganathan and Brown (2006), ERP investment and the market value of firms
+exam: It matches the textbook's point about "delayed benefits." When you cite it, make clear that it shows a correlation, and that cause and effect cannot be inferred directly.
+terms:
+  - ERP
+  - productivity
+  - financial performance

@@ -1,11 +1,12 @@
 ---
-const { quiz } = Astro.props; const { mc, essay } = quiz.data; const L = ['A','B','C','D'];
+import Bi from './Bi.astro';
+const { quiz } = Astro.props; const { mc, essay } = quiz.data, E = quiz.en; const L = ['A','B','C','D'];
 ---
-<section id="quiz" class="quiz"><h2>測驗</h2>
-<ol>{mc.map((m, i) => <li><fieldset data-answer={m.answer}><legend>{i + 1}. {m.q}</legend>
-{m.options.map((o, j) => <label><input type="radio" name={`q${i}`} value={j} /> <span>{L[j]}. {o}</span></label>)}
-<details><summary>看解析</summary><p><strong>答案 {L[m.answer]}。</strong>{m.explain}</p></details></fieldset></li>)}</ol>
+<section id="quiz" class="quiz"><h2><Bi zh="測驗" en="Quiz" /></h2>
+<ol>{mc.map((m, i) => <li><fieldset data-answer={m.answer}><legend><span class="q"><b>{i + 1}.</b><Bi zh={m.q} en={E.mc[i].q} /></span></legend>
+{m.options.map((o, j) => <label><input type="radio" name={`q${i}`} value={j} /><b>{L[j]}.</b><span class="o"><Bi zh={o} en={E.mc[i].options[j]} /></span></label>)}
+<details><summary><Bi zh="看解析" en="Explanation" row /></summary><p><strong><Bi zh={`答案 ${L[m.answer]}`} en={`Answer: ${L[m.answer]}`} row /></strong></p><p><Bi zh={m.explain} en={E.mc[i].explain} /></p></details></fieldset></li>)}</ol>
 <p class="score" role="status" aria-live="polite"></p>
-<h3>申論練習</h3>
-{essay.map(e => <div class="essay"><p>{e.q}</p><details><summary>看作答要點</summary><ul>{e.points.map(p => <li>{p}</li>)}</ul></details></div>)}
+<h3><Bi zh="申論練習" en="Essay questions" /></h3>
+{essay.map((e, i) => <div class="essay"><p><Bi zh={e.q} en={E.essay[i].q} /></p><details><summary><Bi zh="看作答要點" en="Points to cover" row /></summary><ul>{e.points.map((p, j) => <li><Bi zh={p} en={E.essay[i].points[j]} /></li>)}</ul></details></div>)}
 </section>

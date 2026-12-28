@@ -1,0 +1,15 @@
+subject: org
+chapter: 2
+oneLine: A definition of enterprise social media and directions for research
+question: How should we define the social tools used inside organizations, and how do they affect communication?
+method: The introduction to a special issue, covering the definition, the history, and the research available at the time.
+result: The authors propose a definition of enterprise social media, review several ways in which it entered the workplace, and argue that research should examine both how it helps and how it limits communication among employees.
+limits: This is a conceptual overview and does not directly measure effects on performance.
+reason: A later review uses the idea of "affordances" to organize what is known about how social media affects communication, collaboration, and knowledge sharing in organizations, and it suggests directions for future research.
+sources:
+  - Leonardi and Vaast (2017), the use of social media in organizations
+exam: "It matches the section on social business. It can add a point to the textbook: the tools bring both convenience and limits."
+terms:
+  - enterprise social media
+  - social business
+  - organizational communication

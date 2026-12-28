@@ -1,0 +1,15 @@
+subject: apps
+chapter: 10
+oneLine: Early online bookstores and record stores were cheaper than physical ones, but price differences did not disappear
+question: Are Internet markets really close to being "frictionless"?
+method: Over 15 months, the authors collected more than 8,500 prices for books and CDs from 41 online and physical retailers.
+result: Online prices were 9% to 16% lower than those in physical stores; the exact gap depended on whether taxes, shipping, and shopping costs were counted. Online sellers could make very small price changes, which reflects lower menu costs. Price differences among online sellers were still considerable, averaging 33% for books and 25% for CDs. When weighted by market share, however, price differences were smaller online than in physical stores. The authors believe that brand, awareness, and trust play a part.
+limits: It looks only at books and CDs in the late 1990s, two types of goods whose specifications are identical from seller to seller.
+reason: A later study covered 56 retailers in 10 countries that sold both online and in physical stores. It found that prices were the same in both channels about 72% of the time. The claim that online is cheaper cannot be applied to every case.
+sources:
+  - Cavallo (2017), a comparison of online and offline prices at large retailers
+exam: It matches the search costs and menu costs of digital markets. Remember that easy search does not mean that prices are the same.
+terms:
+  - price dispersion
+  - search costs
+  - menu costs

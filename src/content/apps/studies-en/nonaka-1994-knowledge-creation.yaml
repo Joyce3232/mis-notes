@@ -1,0 +1,15 @@
+subject: apps
+chapter: 11
+oneLine: Organizational knowledge grows out of a continuing dialogue between tacit and explicit knowledge
+question: How do organizations create new knowledge?
+method: Theory building, illustrated with examples from companies.
+result: "New knowledge comes from the interplay of tacit and explicit knowledge, which can be converted in four ways: socialization (tacit to tacit), externalization (tacit to explicit), combination (explicit to explicit), and internalization (explicit to tacit). Individuals develop new knowledge; the organization articulates and amplifies it."
+limits: Mainly a conceptual framework, with limited empirical evidence.
+reason: Critics argue that the evidence for the four conversions can be explained in simpler ways, and that the theory overlooks tacit knowledge that can never be put into words. It is still widely taught, but it should not be treated as a proven law.
+sources:
+  - Gourlay (2006), a critique of Nonaka's theory
+exam: The textbook distinguishes tacit from explicit knowledge; this paper goes on to explain how one turns into the other.
+terms:
+  - tacit knowledge
+  - explicit knowledge
+  - knowledge creation

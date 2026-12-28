@@ -1,0 +1,15 @@
+subject: infra
+chapter: 7
+oneLine: "Using the links between web pages to judge importance: the starting point of Google"
+question: With the number of web pages growing fast, how do you build a search engine that is large enough and still gives good results?
+method: The paper describes the architecture of a prototype system and introduces PageRank.
+result: The system uses the extra information in hypertext, such as link structure and link text, to improve search results. Pages that important pages link to receive higher scores.
+limits: The paper describes an early prototype. The authors also warned at the time that a search engine funded by advertising may have an incentive to favor advertisers.
+reason: Google says that PageRank has evolved a great deal but is still part of its core ranking systems. Ranking today also uses many other signals.
+sources:
+  - Google Search Central (2025), a guide to ranking systems
+exam: It matches the textbook's coverage of search engines and SEO. The warning about advertising also connects to the advertising revenue model in Chapter 10.
+terms:
+  - PageRank
+  - search engine
+  - link analysis

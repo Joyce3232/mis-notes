@@ -1,0 +1,15 @@
+subject: build
+chapter: 14
+oneLine: To measure whether a system succeeds, look at quality, use, satisfaction, and net benefits
+question: What counts as a successful information system?
+method: The authors reviewed the research published in the ten years after their original model, then revised and updated the model.
+result: The updated model includes information quality, system quality, service quality, use (or intention to use), user satisfaction, and net benefits, and it explains how they are related. The authors also discuss how to apply it to e-commerce.
+limits: It is a framework, so the way each item is measured still has to be designed for the situation.
+reason: A later review examined 180 papers from 1992 to 2007 and used 90 empirical studies among them to summarize 15 relationships among the six dimensions. The model is still a main framework for measuring system success.
+sources:
+  - Petter, DeLone, and McLean (2008), measuring information systems success
+exam: It helps with essay questions such as "Does finishing on time count as success?"
+terms:
+  - information systems success model
+  - user satisfaction
+  - net benefits
